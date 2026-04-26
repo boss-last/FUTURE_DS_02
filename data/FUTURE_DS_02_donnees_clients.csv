@@ -1,0 +1,2001 @@
+customer_id,signup_date,plan,region,segment,monthly_revenue,last_login_days_ago,support_tickets,is_churned,tenure_months
+CUST-0001,2023-04-13,Basic,San-Pédro,PME,15000,51,5,1,8
+CUST-0002,2024-03-11,Pro,San-Pédro,Grande Entreprise,45000,26,0,0,9
+CUST-0003,2023-09-28,Basic,Bouaké,PME,15000,32,6,1,3
+CUST-0004,2023-04-17,Basic,Bouaké,Startup,15000,45,2,1,2
+CUST-0005,2023-03-13,Basic,Yamoussoukro,PME,15000,16,5,0,21
+CUST-0006,2024-12-01,Pro,San-Pédro,Startup,45000,41,6,1,19
+CUST-0007,2023-01-21,Basic,Abidjan,Startup,15000,11,0,0,23
+CUST-0008,2024-09-06,Pro,Korhogo,PME,45000,47,0,0,3
+CUST-0009,2023-05-02,Enterprise,San-Pédro,Grande Entreprise,120000,45,4,0,20
+CUST-0010,2024-04-11,Basic,San-Pédro,Startup,15000,26,5,0,8
+CUST-0011,2023-08-03,Pro,Bouaké,Grande Entreprise,45000,47,8,1,23
+CUST-0012,2023-11-27,Basic,Korhogo,PME,15000,7,0,1,8
+CUST-0013,2024-04-03,Enterprise,Yamoussoukro,Startup,120000,22,3,0,9
+CUST-0014,2023-03-29,Basic,San-Pédro,PME,15000,59,9,1,17
+CUST-0015,2024-01-08,Pro,Yamoussoukro,Grande Entreprise,45000,41,7,1,13
+CUST-0016,2023-04-10,Pro,San-Pédro,PME,45000,48,9,0,21
+CUST-0017,2024-10-25,Enterprise,Yamoussoukro,PME,120000,58,8,1,7
+CUST-0018,2023-05-11,Pro,Korhogo,Startup,45000,28,2,0,20
+CUST-0019,2024-10-23,Basic,Bouaké,PME,15000,49,1,1,9
+CUST-0020,2023-11-05,Pro,Korhogo,PME,45000,19,3,0,14
+CUST-0021,2023-12-10,Enterprise,Abidjan,PME,120000,15,1,0,12
+CUST-0022,2024-05-06,Pro,Bouaké,Startup,45000,16,0,0,7
+CUST-0023,2024-02-18,Basic,Korhogo,Grande Entreprise,15000,15,2,1,12
+CUST-0024,2024-01-21,Enterprise,Abidjan,Grande Entreprise,120000,18,6,0,11
+CUST-0025,2023-07-11,Pro,San-Pédro,PME,45000,55,0,0,17
+CUST-0026,2023-10-04,Pro,San-Pédro,Startup,45000,55,1,0,15
+CUST-0027,2023-06-10,Basic,Yamoussoukro,PME,15000,7,0,0,19
+CUST-0028,2024-04-04,Pro,Bouaké,Grande Entreprise,45000,37,7,1,14
+CUST-0029,2023-11-10,Basic,San-Pédro,Startup,15000,37,4,1,14
+CUST-0030,2023-01-22,Pro,Bouaké,Grande Entreprise,45000,52,7,1,15
+CUST-0031,2023-09-10,Basic,San-Pédro,Grande Entreprise,15000,28,2,0,15
+CUST-0032,2024-07-14,Pro,Yamoussoukro,Startup,45000,40,6,0,5
+CUST-0033,2024-04-19,Enterprise,Korhogo,Startup,120000,35,7,0,8
+CUST-0034,2023-02-28,Basic,Yamoussoukro,PME,15000,25,5,0,22
+CUST-0035,2024-05-25,Enterprise,Abidjan,PME,120000,30,6,0,7
+CUST-0036,2024-11-12,Basic,San-Pédro,Grande Entreprise,15000,43,1,1,3
+CUST-0037,2024-04-20,Enterprise,Abidjan,Startup,120000,59,7,1,15
+CUST-0038,2024-11-30,Pro,Abidjan,Startup,45000,11,4,0,1
+CUST-0039,2023-07-09,Pro,Bouaké,PME,45000,54,6,1,19
+CUST-0040,2024-11-17,Pro,San-Pédro,Grande Entreprise,45000,16,0,0,1
+CUST-0041,2024-07-16,Enterprise,Abidjan,Grande Entreprise,120000,14,4,0,5
+CUST-0042,2024-07-20,Basic,Korhogo,PME,15000,8,0,0,5
+CUST-0043,2023-09-01,Basic,Abidjan,Startup,15000,38,7,1,20
+CUST-0044,2024-05-19,Pro,Korhogo,PME,45000,41,3,0,7
+CUST-0045,2023-05-11,Pro,Bouaké,PME,45000,47,3,1,14
+CUST-0046,2024-04-29,Pro,Abidjan,PME,45000,11,1,0,8
+CUST-0047,2024-10-08,Pro,Yamoussoukro,PME,45000,31,4,0,2
+CUST-0048,2023-01-21,Basic,Bouaké,Startup,15000,24,0,0,23
+CUST-0049,2023-06-16,Pro,Korhogo,PME,45000,38,8,0,18
+CUST-0050,2023-10-01,Basic,Bouaké,Startup,15000,17,4,0,15
+CUST-0051,2024-01-23,Pro,Abidjan,PME,45000,14,5,0,11
+CUST-0052,2024-08-23,Basic,San-Pédro,Grande Entreprise,15000,31,1,1,8
+CUST-0053,2023-11-12,Basic,San-Pédro,Startup,15000,5,9,0,13
+CUST-0054,2023-01-14,Basic,Korhogo,Grande Entreprise,15000,57,9,1,5
+CUST-0055,2023-08-30,Basic,Korhogo,PME,15000,43,0,1,19
+CUST-0056,2023-12-12,Pro,San-Pédro,PME,45000,42,3,1,4
+CUST-0057,2024-07-18,Basic,Korhogo,PME,15000,51,6,0,5
+CUST-0058,2023-12-06,Basic,Bouaké,Startup,15000,34,5,1,14
+CUST-0059,2023-04-02,Basic,Yamoussoukro,Grande Entreprise,15000,33,9,1,16
+CUST-0060,2024-01-02,Basic,Yamoussoukro,Startup,15000,37,0,1,20
+CUST-0061,2024-03-30,Basic,Bouaké,Startup,15000,55,0,1,6
+CUST-0062,2024-03-03,Basic,Yamoussoukro,PME,15000,53,7,1,23
+CUST-0063,2024-05-23,Pro,Abidjan,Grande Entreprise,45000,56,3,1,6
+CUST-0064,2023-02-04,Pro,Bouaké,PME,45000,4,4,0,23
+CUST-0065,2023-07-25,Pro,Korhogo,Startup,45000,17,6,0,17
+CUST-0066,2023-03-22,Basic,Bouaké,PME,15000,15,7,0,21
+CUST-0067,2024-07-15,Basic,San-Pédro,Grande Entreprise,15000,7,9,1,3
+CUST-0068,2024-01-23,Enterprise,Korhogo,PME,120000,24,6,0,11
+CUST-0069,2023-01-02,Pro,San-Pédro,Grande Entreprise,45000,31,1,1,15
+CUST-0070,2024-01-25,Basic,Korhogo,Grande Entreprise,15000,25,3,1,3
+CUST-0071,2024-07-19,Basic,Yamoussoukro,PME,15000,51,9,0,5
+CUST-0072,2023-04-16,Basic,Bouaké,Startup,15000,21,0,0,20
+CUST-0073,2024-04-21,Basic,Abidjan,PME,15000,30,9,0,8
+CUST-0074,2024-12-03,Basic,Korhogo,Startup,15000,42,8,1,11
+CUST-0075,2024-02-06,Pro,Korhogo,Startup,45000,9,2,0,10
+CUST-0076,2024-12-30,Pro,San-Pédro,PME,45000,55,2,0,0
+CUST-0077,2024-07-09,Pro,Yamoussoukro,Startup,45000,56,9,0,5
+CUST-0078,2023-06-11,Pro,San-Pédro,Startup,45000,11,8,0,18
+CUST-0079,2023-07-21,Pro,San-Pédro,PME,45000,52,9,0,17
+CUST-0080,2023-09-27,Pro,Yamoussoukro,PME,45000,27,2,0,15
+CUST-0081,2023-09-28,Enterprise,Abidjan,PME,120000,5,7,0,15
+CUST-0082,2024-03-31,Basic,San-Pédro,Startup,15000,58,1,1,3
+CUST-0083,2024-04-06,Basic,San-Pédro,Grande Entreprise,15000,19,2,0,8
+CUST-0084,2024-12-27,Basic,Korhogo,Startup,15000,4,1,0,0
+CUST-0085,2023-09-09,Pro,Yamoussoukro,Grande Entreprise,45000,22,0,0,15
+CUST-0086,2024-12-02,Enterprise,Bouaké,PME,120000,8,1,0,0
+CUST-0087,2023-10-23,Basic,Abidjan,Grande Entreprise,15000,57,7,1,10
+CUST-0088,2024-12-25,Enterprise,Abidjan,PME,120000,58,8,1,18
+CUST-0089,2024-12-20,Basic,Yamoussoukro,PME,15000,28,1,0,0
+CUST-0090,2023-12-04,Enterprise,Korhogo,Grande Entreprise,120000,15,6,1,1
+CUST-0091,2023-02-22,Basic,Korhogo,PME,15000,53,4,1,16
+CUST-0092,2023-08-05,Basic,Yamoussoukro,Grande Entreprise,15000,45,2,0,17
+CUST-0093,2023-07-07,Basic,Korhogo,PME,15000,21,8,0,18
+CUST-0094,2024-01-15,Basic,Abidjan,Startup,15000,7,5,1,16
+CUST-0095,2024-05-07,Basic,Abidjan,Startup,15000,58,0,1,10
+CUST-0096,2023-02-10,Basic,Bouaké,PME,15000,19,4,0,23
+CUST-0097,2023-06-06,Pro,Yamoussoukro,PME,45000,50,6,1,1
+CUST-0098,2023-01-15,Pro,San-Pédro,Grande Entreprise,45000,13,3,0,23
+CUST-0099,2023-03-06,Basic,San-Pédro,Startup,15000,38,7,1,4
+CUST-0100,2024-06-04,Pro,Bouaké,Grande Entreprise,45000,36,9,0,7
+CUST-0101,2023-12-10,Pro,Bouaké,PME,45000,49,4,0,12
+CUST-0102,2023-05-09,Basic,Korhogo,PME,15000,33,8,1,3
+CUST-0103,2024-10-09,Basic,Bouaké,Grande Entreprise,15000,10,8,0,2
+CUST-0104,2024-04-16,Basic,Bouaké,PME,15000,53,8,1,5
+CUST-0105,2023-03-04,Basic,San-Pédro,Startup,15000,39,0,0,22
+CUST-0106,2023-05-19,Pro,Korhogo,Grande Entreprise,45000,32,1,1,12
+CUST-0107,2024-05-13,Basic,Bouaké,Startup,15000,30,2,0,7
+CUST-0108,2024-08-15,Pro,Bouaké,Startup,45000,58,3,0,4
+CUST-0109,2024-01-27,Pro,Korhogo,Startup,45000,53,9,0,11
+CUST-0110,2024-11-05,Basic,Yamoussoukro,Grande Entreprise,15000,43,8,1,12
+CUST-0111,2024-02-23,Pro,Korhogo,PME,45000,33,9,0,10
+CUST-0112,2023-10-16,Basic,San-Pédro,Startup,15000,49,5,0,14
+CUST-0113,2024-01-14,Enterprise,Yamoussoukro,Startup,120000,6,0,0,11
+CUST-0114,2024-05-04,Basic,Abidjan,Startup,15000,57,8,1,13
+CUST-0115,2023-08-19,Pro,Korhogo,PME,45000,48,5,0,16
+CUST-0116,2023-02-10,Pro,San-Pédro,PME,45000,53,3,1,12
+CUST-0117,2023-01-28,Basic,Yamoussoukro,Grande Entreprise,15000,22,3,0,23
+CUST-0118,2023-05-15,Pro,Korhogo,PME,45000,45,2,1,16
+CUST-0119,2023-07-20,Enterprise,Bouaké,Grande Entreprise,120000,55,6,0,17
+CUST-0120,2023-02-02,Pro,Korhogo,Grande Entreprise,45000,6,2,1,13
+CUST-0121,2023-02-17,Pro,Abidjan,Grande Entreprise,45000,53,1,0,22
+CUST-0122,2024-05-17,Enterprise,Korhogo,Grande Entreprise,120000,24,9,0,7
+CUST-0123,2024-02-11,Basic,Yamoussoukro,Grande Entreprise,15000,2,7,0,10
+CUST-0124,2024-07-27,Basic,Yamoussoukro,Startup,15000,58,3,1,5
+CUST-0125,2024-12-28,Pro,Korhogo,PME,45000,37,7,0,0
+CUST-0126,2023-04-09,Basic,Yamoussoukro,Startup,15000,19,0,0,21
+CUST-0127,2024-11-14,Pro,Bouaké,Grande Entreprise,45000,33,4,1,4
+CUST-0128,2024-12-26,Enterprise,Korhogo,PME,120000,48,8,1,21
+CUST-0129,2024-06-30,Basic,Bouaké,Startup,15000,43,0,1,15
+CUST-0130,2024-09-04,Basic,Bouaké,Startup,15000,43,3,1,12
+CUST-0131,2024-04-06,Pro,San-Pédro,Grande Entreprise,45000,29,5,0,8
+CUST-0132,2024-10-04,Basic,Korhogo,Startup,15000,16,9,0,2
+CUST-0133,2023-01-05,Pro,Yamoussoukro,Startup,45000,58,7,0,24
+CUST-0134,2023-08-06,Basic,Bouaké,Startup,15000,9,2,1,19
+CUST-0135,2024-05-17,Pro,San-Pédro,Startup,45000,34,4,1,21
+CUST-0136,2024-02-02,Basic,Korhogo,Startup,15000,19,6,0,11
+CUST-0137,2024-01-28,Pro,Korhogo,Grande Entreprise,45000,17,0,0,11
+CUST-0138,2023-07-26,Basic,Abidjan,Grande Entreprise,15000,44,6,1,19
+CUST-0139,2023-01-15,Pro,Abidjan,Startup,45000,43,7,0,23
+CUST-0140,2024-07-07,Basic,Bouaké,Grande Entreprise,15000,26,7,0,5
+CUST-0141,2024-04-05,Pro,Abidjan,Grande Entreprise,45000,58,8,1,21
+CUST-0142,2024-11-21,Enterprise,Bouaké,PME,120000,58,5,0,1
+CUST-0143,2024-07-28,Basic,Yamoussoukro,Startup,15000,48,5,1,11
+CUST-0144,2023-08-29,Basic,Bouaké,Grande Entreprise,15000,35,1,0,16
+CUST-0145,2024-07-17,Basic,Abidjan,Grande Entreprise,15000,22,2,0,5
+CUST-0146,2023-04-06,Pro,Yamoussoukro,Startup,45000,31,3,1,21
+CUST-0147,2024-04-29,Pro,Abidjan,PME,45000,9,3,0,8
+CUST-0148,2024-02-11,Pro,Bouaké,Startup,45000,10,7,0,10
+CUST-0149,2023-08-19,Basic,San-Pédro,PME,15000,37,0,0,16
+CUST-0150,2024-10-16,Basic,Korhogo,Startup,15000,5,9,1,6
+CUST-0151,2023-06-20,Pro,Abidjan,Startup,45000,58,3,1,9
+CUST-0152,2024-06-24,Basic,Bouaké,Startup,15000,40,3,1,1
+CUST-0153,2023-02-05,Enterprise,Yamoussoukro,Startup,120000,46,0,1,12
+CUST-0154,2024-06-08,Basic,Abidjan,PME,15000,33,2,0,6
+CUST-0155,2023-06-09,Pro,Abidjan,PME,45000,35,4,1,14
+CUST-0156,2024-11-29,Basic,Korhogo,Grande Entreprise,15000,36,5,0,1
+CUST-0157,2023-08-31,Basic,Bouaké,Startup,15000,16,8,0,16
+CUST-0158,2023-03-27,Pro,San-Pédro,PME,45000,39,8,0,21
+CUST-0159,2024-07-31,Pro,Yamoussoukro,PME,45000,39,8,1,6
+CUST-0160,2024-11-12,Enterprise,Bouaké,PME,120000,53,0,0,1
+CUST-0161,2024-07-10,Basic,Yamoussoukro,Startup,15000,11,8,0,5
+CUST-0162,2024-07-27,Basic,Abidjan,Grande Entreprise,15000,20,7,0,5
+CUST-0163,2024-10-07,Pro,Korhogo,PME,45000,39,1,1,1
+CUST-0164,2023-01-28,Pro,Korhogo,Startup,45000,18,0,0,23
+CUST-0165,2024-09-11,Basic,San-Pédro,PME,15000,2,0,1,22
+CUST-0166,2024-07-09,Basic,Korhogo,PME,15000,17,5,0,5
+CUST-0167,2023-12-06,Basic,Abidjan,Grande Entreprise,15000,52,8,1,2
+CUST-0168,2023-11-27,Enterprise,San-Pédro,PME,120000,50,6,1,11
+CUST-0169,2024-10-01,Basic,Bouaké,PME,15000,18,4,0,3
+CUST-0170,2024-05-20,Basic,Korhogo,Startup,15000,46,1,1,3
+CUST-0171,2023-12-14,Basic,San-Pédro,Startup,15000,5,0,1,10
+CUST-0172,2024-04-17,Basic,Abidjan,Grande Entreprise,15000,15,1,1,6
+CUST-0173,2023-08-19,Basic,Yamoussoukro,Startup,15000,7,0,0,16
+CUST-0174,2023-07-09,Pro,Yamoussoukro,Startup,45000,47,2,1,6
+CUST-0175,2023-08-13,Basic,Abidjan,Grande Entreprise,15000,17,5,0,16
+CUST-0176,2024-01-20,Pro,Abidjan,PME,45000,51,7,1,20
+CUST-0177,2024-01-12,Basic,Yamoussoukro,Grande Entreprise,15000,47,2,0,11
+CUST-0178,2023-10-10,Pro,San-Pédro,Startup,45000,42,9,1,21
+CUST-0179,2024-09-24,Enterprise,Yamoussoukro,Grande Entreprise,120000,38,8,0,3
+CUST-0180,2024-09-19,Pro,Abidjan,PME,45000,48,9,1,2
+CUST-0181,2023-09-16,Pro,Korhogo,Grande Entreprise,45000,48,4,1,10
+CUST-0182,2023-12-25,Basic,Bouaké,Startup,15000,11,6,1,23
+CUST-0183,2024-12-10,Basic,Korhogo,Startup,15000,44,7,1,6
+CUST-0184,2024-03-31,Pro,Korhogo,Grande Entreprise,45000,9,2,0,9
+CUST-0185,2024-02-15,Enterprise,Abidjan,PME,120000,6,1,0,10
+CUST-0186,2024-10-10,Pro,Yamoussoukro,Grande Entreprise,45000,45,1,0,2
+CUST-0187,2023-11-14,Pro,San-Pédro,PME,45000,54,4,0,13
+CUST-0188,2024-11-07,Pro,Korhogo,PME,45000,0,0,0,1
+CUST-0189,2023-08-13,Basic,Yamoussoukro,Grande Entreprise,15000,48,1,0,16
+CUST-0190,2023-08-22,Basic,San-Pédro,PME,15000,35,8,1,23
+CUST-0191,2024-11-14,Pro,Korhogo,Startup,45000,20,6,1,17
+CUST-0192,2024-10-25,Enterprise,San-Pédro,Grande Entreprise,120000,36,5,0,2
+CUST-0193,2024-01-09,Basic,Yamoussoukro,PME,15000,51,8,1,14
+CUST-0194,2024-11-02,Pro,Bouaké,Startup,45000,23,6,1,5
+CUST-0195,2024-08-30,Basic,Yamoussoukro,Grande Entreprise,15000,54,4,1,23
+CUST-0196,2024-04-16,Pro,Abidjan,Startup,45000,24,8,0,8
+CUST-0197,2023-08-21,Basic,San-Pédro,Startup,15000,6,5,0,16
+CUST-0198,2024-11-22,Basic,Bouaké,Startup,15000,41,5,1,17
+CUST-0199,2023-04-23,Pro,San-Pédro,PME,45000,16,3,0,20
+CUST-0200,2024-05-11,Basic,San-Pédro,Grande Entreprise,15000,28,0,0,7
+CUST-0201,2024-03-17,Pro,Korhogo,Grande Entreprise,45000,29,4,0,9
+CUST-0202,2024-07-17,Pro,Abidjan,PME,45000,6,8,0,5
+CUST-0203,2023-09-25,Enterprise,San-Pédro,Grande Entreprise,120000,32,7,1,2
+CUST-0204,2024-05-24,Basic,Yamoussoukro,Startup,15000,6,7,1,9
+CUST-0205,2024-01-21,Basic,Yamoussoukro,Grande Entreprise,15000,57,4,1,12
+CUST-0206,2024-01-22,Basic,Korhogo,PME,15000,23,8,0,11
+CUST-0207,2023-04-23,Enterprise,Abidjan,Startup,120000,10,2,0,20
+CUST-0208,2024-09-04,Enterprise,Abidjan,PME,120000,8,2,0,3
+CUST-0209,2024-09-16,Pro,Yamoussoukro,Startup,45000,11,0,0,3
+CUST-0210,2023-03-22,Pro,Bouaké,Startup,45000,34,8,0,21
+CUST-0211,2024-11-29,Pro,Korhogo,Grande Entreprise,45000,3,5,0,1
+CUST-0212,2023-04-23,Pro,Korhogo,Startup,45000,35,1,0,20
+CUST-0213,2023-01-02,Basic,Yamoussoukro,PME,15000,27,7,0,24
+CUST-0214,2024-10-03,Pro,Yamoussoukro,Grande Entreprise,45000,56,8,1,19
+CUST-0215,2023-08-08,Basic,Bouaké,PME,15000,12,8,1,22
+CUST-0216,2024-07-19,Pro,Bouaké,Startup,45000,22,1,0,5
+CUST-0217,2023-08-13,Pro,Abidjan,PME,45000,18,1,0,16
+CUST-0218,2024-01-20,Pro,Korhogo,PME,45000,41,6,1,7
+CUST-0219,2024-02-07,Basic,Korhogo,Startup,15000,36,3,0,10
+CUST-0220,2024-09-29,Basic,Yamoussoukro,Grande Entreprise,15000,38,0,1,9
+CUST-0221,2023-05-10,Basic,Abidjan,PME,15000,23,7,1,21
+CUST-0222,2023-02-22,Basic,Korhogo,Startup,15000,15,1,0,22
+CUST-0223,2024-11-14,Basic,Abidjan,Grande Entreprise,15000,32,2,1,16
+CUST-0224,2024-12-30,Enterprise,Abidjan,Grande Entreprise,120000,11,4,0,0
+CUST-0225,2024-11-02,Pro,Yamoussoukro,Grande Entreprise,45000,33,2,1,20
+CUST-0226,2024-12-10,Basic,Abidjan,PME,15000,6,6,1,11
+CUST-0227,2024-02-20,Basic,Bouaké,PME,15000,10,6,0,10
+CUST-0228,2023-09-04,Basic,Bouaké,PME,15000,30,1,0,16
+CUST-0229,2024-03-14,Pro,San-Pédro,Grande Entreprise,45000,28,6,0,9
+CUST-0230,2023-07-22,Pro,Yamoussoukro,PME,45000,12,5,1,12
+CUST-0231,2023-07-03,Enterprise,San-Pédro,Startup,120000,30,9,0,18
+CUST-0232,2023-05-03,Basic,Bouaké,PME,15000,1,8,1,15
+CUST-0233,2024-02-05,Enterprise,San-Pédro,PME,120000,38,8,1,18
+CUST-0234,2023-10-21,Enterprise,Yamoussoukro,Grande Entreprise,120000,14,1,0,14
+CUST-0235,2023-10-07,Basic,Yamoussoukro,PME,15000,56,6,1,19
+CUST-0236,2024-09-01,Enterprise,Abidjan,Startup,120000,10,4,0,4
+CUST-0237,2023-07-17,Basic,Korhogo,Grande Entreprise,15000,33,5,1,16
+CUST-0238,2024-05-25,Pro,Abidjan,Startup,45000,38,0,1,15
+CUST-0239,2023-05-24,Basic,Yamoussoukro,Grande Entreprise,15000,3,6,1,5
+CUST-0240,2024-08-31,Enterprise,Bouaké,Grande Entreprise,120000,10,5,0,4
+CUST-0241,2023-07-20,Enterprise,Bouaké,PME,120000,28,3,0,17
+CUST-0242,2023-05-04,Pro,Abidjan,Startup,45000,1,0,0,20
+CUST-0243,2023-07-06,Pro,Yamoussoukro,Grande Entreprise,45000,15,8,0,18
+CUST-0244,2023-11-22,Basic,Bouaké,PME,15000,38,3,0,13
+CUST-0245,2024-04-08,Basic,Yamoussoukro,Grande Entreprise,15000,12,1,0,8
+CUST-0246,2023-12-15,Basic,Bouaké,Grande Entreprise,15000,36,7,1,11
+CUST-0247,2024-10-21,Basic,Yamoussoukro,Grande Entreprise,15000,16,1,0,2
+CUST-0248,2024-02-07,Pro,San-Pédro,Grande Entreprise,45000,20,4,0,10
+CUST-0249,2023-12-12,Basic,Yamoussoukro,Grande Entreprise,15000,43,5,1,15
+CUST-0250,2024-05-25,Enterprise,Yamoussoukro,Grande Entreprise,120000,59,7,1,18
+CUST-0251,2023-05-27,Pro,Abidjan,PME,45000,18,0,0,19
+CUST-0252,2023-05-28,Pro,San-Pédro,Grande Entreprise,45000,6,0,0,19
+CUST-0253,2024-12-11,Basic,Korhogo,Startup,15000,37,3,1,13
+CUST-0254,2024-05-03,Enterprise,Abidjan,PME,120000,7,4,0,8
+CUST-0255,2024-10-01,Enterprise,Korhogo,Startup,120000,12,8,0,3
+CUST-0256,2024-07-04,Basic,Bouaké,Grande Entreprise,15000,36,6,1,4
+CUST-0257,2023-12-04,Pro,Korhogo,Startup,45000,1,6,0,13
+CUST-0258,2024-10-02,Pro,Yamoussoukro,Grande Entreprise,45000,40,7,0,3
+CUST-0259,2024-04-17,Basic,Korhogo,Grande Entreprise,15000,10,4,1,17
+CUST-0260,2023-05-31,Pro,Abidjan,PME,45000,23,4,0,19
+CUST-0261,2024-02-19,Basic,Abidjan,PME,15000,5,0,0,10
+CUST-0262,2023-10-25,Basic,Korhogo,Grande Entreprise,15000,25,8,0,14
+CUST-0263,2024-09-02,Basic,Abidjan,PME,15000,6,5,0,4
+CUST-0264,2023-09-20,Basic,Abidjan,Startup,15000,56,8,0,15
+CUST-0265,2023-05-24,Basic,Korhogo,PME,15000,38,2,1,4
+CUST-0266,2023-12-12,Basic,San-Pédro,PME,15000,18,4,0,12
+CUST-0267,2024-09-15,Enterprise,San-Pédro,Startup,120000,5,1,0,3
+CUST-0268,2024-07-25,Pro,Bouaké,PME,45000,42,9,1,16
+CUST-0269,2023-01-02,Enterprise,Abidjan,Grande Entreprise,120000,28,4,1,23
+CUST-0270,2023-10-31,Basic,Korhogo,Startup,15000,42,7,1,15
+CUST-0271,2023-09-11,Basic,Abidjan,Grande Entreprise,15000,38,1,0,15
+CUST-0272,2024-10-13,Pro,Yamoussoukro,Startup,45000,1,7,1,14
+CUST-0273,2024-03-28,Basic,Abidjan,Grande Entreprise,15000,18,3,0,9
+CUST-0274,2023-02-06,Basic,Abidjan,Grande Entreprise,15000,3,9,0,23
+CUST-0275,2023-06-09,Pro,San-Pédro,PME,45000,57,9,1,12
+CUST-0276,2023-01-09,Basic,Korhogo,Grande Entreprise,15000,5,0,0,24
+CUST-0277,2023-08-21,Pro,Abidjan,PME,45000,48,4,1,3
+CUST-0278,2023-04-09,Pro,San-Pédro,Startup,45000,56,0,1,10
+CUST-0279,2024-10-20,Basic,Bouaké,Grande Entreprise,15000,36,6,1,8
+CUST-0280,2023-07-27,Basic,San-Pédro,Grande Entreprise,15000,27,7,0,17
+CUST-0281,2023-05-11,Pro,San-Pédro,Startup,45000,29,2,0,20
+CUST-0282,2024-02-08,Basic,San-Pédro,Startup,15000,6,2,0,10
+CUST-0283,2023-06-01,Basic,Abidjan,Grande Entreprise,15000,8,6,0,19
+CUST-0284,2023-02-23,Enterprise,Abidjan,Startup,120000,24,3,0,22
+CUST-0285,2023-04-30,Basic,Bouaké,PME,15000,32,2,0,20
+CUST-0286,2024-11-03,Pro,Yamoussoukro,Startup,45000,0,7,1,6
+CUST-0287,2024-09-19,Enterprise,Yamoussoukro,Startup,120000,50,2,1,22
+CUST-0288,2024-08-09,Basic,Yamoussoukro,Grande Entreprise,15000,5,6,0,4
+CUST-0289,2024-09-16,Basic,Bouaké,PME,15000,17,1,1,14
+CUST-0290,2024-02-24,Basic,Yamoussoukro,Startup,15000,9,0,1,17
+CUST-0291,2024-02-26,Basic,Yamoussoukro,PME,15000,27,5,0,10
+CUST-0292,2023-04-14,Basic,San-Pédro,PME,15000,10,7,1,21
+CUST-0293,2023-09-11,Pro,Abidjan,PME,45000,32,0,0,15
+CUST-0294,2023-08-15,Basic,Abidjan,Grande Entreprise,15000,0,9,1,19
+CUST-0295,2023-04-22,Pro,San-Pédro,Startup,45000,12,8,1,16
+CUST-0296,2024-05-24,Enterprise,San-Pédro,Grande Entreprise,120000,36,2,1,15
+CUST-0297,2024-04-17,Pro,San-Pédro,Startup,45000,19,2,0,8
+CUST-0298,2023-04-09,Pro,Abidjan,Startup,45000,0,3,0,21
+CUST-0299,2023-06-02,Basic,Yamoussoukro,Grande Entreprise,15000,51,0,1,15
+CUST-0300,2023-12-04,Pro,San-Pédro,PME,45000,2,8,0,13
+CUST-0301,2024-12-06,Pro,Bouaké,PME,45000,17,2,0,0
+CUST-0302,2023-06-12,Basic,San-Pédro,Startup,15000,40,9,1,1
+CUST-0303,2024-12-20,Basic,Korhogo,Grande Entreprise,15000,13,3,0,0
+CUST-0304,2024-11-11,Enterprise,San-Pédro,PME,120000,30,0,0,1
+CUST-0305,2023-06-10,Basic,Abidjan,PME,15000,26,3,0,19
+CUST-0306,2024-08-02,Basic,San-Pédro,Startup,15000,16,0,0,5
+CUST-0307,2024-02-02,Basic,Korhogo,Startup,15000,54,4,1,23
+CUST-0308,2023-10-04,Basic,Bouaké,Grande Entreprise,15000,45,4,0,15
+CUST-0309,2024-05-18,Pro,Yamoussoukro,Startup,45000,28,6,0,7
+CUST-0310,2024-01-27,Pro,San-Pédro,PME,45000,35,7,1,23
+CUST-0311,2023-05-15,Pro,Korhogo,PME,45000,36,3,1,12
+CUST-0312,2023-07-14,Basic,Korhogo,PME,15000,25,6,0,17
+CUST-0313,2024-02-05,Basic,Bouaké,PME,15000,52,3,1,10
+CUST-0314,2024-10-01,Basic,Abidjan,Grande Entreprise,15000,16,2,1,14
+CUST-0315,2023-02-02,Basic,San-Pédro,Grande Entreprise,15000,21,5,0,23
+CUST-0316,2024-11-18,Basic,Korhogo,Startup,15000,24,3,0,1
+CUST-0317,2024-04-04,Pro,Bouaké,Startup,45000,1,2,0,9
+CUST-0318,2024-04-14,Basic,Yamoussoukro,Startup,15000,54,8,1,10
+CUST-0319,2024-01-10,Pro,Korhogo,Grande Entreprise,45000,21,4,0,11
+CUST-0320,2023-01-22,Basic,Bouaké,PME,15000,4,6,1,10
+CUST-0321,2024-10-31,Basic,Abidjan,Startup,15000,3,5,1,20
+CUST-0322,2023-02-07,Basic,Abidjan,PME,15000,35,9,1,11
+CUST-0323,2023-08-18,Enterprise,Korhogo,Startup,120000,5,4,0,16
+CUST-0324,2023-12-31,Pro,Korhogo,Startup,45000,51,6,1,22
+CUST-0325,2024-07-16,Enterprise,San-Pédro,Startup,120000,20,5,0,5
+CUST-0326,2024-03-13,Basic,Bouaké,Startup,15000,12,9,0,9
+CUST-0327,2023-10-10,Basic,Korhogo,Startup,15000,53,1,0,14
+CUST-0328,2023-01-27,Pro,San-Pédro,PME,45000,36,2,1,16
+CUST-0329,2023-08-14,Basic,San-Pédro,Startup,15000,54,1,1,9
+CUST-0330,2023-10-04,Pro,Korhogo,PME,45000,24,2,1,15
+CUST-0331,2024-08-31,Basic,Abidjan,Grande Entreprise,15000,25,0,0,4
+CUST-0332,2023-10-11,Basic,Bouaké,Startup,15000,54,7,1,14
+CUST-0333,2024-04-25,Basic,Bouaké,PME,15000,38,5,1,19
+CUST-0334,2024-03-28,Basic,Abidjan,Grande Entreprise,15000,19,1,0,9
+CUST-0335,2024-10-20,Pro,Korhogo,Grande Entreprise,45000,32,7,0,2
+CUST-0336,2024-05-30,Basic,Bouaké,Grande Entreprise,15000,13,5,0,7
+CUST-0337,2024-06-30,Basic,Korhogo,PME,15000,55,6,1,9
+CUST-0338,2023-07-11,Basic,Korhogo,Startup,15000,35,0,1,4
+CUST-0339,2023-02-18,Basic,San-Pédro,Startup,15000,16,6,0,22
+CUST-0340,2024-05-26,Pro,Abidjan,PME,45000,20,2,0,7
+CUST-0341,2023-01-17,Enterprise,Korhogo,Startup,120000,45,7,1,21
+CUST-0342,2023-06-21,Enterprise,Yamoussoukro,PME,120000,15,5,0,18
+CUST-0343,2023-08-08,Pro,Abidjan,Startup,45000,45,3,1,7
+CUST-0344,2023-06-07,Basic,Bouaké,Grande Entreprise,15000,15,7,0,19
+CUST-0345,2024-04-21,Pro,San-Pédro,Startup,45000,55,8,0,8
+CUST-0346,2023-02-15,Basic,Bouaké,PME,15000,19,9,1,22
+CUST-0347,2024-01-08,Basic,Bouaké,PME,15000,28,1,0,11
+CUST-0348,2024-06-01,Pro,Abidjan,Grande Entreprise,45000,27,5,0,7
+CUST-0349,2023-04-09,Basic,Bouaké,PME,15000,7,4,0,21
+CUST-0350,2023-02-06,Enterprise,Korhogo,Startup,120000,23,4,0,23
+CUST-0351,2023-10-07,Basic,Bouaké,Startup,15000,2,9,0,15
+CUST-0352,2023-12-15,Pro,San-Pédro,Grande Entreprise,45000,24,2,0,12
+CUST-0353,2024-05-11,Pro,San-Pédro,PME,45000,18,7,1,8
+CUST-0354,2023-10-29,Enterprise,Yamoussoukro,Grande Entreprise,120000,32,7,0,14
+CUST-0355,2023-06-30,Pro,San-Pédro,Startup,45000,1,4,0,18
+CUST-0356,2024-08-29,Pro,Bouaké,Grande Entreprise,45000,14,7,1,8
+CUST-0357,2023-04-09,Basic,San-Pédro,PME,15000,21,9,1,19
+CUST-0358,2024-11-30,Pro,Abidjan,Grande Entreprise,45000,59,7,1,15
+CUST-0359,2023-04-26,Basic,San-Pédro,PME,15000,9,2,0,20
+CUST-0360,2023-07-10,Pro,Korhogo,PME,45000,17,1,1,16
+CUST-0361,2023-09-10,Pro,Abidjan,Startup,45000,21,8,0,15
+CUST-0362,2023-06-10,Pro,Yamoussoukro,Startup,45000,45,1,0,19
+CUST-0363,2023-09-13,Basic,Korhogo,Startup,15000,48,8,1,22
+CUST-0364,2023-11-19,Basic,Bouaké,PME,15000,26,3,0,13
+CUST-0365,2023-05-08,Pro,Bouaké,Grande Entreprise,45000,12,1,0,20
+CUST-0366,2023-01-18,Basic,Bouaké,PME,15000,32,9,1,23
+CUST-0367,2024-07-19,Basic,Korhogo,Startup,15000,4,0,1,9
+CUST-0368,2024-07-23,Basic,Korhogo,Startup,15000,25,3,1,12
+CUST-0369,2023-11-19,Enterprise,Korhogo,Grande Entreprise,120000,12,8,0,13
+CUST-0370,2024-11-16,Pro,Abidjan,Startup,45000,26,8,1,16
+CUST-0371,2024-09-17,Basic,Abidjan,Startup,15000,56,3,1,4
+CUST-0372,2023-10-15,Basic,Bouaké,Startup,15000,13,8,0,14
+CUST-0373,2024-10-24,Basic,San-Pédro,Grande Entreprise,15000,23,5,0,2
+CUST-0374,2024-09-30,Pro,Bouaké,PME,45000,2,0,0,3
+CUST-0375,2023-06-04,Pro,Yamoussoukro,Startup,45000,46,9,1,5
+CUST-0376,2024-05-04,Basic,Abidjan,Grande Entreprise,15000,50,5,1,8
+CUST-0377,2024-01-21,Basic,Korhogo,Startup,15000,48,8,1,1
+CUST-0378,2023-04-14,Basic,Abidjan,Grande Entreprise,15000,29,1,0,20
+CUST-0379,2024-01-28,Pro,Korhogo,Startup,45000,34,5,0,11
+CUST-0380,2023-09-03,Pro,Yamoussoukro,Grande Entreprise,45000,47,1,0,16
+CUST-0381,2023-06-25,Basic,Yamoussoukro,Startup,15000,13,3,0,18
+CUST-0382,2023-02-08,Basic,Abidjan,PME,15000,11,7,0,23
+CUST-0383,2024-04-21,Basic,Korhogo,Startup,15000,27,6,0,8
+CUST-0384,2024-11-12,Enterprise,Yamoussoukro,Grande Entreprise,120000,43,8,1,6
+CUST-0385,2024-06-21,Basic,Bouaké,Startup,15000,28,6,0,6
+CUST-0386,2024-02-12,Pro,Bouaké,PME,45000,42,0,0,10
+CUST-0387,2024-06-08,Pro,Korhogo,Startup,45000,16,1,0,6
+CUST-0388,2024-05-20,Basic,Abidjan,Grande Entreprise,15000,39,5,1,15
+CUST-0389,2023-02-05,Basic,Yamoussoukro,Grande Entreprise,15000,48,6,0,23
+CUST-0390,2024-11-15,Basic,Abidjan,PME,15000,20,2,0,1
+CUST-0391,2023-01-20,Pro,Bouaké,Grande Entreprise,45000,56,8,0,23
+CUST-0392,2023-11-17,Pro,Yamoussoukro,Startup,45000,22,6,0,13
+CUST-0393,2024-05-26,Pro,Abidjan,Startup,45000,19,5,0,7
+CUST-0394,2024-02-04,Pro,San-Pédro,Startup,45000,10,5,0,11
+CUST-0395,2024-10-15,Basic,Korhogo,Grande Entreprise,15000,56,0,1,4
+CUST-0396,2024-04-15,Enterprise,Korhogo,Startup,120000,56,4,1,21
+CUST-0397,2023-05-23,Pro,San-Pédro,Startup,45000,33,9,1,11
+CUST-0398,2023-04-02,Basic,Bouaké,Startup,15000,9,2,0,21
+CUST-0399,2023-12-20,Enterprise,Yamoussoukro,PME,120000,9,6,0,12
+CUST-0400,2024-12-27,Pro,Korhogo,Grande Entreprise,45000,42,9,1,5
+CUST-0401,2023-02-20,Pro,San-Pédro,Grande Entreprise,45000,59,2,1,18
+CUST-0402,2024-10-26,Pro,San-Pédro,Grande Entreprise,45000,5,4,0,2
+CUST-0403,2024-11-28,Pro,Bouaké,PME,45000,35,6,1,15
+CUST-0404,2024-07-28,Pro,Bouaké,Grande Entreprise,45000,23,2,0,5
+CUST-0405,2023-07-09,Basic,Abidjan,PME,15000,11,9,0,18
+CUST-0406,2023-05-05,Basic,Korhogo,PME,15000,42,1,1,18
+CUST-0407,2023-05-30,Enterprise,Abidjan,Grande Entreprise,120000,54,5,1,20
+CUST-0408,2023-11-10,Basic,San-Pédro,Startup,15000,22,7,1,13
+CUST-0409,2024-07-23,Basic,Yamoussoukro,Startup,15000,26,3,0,5
+CUST-0410,2023-12-08,Basic,Yamoussoukro,Grande Entreprise,15000,57,8,1,5
+CUST-0411,2023-11-01,Basic,Bouaké,Grande Entreprise,15000,56,7,1,1
+CUST-0412,2024-11-22,Pro,Yamoussoukro,PME,45000,44,6,1,22
+CUST-0413,2024-11-12,Enterprise,Yamoussoukro,Grande Entreprise,120000,36,6,0,1
+CUST-0414,2023-02-23,Basic,Yamoussoukro,PME,15000,5,2,1,18
+CUST-0415,2024-03-19,Basic,San-Pédro,Grande Entreprise,15000,0,5,0,9
+CUST-0416,2024-09-04,Basic,Yamoussoukro,Startup,15000,5,4,0,3
+CUST-0417,2023-09-21,Enterprise,Yamoussoukro,Startup,120000,49,0,0,15
+CUST-0418,2023-02-22,Pro,Yamoussoukro,Grande Entreprise,45000,21,2,0,22
+CUST-0419,2024-07-25,Basic,Abidjan,PME,15000,40,0,1,14
+CUST-0420,2024-09-11,Pro,San-Pédro,Startup,45000,23,3,0,3
+CUST-0421,2023-01-05,Enterprise,Bouaké,PME,120000,24,9,1,5
+CUST-0422,2023-04-13,Pro,Abidjan,Grande Entreprise,45000,14,2,0,20
+CUST-0423,2023-07-15,Enterprise,Korhogo,Grande Entreprise,120000,25,3,0,17
+CUST-0424,2023-12-16,Basic,San-Pédro,Startup,15000,7,8,1,6
+CUST-0425,2023-02-16,Pro,San-Pédro,Grande Entreprise,45000,50,2,0,22
+CUST-0426,2024-10-17,Basic,Korhogo,Startup,15000,23,5,0,2
+CUST-0427,2023-09-26,Pro,Korhogo,PME,45000,47,5,1,16
+CUST-0428,2024-01-05,Pro,Korhogo,Startup,45000,37,6,1,22
+CUST-0429,2024-09-27,Pro,Bouaké,Startup,45000,5,8,0,3
+CUST-0430,2023-04-16,Pro,Yamoussoukro,PME,45000,53,6,1,21
+CUST-0431,2024-10-31,Basic,San-Pédro,Startup,15000,34,0,1,12
+CUST-0432,2024-10-20,Pro,Yamoussoukro,Startup,45000,41,7,0,2
+CUST-0433,2024-10-18,Enterprise,Yamoussoukro,Grande Entreprise,120000,0,4,0,2
+CUST-0434,2023-04-30,Enterprise,Korhogo,PME,120000,59,8,1,20
+CUST-0435,2024-08-26,Basic,Bouaké,Startup,15000,45,9,1,18
+CUST-0436,2023-02-27,Basic,Abidjan,PME,15000,35,4,1,2
+CUST-0437,2023-12-12,Basic,Bouaké,PME,15000,57,4,0,12
+CUST-0438,2024-04-18,Pro,Yamoussoukro,Startup,45000,11,1,0,8
+CUST-0439,2023-04-27,Pro,Bouaké,Grande Entreprise,45000,37,2,1,23
+CUST-0440,2023-05-07,Basic,Korhogo,PME,15000,10,9,0,20
+CUST-0441,2024-01-28,Pro,Abidjan,Startup,45000,11,8,0,11
+CUST-0442,2024-10-02,Pro,Korhogo,PME,45000,41,6,1,21
+CUST-0443,2023-02-27,Pro,Abidjan,Grande Entreprise,45000,49,0,0,22
+CUST-0444,2024-09-25,Pro,Yamoussoukro,Grande Entreprise,45000,38,2,0,3
+CUST-0445,2024-05-27,Pro,Abidjan,Grande Entreprise,45000,6,1,1,23
+CUST-0446,2023-04-06,Pro,Abidjan,Startup,45000,10,0,0,21
+CUST-0447,2024-09-29,Basic,Abidjan,Startup,15000,35,8,1,13
+CUST-0448,2023-04-28,Pro,Bouaké,Grande Entreprise,45000,51,7,0,20
+CUST-0449,2024-07-13,Pro,Bouaké,Startup,45000,30,4,0,5
+CUST-0450,2024-08-23,Enterprise,Yamoussoukro,Grande Entreprise,120000,32,1,1,17
+CUST-0451,2024-05-02,Pro,Abidjan,Startup,45000,12,0,0,8
+CUST-0452,2023-08-25,Pro,San-Pédro,Grande Entreprise,45000,17,6,0,16
+CUST-0453,2023-09-29,Basic,Yamoussoukro,PME,15000,40,1,1,17
+CUST-0454,2023-07-08,Basic,Abidjan,Grande Entreprise,15000,57,0,1,16
+CUST-0455,2024-12-04,Basic,Abidjan,Grande Entreprise,15000,55,1,1,21
+CUST-0456,2024-03-22,Basic,Bouaké,Startup,15000,23,6,1,18
+CUST-0457,2024-08-03,Pro,Yamoussoukro,Startup,45000,8,6,0,5
+CUST-0458,2023-09-04,Enterprise,Abidjan,Startup,120000,30,9,0,16
+CUST-0459,2023-03-17,Basic,Abidjan,Startup,15000,54,5,1,8
+CUST-0460,2023-06-03,Basic,Yamoussoukro,Startup,15000,40,4,1,3
+CUST-0461,2024-10-17,Pro,San-Pédro,Startup,45000,9,2,0,2
+CUST-0462,2024-03-10,Basic,Yamoussoukro,PME,15000,59,2,1,17
+CUST-0463,2023-03-27,Pro,Yamoussoukro,Grande Entreprise,45000,1,8,0,21
+CUST-0464,2024-11-27,Pro,San-Pédro,Grande Entreprise,45000,37,3,0,1
+CUST-0465,2023-10-12,Pro,Yamoussoukro,Grande Entreprise,45000,14,8,1,18
+CUST-0466,2023-08-08,Basic,Abidjan,PME,15000,2,3,0,17
+CUST-0467,2023-03-10,Basic,Yamoussoukro,Grande Entreprise,15000,42,1,0,22
+CUST-0468,2023-02-16,Pro,San-Pédro,PME,45000,30,3,0,22
+CUST-0469,2023-04-04,Pro,Korhogo,PME,45000,5,5,0,21
+CUST-0470,2024-03-28,Basic,Yamoussoukro,PME,15000,2,5,0,9
+CUST-0471,2023-07-23,Pro,Bouaké,Grande Entreprise,45000,55,4,1,23
+CUST-0472,2023-08-06,Basic,Abidjan,PME,15000,10,0,0,17
+CUST-0473,2024-04-18,Pro,Abidjan,Grande Entreprise,45000,14,2,0,8
+CUST-0474,2024-03-07,Basic,Bouaké,Grande Entreprise,15000,44,4,1,6
+CUST-0475,2023-12-07,Enterprise,Bouaké,Startup,120000,51,5,0,13
+CUST-0476,2024-07-04,Basic,Yamoussoukro,Startup,15000,27,0,1,8
+CUST-0477,2024-09-03,Basic,Bouaké,PME,15000,9,8,0,3
+CUST-0478,2023-10-16,Basic,Korhogo,PME,15000,37,2,1,23
+CUST-0479,2023-09-11,Basic,San-Pédro,Grande Entreprise,15000,46,9,1,13
+CUST-0480,2023-12-23,Enterprise,Bouaké,PME,120000,56,2,1,8
+CUST-0481,2023-01-23,Enterprise,Bouaké,PME,120000,49,1,0,23
+CUST-0482,2024-06-05,Basic,Korhogo,Grande Entreprise,15000,49,7,0,6
+CUST-0483,2023-04-10,Basic,Abidjan,PME,15000,6,2,0,21
+CUST-0484,2023-06-29,Pro,Abidjan,PME,45000,14,5,0,18
+CUST-0485,2023-08-11,Enterprise,Yamoussoukro,Grande Entreprise,120000,17,1,0,16
+CUST-0486,2024-10-20,Pro,Korhogo,Grande Entreprise,45000,17,6,1,19
+CUST-0487,2024-03-17,Basic,San-Pédro,Startup,15000,51,3,1,6
+CUST-0488,2024-08-30,Basic,San-Pédro,Grande Entreprise,15000,40,8,1,23
+CUST-0489,2023-11-21,Pro,Korhogo,Startup,45000,23,9,0,13
+CUST-0490,2024-05-30,Basic,San-Pédro,PME,15000,1,8,1,15
+CUST-0491,2023-01-16,Pro,Abidjan,Grande Entreprise,45000,39,6,0,23
+CUST-0492,2023-12-02,Basic,San-Pédro,Grande Entreprise,15000,19,7,0,13
+CUST-0493,2023-09-15,Pro,San-Pédro,Grande Entreprise,45000,33,2,1,10
+CUST-0494,2024-05-11,Basic,Korhogo,PME,15000,42,4,1,17
+CUST-0495,2023-06-09,Pro,Korhogo,Startup,45000,25,1,0,19
+CUST-0496,2024-04-19,Basic,San-Pédro,PME,15000,6,9,0,8
+CUST-0497,2024-10-25,Pro,Bouaké,PME,45000,37,6,1,1
+CUST-0498,2024-11-20,Basic,Korhogo,Grande Entreprise,15000,29,7,1,7
+CUST-0499,2024-11-05,Pro,Yamoussoukro,Startup,45000,41,8,0,1
+CUST-0500,2024-01-15,Pro,Yamoussoukro,PME,45000,4,6,0,11
+CUST-0501,2024-06-28,Pro,Abidjan,Grande Entreprise,45000,10,9,1,13
+CUST-0502,2024-11-21,Pro,San-Pédro,PME,45000,0,9,0,1
+CUST-0503,2024-03-02,Pro,Bouaké,PME,45000,33,7,1,3
+CUST-0504,2024-09-04,Pro,Abidjan,Grande Entreprise,45000,55,8,0,3
+CUST-0505,2023-09-25,Basic,San-Pédro,Grande Entreprise,15000,0,5,0,15
+CUST-0506,2024-07-30,Pro,Korhogo,Startup,45000,18,9,1,19
+CUST-0507,2024-02-21,Basic,Yamoussoukro,PME,15000,1,1,0,10
+CUST-0508,2023-06-17,Basic,Bouaké,Grande Entreprise,15000,20,1,0,18
+CUST-0509,2023-02-12,Basic,Yamoussoukro,Grande Entreprise,15000,19,3,0,22
+CUST-0510,2024-07-09,Basic,Korhogo,Startup,15000,22,8,1,15
+CUST-0511,2023-10-12,Pro,San-Pédro,Startup,45000,20,6,0,14
+CUST-0512,2024-02-01,Pro,Korhogo,Grande Entreprise,45000,23,1,0,11
+CUST-0513,2023-01-12,Pro,Korhogo,Startup,45000,3,7,1,5
+CUST-0514,2024-08-29,Pro,Yamoussoukro,Grande Entreprise,45000,11,6,0,4
+CUST-0515,2023-10-29,Basic,Bouaké,PME,15000,21,8,1,11
+CUST-0516,2023-09-10,Basic,Korhogo,Startup,15000,19,7,0,15
+CUST-0517,2024-05-13,Basic,Yamoussoukro,PME,15000,17,2,1,22
+CUST-0518,2023-02-04,Basic,Bouaké,PME,15000,0,0,1,18
+CUST-0519,2024-12-27,Basic,San-Pédro,PME,15000,29,1,0,0
+CUST-0520,2023-03-31,Basic,San-Pédro,Grande Entreprise,15000,32,1,0,21
+CUST-0521,2024-08-27,Pro,Abidjan,PME,45000,23,3,0,4
+CUST-0522,2024-08-24,Pro,Yamoussoukro,PME,45000,13,5,0,4
+CUST-0523,2024-02-22,Enterprise,Bouaké,PME,120000,35,3,1,3
+CUST-0524,2023-04-25,Enterprise,Korhogo,Grande Entreprise,120000,4,8,0,20
+CUST-0525,2024-09-08,Pro,San-Pédro,PME,45000,10,3,0,3
+CUST-0526,2023-07-15,Basic,Bouaké,PME,15000,23,5,1,6
+CUST-0527,2024-05-15,Pro,Yamoussoukro,Startup,45000,59,5,0,7
+CUST-0528,2024-09-17,Pro,Abidjan,Grande Entreprise,45000,30,9,1,3
+CUST-0529,2024-05-07,Basic,San-Pédro,PME,15000,54,9,0,7
+CUST-0530,2023-03-16,Basic,Bouaké,Startup,15000,12,0,0,21
+CUST-0531,2024-02-17,Pro,Bouaké,Grande Entreprise,45000,15,7,0,10
+CUST-0532,2024-01-11,Basic,Bouaké,Grande Entreprise,15000,23,2,0,11
+CUST-0533,2024-02-24,Pro,Yamoussoukro,Grande Entreprise,45000,12,5,0,10
+CUST-0534,2024-12-29,Pro,Yamoussoukro,Grande Entreprise,45000,23,2,0,0
+CUST-0535,2023-10-04,Basic,Yamoussoukro,Grande Entreprise,15000,53,1,1,5
+CUST-0536,2024-11-06,Basic,Korhogo,Grande Entreprise,15000,25,4,1,9
+CUST-0537,2024-01-29,Basic,Bouaké,PME,15000,1,0,0,11
+CUST-0538,2024-04-01,Basic,San-Pédro,PME,15000,15,8,0,9
+CUST-0539,2023-07-11,Basic,Yamoussoukro,PME,15000,37,6,1,19
+CUST-0540,2024-11-19,Pro,Yamoussoukro,PME,45000,45,2,1,13
+CUST-0541,2023-04-09,Basic,Bouaké,Startup,15000,0,3,0,21
+CUST-0542,2024-07-01,Pro,Yamoussoukro,PME,45000,48,5,0,6
+CUST-0543,2023-04-06,Basic,Korhogo,Grande Entreprise,15000,10,2,1,6
+CUST-0544,2024-10-25,Enterprise,Korhogo,PME,120000,50,6,1,11
+CUST-0545,2024-10-24,Basic,Yamoussoukro,PME,15000,34,5,1,21
+CUST-0546,2023-07-09,Basic,Bouaké,Grande Entreprise,15000,42,8,1,21
+CUST-0547,2023-02-06,Enterprise,Bouaké,PME,120000,28,4,0,23
+CUST-0548,2024-01-04,Pro,Bouaké,PME,45000,36,3,0,12
+CUST-0549,2024-11-25,Basic,Abidjan,PME,15000,16,2,0,1
+CUST-0550,2024-06-08,Pro,Yamoussoukro,Startup,45000,57,9,1,14
+CUST-0551,2023-10-06,Basic,Bouaké,PME,15000,53,0,0,15
+CUST-0552,2023-08-05,Basic,Korhogo,Grande Entreprise,15000,38,2,1,6
+CUST-0553,2023-09-30,Basic,San-Pédro,Grande Entreprise,15000,41,2,1,6
+CUST-0554,2023-03-03,Basic,San-Pédro,PME,15000,27,6,1,17
+CUST-0555,2024-08-18,Pro,Bouaké,PME,45000,28,6,0,4
+CUST-0556,2024-12-29,Basic,San-Pédro,PME,15000,42,0,1,11
+CUST-0557,2023-12-08,Basic,San-Pédro,Grande Entreprise,15000,2,2,0,12
+CUST-0558,2024-02-01,Pro,Abidjan,Grande Entreprise,45000,51,7,1,15
+CUST-0559,2024-11-29,Pro,Korhogo,Startup,45000,9,8,0,1
+CUST-0560,2023-01-19,Basic,Korhogo,Startup,15000,58,6,1,9
+CUST-0561,2023-06-26,Pro,Abidjan,Startup,45000,41,6,0,18
+CUST-0562,2024-09-03,Basic,Abidjan,Grande Entreprise,15000,13,7,0,3
+CUST-0563,2024-01-31,Pro,San-Pédro,Startup,45000,11,5,0,11
+CUST-0564,2024-03-20,Pro,Yamoussoukro,PME,45000,46,2,1,21
+CUST-0565,2023-08-21,Enterprise,San-Pédro,PME,120000,41,0,1,17
+CUST-0566,2023-03-17,Basic,Abidjan,Grande Entreprise,15000,29,6,1,7
+CUST-0567,2023-09-22,Basic,Korhogo,Startup,15000,31,0,1,7
+CUST-0568,2024-03-30,Basic,San-Pédro,PME,15000,31,0,1,21
+CUST-0569,2024-12-18,Basic,Yamoussoukro,Grande Entreprise,15000,41,8,1,1
+CUST-0570,2024-01-19,Basic,San-Pédro,Startup,15000,31,9,1,8
+CUST-0571,2024-07-17,Enterprise,Bouaké,PME,120000,25,6,0,5
+CUST-0572,2024-05-20,Basic,San-Pédro,Startup,15000,50,3,1,5
+CUST-0573,2024-01-02,Basic,Abidjan,Grande Entreprise,15000,0,5,0,12
+CUST-0574,2023-05-24,Pro,Korhogo,Startup,45000,55,0,0,19
+CUST-0575,2023-03-10,Basic,Korhogo,Grande Entreprise,15000,57,6,1,19
+CUST-0576,2023-04-09,Pro,Abidjan,Startup,45000,41,5,1,8
+CUST-0577,2024-01-31,Basic,Bouaké,PME,15000,1,3,0,11
+CUST-0578,2023-01-25,Basic,Abidjan,Grande Entreprise,15000,16,6,1,17
+CUST-0579,2024-04-13,Basic,San-Pédro,Grande Entreprise,15000,29,2,0,8
+CUST-0580,2024-04-28,Basic,Abidjan,Grande Entreprise,15000,55,0,0,8
+CUST-0581,2024-07-18,Enterprise,Abidjan,Startup,120000,38,3,1,19
+CUST-0582,2023-05-31,Basic,Bouaké,Startup,15000,6,2,1,12
+CUST-0583,2023-05-24,Pro,San-Pédro,PME,45000,51,0,0,19
+CUST-0584,2024-07-22,Basic,Yamoussoukro,Grande Entreprise,15000,26,1,0,5
+CUST-0585,2023-02-08,Basic,Yamoussoukro,Grande Entreprise,15000,8,4,0,23
+CUST-0586,2023-04-19,Enterprise,Korhogo,Startup,120000,21,7,0,20
+CUST-0587,2024-11-23,Basic,Abidjan,Startup,15000,33,0,1,23
+CUST-0588,2023-02-11,Pro,Korhogo,PME,45000,45,3,1,15
+CUST-0589,2023-07-05,Enterprise,Bouaké,PME,120000,48,3,1,4
+CUST-0590,2024-02-02,Pro,Yamoussoukro,Startup,45000,0,4,0,11
+CUST-0591,2023-08-11,Enterprise,Abidjan,Grande Entreprise,120000,8,6,0,16
+CUST-0592,2024-09-25,Basic,Bouaké,PME,15000,19,7,1,23
+CUST-0593,2023-05-13,Basic,Bouaké,Startup,15000,52,5,1,12
+CUST-0594,2023-06-12,Basic,Abidjan,Startup,15000,18,0,0,18
+CUST-0595,2023-08-03,Pro,Bouaké,Grande Entreprise,45000,35,6,1,13
+CUST-0596,2023-08-23,Enterprise,Abidjan,Startup,120000,59,2,1,14
+CUST-0597,2024-10-19,Basic,Abidjan,Startup,15000,39,5,1,5
+CUST-0598,2024-08-10,Pro,San-Pédro,PME,45000,44,7,0,4
+CUST-0599,2023-01-09,Basic,Korhogo,Startup,15000,3,6,0,24
+CUST-0600,2023-03-15,Pro,Bouaké,Startup,45000,8,9,0,21
+CUST-0601,2024-05-06,Basic,Bouaké,PME,15000,40,5,1,22
+CUST-0602,2023-09-10,Enterprise,San-Pédro,Grande Entreprise,120000,21,8,1,16
+CUST-0603,2023-08-18,Pro,San-Pédro,Grande Entreprise,45000,17,8,0,16
+CUST-0604,2024-06-02,Basic,San-Pédro,PME,15000,11,0,0,7
+CUST-0605,2023-06-23,Basic,Yamoussoukro,PME,15000,41,0,0,18
+CUST-0606,2024-10-14,Basic,Yamoussoukro,Grande Entreprise,15000,42,0,1,7
+CUST-0607,2023-06-17,Basic,Yamoussoukro,Grande Entreprise,15000,38,7,1,15
+CUST-0608,2023-06-19,Basic,Abidjan,Grande Entreprise,15000,8,9,0,18
+CUST-0609,2024-01-28,Enterprise,Bouaké,Grande Entreprise,120000,5,6,0,11
+CUST-0610,2024-09-25,Pro,Korhogo,Grande Entreprise,45000,18,2,0,3
+CUST-0611,2023-07-13,Pro,Abidjan,PME,45000,47,1,1,13
+CUST-0612,2024-05-31,Basic,Bouaké,Startup,15000,46,3,0,7
+CUST-0613,2023-01-29,Enterprise,Bouaké,Grande Entreprise,120000,6,2,0,23
+CUST-0614,2023-06-14,Pro,San-Pédro,Grande Entreprise,45000,15,6,0,18
+CUST-0615,2024-02-26,Basic,San-Pédro,Startup,15000,4,9,0,10
+CUST-0616,2023-12-05,Pro,Abidjan,Startup,45000,15,7,1,16
+CUST-0617,2024-10-09,Pro,San-Pédro,Startup,45000,0,5,0,2
+CUST-0618,2024-05-10,Basic,Bouaké,Startup,15000,50,2,0,7
+CUST-0619,2023-12-31,Basic,San-Pédro,Startup,15000,36,5,1,12
+CUST-0620,2023-12-08,Basic,Yamoussoukro,Startup,15000,38,1,1,7
+CUST-0621,2024-05-14,Basic,San-Pédro,PME,15000,18,6,1,16
+CUST-0622,2024-10-18,Enterprise,Bouaké,Startup,120000,53,9,1,23
+CUST-0623,2024-05-25,Pro,Abidjan,Startup,45000,36,6,1,23
+CUST-0624,2023-11-23,Pro,Korhogo,PME,45000,16,3,0,13
+CUST-0625,2023-08-05,Basic,San-Pédro,Startup,15000,25,7,1,13
+CUST-0626,2023-10-28,Basic,Bouaké,Grande Entreprise,15000,21,3,0,14
+CUST-0627,2023-05-12,Pro,Korhogo,Grande Entreprise,45000,7,6,1,23
+CUST-0628,2023-03-11,Pro,Korhogo,Startup,45000,32,3,1,3
+CUST-0629,2023-09-09,Basic,Yamoussoukro,PME,15000,1,4,0,15
+CUST-0630,2024-02-19,Pro,Korhogo,Grande Entreprise,45000,29,6,0,10
+CUST-0631,2024-03-20,Pro,Bouaké,PME,45000,46,9,1,15
+CUST-0632,2023-07-01,Basic,Bouaké,Grande Entreprise,15000,19,2,0,18
+CUST-0633,2023-06-16,Basic,San-Pédro,Startup,15000,59,9,1,3
+CUST-0634,2023-04-01,Pro,San-Pédro,PME,45000,17,4,0,21
+CUST-0635,2024-12-14,Basic,San-Pédro,PME,15000,42,2,0,0
+CUST-0636,2024-06-14,Basic,Korhogo,PME,15000,56,4,1,7
+CUST-0637,2023-02-08,Basic,Korhogo,Grande Entreprise,15000,9,2,0,23
+CUST-0638,2023-05-06,Basic,Yamoussoukro,Grande Entreprise,15000,23,9,0,20
+CUST-0639,2024-03-26,Pro,San-Pédro,Grande Entreprise,45000,55,6,1,18
+CUST-0640,2023-06-22,Pro,Abidjan,Startup,45000,3,0,0,18
+CUST-0641,2024-10-14,Basic,Yamoussoukro,Grande Entreprise,15000,36,8,1,14
+CUST-0642,2023-08-08,Enterprise,Abidjan,Startup,120000,3,8,1,18
+CUST-0643,2024-09-29,Enterprise,Korhogo,PME,120000,12,4,0,3
+CUST-0644,2023-02-27,Enterprise,Yamoussoukro,PME,120000,24,8,1,19
+CUST-0645,2024-10-21,Basic,Yamoussoukro,Startup,15000,12,9,1,14
+CUST-0646,2024-04-20,Basic,Bouaké,Grande Entreprise,15000,17,5,0,8
+CUST-0647,2024-03-31,Enterprise,Korhogo,Startup,120000,58,4,1,20
+CUST-0648,2023-12-27,Pro,Korhogo,PME,45000,23,2,0,12
+CUST-0649,2023-01-01,Basic,Yamoussoukro,PME,15000,1,7,0,24
+CUST-0650,2024-01-22,Basic,Korhogo,Startup,15000,47,3,1,6
+CUST-0651,2023-12-14,Basic,Yamoussoukro,Grande Entreprise,15000,32,9,1,8
+CUST-0652,2023-07-09,Enterprise,Bouaké,Grande Entreprise,120000,57,2,1,7
+CUST-0653,2024-05-19,Pro,Yamoussoukro,Startup,45000,18,5,0,7
+CUST-0654,2023-07-10,Basic,Korhogo,Startup,15000,8,7,0,18
+CUST-0655,2024-05-22,Basic,Korhogo,Grande Entreprise,15000,27,8,1,20
+CUST-0656,2024-01-04,Pro,Yamoussoukro,PME,45000,34,5,1,18
+CUST-0657,2024-02-13,Pro,Yamoussoukro,Startup,45000,56,4,0,10
+CUST-0658,2023-04-27,Basic,Yamoussoukro,Grande Entreprise,15000,38,1,0,20
+CUST-0659,2023-05-14,Pro,San-Pédro,Grande Entreprise,45000,9,1,0,19
+CUST-0660,2023-02-27,Enterprise,Korhogo,PME,120000,0,8,0,22
+CUST-0661,2024-07-09,Basic,Korhogo,PME,15000,41,1,0,5
+CUST-0662,2024-11-15,Pro,San-Pédro,PME,45000,20,1,0,1
+CUST-0663,2024-11-02,Basic,Yamoussoukro,PME,15000,8,2,1,18
+CUST-0664,2023-06-22,Pro,Bouaké,PME,45000,59,2,0,18
+CUST-0665,2023-05-29,Pro,Yamoussoukro,Startup,45000,46,3,1,15
+CUST-0666,2023-03-21,Pro,Yamoussoukro,Grande Entreprise,45000,14,6,1,20
+CUST-0667,2023-08-01,Pro,San-Pédro,Startup,45000,34,8,1,22
+CUST-0668,2023-07-22,Basic,Korhogo,Startup,15000,56,1,0,17
+CUST-0669,2023-08-17,Enterprise,Yamoussoukro,Startup,120000,4,3,0,16
+CUST-0670,2024-11-06,Pro,Korhogo,Startup,45000,40,8,1,19
+CUST-0671,2023-08-15,Basic,Abidjan,Startup,15000,57,1,1,22
+CUST-0672,2024-10-20,Pro,Korhogo,PME,45000,21,9,0,2
+CUST-0673,2024-06-15,Pro,Bouaké,PME,45000,40,0,1,21
+CUST-0674,2024-03-16,Basic,Bouaké,Grande Entreprise,15000,22,9,0,9
+CUST-0675,2024-02-06,Enterprise,Yamoussoukro,Startup,120000,6,7,0,10
+CUST-0676,2023-02-16,Enterprise,Korhogo,Grande Entreprise,120000,55,8,1,21
+CUST-0677,2023-08-21,Basic,Yamoussoukro,PME,15000,22,6,0,16
+CUST-0678,2023-11-01,Enterprise,San-Pédro,PME,120000,43,7,0,14
+CUST-0679,2024-06-09,Basic,Bouaké,PME,15000,24,3,0,6
+CUST-0680,2023-05-23,Basic,Yamoussoukro,Startup,15000,26,3,1,2
+CUST-0681,2024-02-19,Basic,San-Pédro,Startup,15000,40,1,1,8
+CUST-0682,2024-05-27,Enterprise,Yamoussoukro,PME,120000,5,7,0,7
+CUST-0683,2024-01-08,Pro,Korhogo,Grande Entreprise,45000,54,1,0,11
+CUST-0684,2024-07-19,Basic,Korhogo,Grande Entreprise,15000,33,8,1,21
+CUST-0685,2023-09-16,Basic,Korhogo,PME,15000,8,3,0,15
+CUST-0686,2024-10-17,Pro,Korhogo,Grande Entreprise,45000,59,0,1,11
+CUST-0687,2024-04-15,Basic,Abidjan,PME,15000,48,3,1,18
+CUST-0688,2023-01-12,Enterprise,San-Pédro,Grande Entreprise,120000,32,2,1,23
+CUST-0689,2023-11-26,Pro,San-Pédro,PME,45000,50,5,0,13
+CUST-0690,2023-12-24,Pro,Korhogo,Grande Entreprise,45000,59,6,1,13
+CUST-0691,2024-02-12,Enterprise,Abidjan,Startup,120000,5,7,0,10
+CUST-0692,2024-10-29,Basic,Korhogo,PME,15000,36,1,0,2
+CUST-0693,2024-01-08,Enterprise,Abidjan,PME,120000,30,5,0,11
+CUST-0694,2023-01-08,Pro,Korhogo,Grande Entreprise,45000,33,5,0,24
+CUST-0695,2023-05-02,Pro,Bouaké,PME,45000,40,9,1,9
+CUST-0696,2023-12-14,Basic,Bouaké,PME,15000,28,4,0,12
+CUST-0697,2024-11-06,Enterprise,Yamoussoukro,PME,120000,57,9,1,9
+CUST-0698,2023-03-31,Basic,Korhogo,Startup,15000,13,9,0,21
+CUST-0699,2024-10-09,Basic,San-Pédro,Startup,15000,35,6,1,17
+CUST-0700,2024-11-28,Basic,Yamoussoukro,Grande Entreprise,15000,35,2,0,1
+CUST-0701,2023-11-12,Pro,Bouaké,Startup,45000,52,3,1,7
+CUST-0702,2023-06-27,Pro,Korhogo,Grande Entreprise,45000,14,9,1,9
+CUST-0703,2024-06-23,Pro,Yamoussoukro,Startup,45000,7,8,0,6
+CUST-0704,2023-02-10,Enterprise,Korhogo,Grande Entreprise,120000,25,3,1,22
+CUST-0705,2024-12-04,Basic,Bouaké,Startup,15000,35,2,1,1
+CUST-0706,2024-05-16,Pro,Yamoussoukro,Startup,45000,47,1,0,7
+CUST-0707,2023-05-25,Basic,Bouaké,Grande Entreprise,15000,20,4,1,2
+CUST-0708,2023-07-20,Enterprise,Abidjan,PME,120000,27,3,0,17
+CUST-0709,2024-12-24,Pro,Bouaké,PME,45000,3,7,0,0
+CUST-0710,2024-04-05,Pro,Korhogo,Startup,45000,15,6,0,9
+CUST-0711,2024-07-11,Pro,San-Pédro,Grande Entreprise,45000,21,5,0,5
+CUST-0712,2024-06-30,Basic,Bouaké,PME,15000,11,1,0,6
+CUST-0713,2023-09-10,Basic,San-Pédro,Grande Entreprise,15000,15,2,0,15
+CUST-0714,2024-01-25,Pro,Abidjan,PME,45000,50,9,0,11
+CUST-0715,2024-08-16,Basic,Yamoussoukro,Grande Entreprise,15000,39,8,1,4
+CUST-0716,2023-09-13,Basic,Yamoussoukro,Startup,15000,37,8,1,14
+CUST-0717,2024-12-09,Basic,San-Pédro,Grande Entreprise,15000,41,4,1,4
+CUST-0718,2024-03-25,Pro,Yamoussoukro,PME,45000,36,2,0,9
+CUST-0719,2023-01-10,Basic,Bouaké,Startup,15000,28,1,0,24
+CUST-0720,2023-08-30,Basic,San-Pédro,Grande Entreprise,15000,17,7,0,16
+CUST-0721,2023-09-08,Pro,Korhogo,PME,45000,9,5,0,16
+CUST-0722,2023-01-05,Pro,Bouaké,Startup,45000,41,9,1,2
+CUST-0723,2023-04-29,Basic,Bouaké,Grande Entreprise,15000,38,6,0,20
+CUST-0724,2024-01-09,Basic,Bouaké,PME,15000,17,0,0,11
+CUST-0725,2023-03-06,Basic,Korhogo,Grande Entreprise,15000,0,0,1,8
+CUST-0726,2023-05-26,Basic,Abidjan,Grande Entreprise,15000,38,9,1,18
+CUST-0727,2023-08-12,Basic,Yamoussoukro,Startup,15000,20,1,0,16
+CUST-0728,2023-08-27,Pro,San-Pédro,Startup,45000,0,9,0,16
+CUST-0729,2023-06-26,Pro,Abidjan,PME,45000,14,2,0,18
+CUST-0730,2023-10-09,Pro,San-Pédro,Startup,45000,3,0,0,14
+CUST-0731,2023-03-04,Basic,Yamoussoukro,PME,15000,59,4,1,19
+CUST-0732,2023-08-05,Pro,Korhogo,Grande Entreprise,45000,19,2,0,17
+CUST-0733,2024-11-19,Basic,Bouaké,Grande Entreprise,15000,9,0,0,1
+CUST-0734,2024-04-05,Enterprise,Bouaké,PME,120000,22,7,0,9
+CUST-0735,2024-09-01,Pro,Korhogo,Grande Entreprise,45000,40,5,0,4
+CUST-0736,2023-04-15,Basic,Abidjan,Startup,15000,33,8,1,14
+CUST-0737,2023-04-09,Pro,Abidjan,Grande Entreprise,45000,59,2,0,21
+CUST-0738,2024-05-25,Basic,San-Pédro,Startup,15000,45,8,1,20
+CUST-0739,2024-01-20,Pro,Korhogo,PME,45000,47,8,1,10
+CUST-0740,2024-02-09,Basic,Abidjan,PME,15000,32,0,0,10
+CUST-0741,2024-06-01,Basic,Korhogo,Grande Entreprise,15000,33,2,1,17
+CUST-0742,2024-04-20,Enterprise,Yamoussoukro,Grande Entreprise,120000,38,5,0,8
+CUST-0743,2024-12-09,Basic,Bouaké,Startup,15000,9,7,0,0
+CUST-0744,2024-10-06,Pro,Bouaké,Startup,45000,53,3,0,2
+CUST-0745,2024-03-12,Basic,Bouaké,Grande Entreprise,15000,19,4,0,9
+CUST-0746,2023-01-23,Pro,Korhogo,Grande Entreprise,45000,0,8,0,23
+CUST-0747,2024-07-18,Pro,Korhogo,PME,45000,12,5,0,5
+CUST-0748,2024-11-07,Pro,San-Pédro,PME,45000,0,6,0,1
+CUST-0749,2024-12-14,Basic,Bouaké,PME,15000,4,6,1,8
+CUST-0750,2024-04-02,Basic,San-Pédro,Grande Entreprise,15000,15,3,1,14
+CUST-0751,2023-03-24,Basic,Bouaké,Grande Entreprise,15000,14,3,0,21
+CUST-0752,2023-05-25,Basic,San-Pédro,Grande Entreprise,15000,48,3,1,21
+CUST-0753,2023-03-26,Pro,San-Pédro,PME,45000,27,4,0,21
+CUST-0754,2023-03-19,Enterprise,Yamoussoukro,Grande Entreprise,120000,30,4,0,21
+CUST-0755,2024-04-01,Enterprise,San-Pédro,Startup,120000,22,7,0,9
+CUST-0756,2023-01-01,Pro,Korhogo,Grande Entreprise,45000,47,8,0,24
+CUST-0757,2023-02-20,Pro,San-Pédro,Grande Entreprise,45000,44,1,1,23
+CUST-0758,2024-11-15,Pro,Bouaké,Grande Entreprise,45000,42,6,0,1
+CUST-0759,2024-12-17,Basic,San-Pédro,Grande Entreprise,15000,16,0,1,8
+CUST-0760,2024-03-21,Enterprise,Abidjan,Grande Entreprise,120000,48,0,1,5
+CUST-0761,2024-03-24,Pro,Bouaké,Startup,45000,33,3,0,9
+CUST-0762,2024-05-02,Pro,Abidjan,Startup,45000,12,9,0,8
+CUST-0763,2023-02-03,Basic,Bouaké,Grande Entreprise,15000,13,6,0,23
+CUST-0764,2023-12-14,Basic,Korhogo,PME,15000,10,1,0,12
+CUST-0765,2023-04-05,Basic,Korhogo,Grande Entreprise,15000,27,1,0,21
+CUST-0766,2023-03-13,Enterprise,Korhogo,Grande Entreprise,120000,41,0,0,21
+CUST-0767,2024-07-04,Pro,Abidjan,Grande Entreprise,45000,31,9,1,16
+CUST-0768,2023-06-03,Basic,Yamoussoukro,PME,15000,34,1,1,8
+CUST-0769,2023-09-07,Enterprise,Bouaké,PME,120000,58,6,0,16
+CUST-0770,2024-11-04,Basic,Korhogo,PME,15000,30,8,0,1
+CUST-0771,2024-03-13,Basic,Bouaké,Startup,15000,16,5,1,10
+CUST-0772,2023-04-28,Basic,Abidjan,PME,15000,46,9,1,8
+CUST-0773,2023-11-02,Pro,Yamoussoukro,Startup,45000,8,1,0,14
+CUST-0774,2023-09-25,Enterprise,Abidjan,Startup,120000,9,9,1,9
+CUST-0775,2023-02-23,Basic,Bouaké,PME,15000,7,9,0,22
+CUST-0776,2023-08-24,Enterprise,Yamoussoukro,PME,120000,20,8,0,16
+CUST-0777,2024-01-24,Basic,Yamoussoukro,PME,15000,12,6,0,11
+CUST-0778,2024-02-05,Enterprise,Abidjan,Startup,120000,58,0,0,11
+CUST-0779,2024-09-15,Pro,Korhogo,Grande Entreprise,45000,49,8,1,18
+CUST-0780,2023-10-30,Pro,Bouaké,PME,45000,4,1,1,3
+CUST-0781,2023-07-26,Basic,San-Pédro,PME,15000,5,3,0,17
+CUST-0782,2023-08-17,Enterprise,San-Pédro,PME,120000,29,8,1,17
+CUST-0783,2024-07-31,Pro,Abidjan,Startup,45000,30,3,0,5
+CUST-0784,2023-03-16,Basic,Bouaké,Startup,15000,16,2,1,20
+CUST-0785,2024-03-10,Pro,Bouaké,Grande Entreprise,45000,10,0,0,9
+CUST-0786,2023-04-13,Basic,Abidjan,PME,15000,19,6,0,20
+CUST-0787,2024-02-26,Enterprise,Bouaké,Startup,120000,47,5,1,15
+CUST-0788,2024-12-04,Basic,Korhogo,Grande Entreprise,15000,8,9,1,21
+CUST-0789,2023-11-02,Pro,Abidjan,PME,45000,1,3,0,14
+CUST-0790,2023-04-08,Pro,Korhogo,Startup,45000,36,5,1,17
+CUST-0791,2023-12-01,Basic,Bouaké,PME,15000,0,5,1,8
+CUST-0792,2024-03-10,Basic,Abidjan,PME,15000,3,3,0,9
+CUST-0793,2024-03-22,Basic,Bouaké,Startup,15000,35,5,0,9
+CUST-0794,2023-11-04,Basic,Abidjan,Startup,15000,53,9,1,2
+CUST-0795,2023-09-06,Basic,Bouaké,Startup,15000,57,7,1,17
+CUST-0796,2023-06-15,Pro,Korhogo,PME,45000,24,2,0,18
+CUST-0797,2024-04-25,Basic,Korhogo,PME,15000,2,3,0,8
+CUST-0798,2023-12-01,Basic,Bouaké,Grande Entreprise,15000,8,9,0,13
+CUST-0799,2024-06-25,Pro,Abidjan,PME,45000,21,0,1,18
+CUST-0800,2023-04-16,Basic,San-Pédro,Startup,15000,22,3,0,20
+CUST-0801,2024-07-16,Enterprise,Korhogo,PME,120000,11,9,0,5
+CUST-0802,2023-03-22,Enterprise,Korhogo,Grande Entreprise,120000,9,9,0,21
+CUST-0803,2023-05-13,Pro,San-Pédro,Grande Entreprise,45000,33,8,1,5
+CUST-0804,2023-05-18,Pro,Bouaké,Startup,45000,42,7,1,9
+CUST-0805,2023-07-03,Enterprise,Abidjan,Startup,120000,9,3,0,18
+CUST-0806,2024-02-05,Basic,Bouaké,Grande Entreprise,15000,29,6,1,9
+CUST-0807,2023-11-26,Basic,Yamoussoukro,Grande Entreprise,15000,21,9,0,13
+CUST-0808,2024-05-22,Basic,Korhogo,Grande Entreprise,15000,5,2,0,7
+CUST-0809,2023-03-10,Pro,Yamoussoukro,Startup,45000,49,8,0,22
+CUST-0810,2024-06-29,Basic,Korhogo,Grande Entreprise,15000,1,9,1,2
+CUST-0811,2023-02-22,Pro,Korhogo,Grande Entreprise,45000,29,3,0,22
+CUST-0812,2024-03-25,Enterprise,Yamoussoukro,Startup,120000,1,1,0,9
+CUST-0813,2023-07-24,Enterprise,Yamoussoukro,PME,120000,31,9,0,17
+CUST-0814,2023-05-06,Pro,Bouaké,PME,45000,41,4,1,2
+CUST-0815,2023-02-12,Basic,Yamoussoukro,Grande Entreprise,15000,15,1,1,19
+CUST-0816,2023-04-21,Pro,Bouaké,PME,45000,11,9,0,20
+CUST-0817,2024-10-24,Pro,Bouaké,PME,45000,0,5,0,2
+CUST-0818,2023-07-02,Basic,Bouaké,PME,15000,52,9,1,23
+CUST-0819,2023-04-05,Basic,Korhogo,PME,15000,7,0,0,21
+CUST-0820,2024-01-09,Enterprise,Korhogo,Grande Entreprise,120000,47,5,1,3
+CUST-0821,2024-06-03,Pro,Yamoussoukro,PME,45000,49,3,0,7
+CUST-0822,2023-12-26,Pro,Korhogo,PME,45000,12,2,1,17
+CUST-0823,2024-11-26,Enterprise,Yamoussoukro,Startup,120000,14,1,0,1
+CUST-0824,2023-10-08,Pro,Korhogo,Grande Entreprise,45000,52,6,1,14
+CUST-0825,2023-07-14,Pro,Abidjan,Startup,45000,43,8,1,14
+CUST-0826,2023-07-14,Basic,Abidjan,Startup,15000,7,2,0,17
+CUST-0827,2024-10-28,Basic,Yamoussoukro,Grande Entreprise,15000,9,5,1,14
+CUST-0828,2023-04-03,Basic,Korhogo,PME,15000,45,8,1,6
+CUST-0829,2024-11-02,Pro,Korhogo,Startup,45000,4,1,0,1
+CUST-0830,2023-03-02,Pro,Bouaké,Grande Entreprise,45000,49,6,0,22
+CUST-0831,2024-09-25,Enterprise,San-Pédro,PME,120000,18,4,0,3
+CUST-0832,2023-02-20,Basic,Yamoussoukro,Grande Entreprise,15000,46,4,1,3
+CUST-0833,2024-02-07,Pro,San-Pédro,Startup,45000,37,6,1,1
+CUST-0834,2023-01-05,Pro,San-Pédro,PME,45000,58,8,1,16
+CUST-0835,2024-04-10,Pro,Yamoussoukro,PME,45000,10,3,0,8
+CUST-0836,2024-08-26,Pro,Korhogo,Grande Entreprise,45000,52,8,0,4
+CUST-0837,2024-11-12,Basic,Yamoussoukro,PME,15000,42,9,1,4
+CUST-0838,2024-06-17,Pro,San-Pédro,Startup,45000,19,8,0,6
+CUST-0839,2024-02-09,Basic,Korhogo,Startup,15000,19,3,0,10
+CUST-0840,2024-05-27,Basic,Abidjan,Startup,15000,20,2,1,1
+CUST-0841,2024-10-06,Basic,Yamoussoukro,Grande Entreprise,15000,17,1,0,2
+CUST-0842,2023-08-21,Pro,Yamoussoukro,PME,45000,56,8,0,16
+CUST-0843,2024-06-07,Enterprise,Korhogo,PME,120000,49,1,0,6
+CUST-0844,2023-12-12,Pro,Abidjan,PME,45000,9,5,0,12
+CUST-0845,2023-02-15,Pro,Abidjan,Startup,45000,33,4,0,22
+CUST-0846,2024-06-29,Pro,Korhogo,PME,45000,25,4,0,6
+CUST-0847,2023-03-19,Pro,Bouaké,Startup,45000,29,3,0,21
+CUST-0848,2024-12-30,Basic,Yamoussoukro,PME,15000,8,5,1,17
+CUST-0849,2023-03-14,Basic,Yamoussoukro,Startup,15000,45,4,1,18
+CUST-0850,2023-09-06,Basic,San-Pédro,PME,15000,50,3,1,8
+CUST-0851,2023-02-16,Basic,Korhogo,Grande Entreprise,15000,30,8,0,22
+CUST-0852,2023-05-01,Basic,San-Pédro,Grande Entreprise,15000,41,5,0,20
+CUST-0853,2023-08-02,Basic,San-Pédro,Startup,15000,54,9,0,17
+CUST-0854,2023-08-27,Basic,Abidjan,Startup,15000,3,9,0,16
+CUST-0855,2023-02-25,Enterprise,Yamoussoukro,PME,120000,5,9,0,22
+CUST-0856,2023-12-16,Basic,San-Pédro,PME,15000,13,2,1,2
+CUST-0857,2023-04-17,Basic,Abidjan,Grande Entreprise,15000,3,9,1,18
+CUST-0858,2023-02-17,Basic,Korhogo,PME,15000,25,5,0,22
+CUST-0859,2024-07-26,Pro,San-Pédro,Startup,45000,46,0,1,16
+CUST-0860,2023-12-03,Basic,Yamoussoukro,Startup,15000,47,4,1,10
+CUST-0861,2023-01-26,Basic,San-Pédro,Startup,15000,38,9,1,8
+CUST-0862,2023-09-14,Pro,Korhogo,Startup,45000,16,5,0,15
+CUST-0863,2023-01-08,Basic,San-Pédro,Startup,15000,18,7,0,24
+CUST-0864,2024-09-16,Basic,Yamoussoukro,Grande Entreprise,15000,50,8,1,12
+CUST-0865,2023-09-10,Basic,Abidjan,Grande Entreprise,15000,48,2,1,22
+CUST-0866,2024-11-22,Basic,Yamoussoukro,Startup,15000,5,1,0,1
+CUST-0867,2024-12-19,Basic,Abidjan,PME,15000,28,3,0,0
+CUST-0868,2023-10-30,Basic,Bouaké,Startup,15000,10,7,1,16
+CUST-0869,2024-09-30,Pro,Yamoussoukro,Grande Entreprise,45000,15,7,1,12
+CUST-0870,2023-02-25,Pro,Yamoussoukro,Startup,45000,29,2,0,22
+CUST-0871,2024-12-26,Pro,Korhogo,Grande Entreprise,45000,24,3,0,0
+CUST-0872,2024-06-09,Basic,San-Pédro,Grande Entreprise,15000,39,2,0,6
+CUST-0873,2024-04-18,Enterprise,Abidjan,Startup,120000,10,9,0,8
+CUST-0874,2023-01-28,Basic,Abidjan,Startup,15000,6,1,1,11
+CUST-0875,2023-03-19,Basic,Korhogo,PME,15000,25,3,0,21
+CUST-0876,2023-08-04,Pro,Korhogo,Grande Entreprise,45000,55,5,0,17
+CUST-0877,2024-01-21,Basic,San-Pédro,PME,15000,21,4,0,11
+CUST-0878,2023-12-31,Basic,San-Pédro,Startup,15000,24,2,0,12
+CUST-0879,2024-10-27,Pro,Yamoussoukro,Grande Entreprise,45000,18,1,0,2
+CUST-0880,2024-06-09,Enterprise,Bouaké,PME,120000,30,8,0,6
+CUST-0881,2024-11-29,Basic,San-Pédro,PME,15000,25,0,0,1
+CUST-0882,2023-11-08,Pro,Korhogo,PME,45000,41,8,1,20
+CUST-0883,2023-01-07,Enterprise,San-Pédro,Startup,120000,40,0,0,24
+CUST-0884,2023-01-03,Basic,Abidjan,Startup,15000,35,6,1,19
+CUST-0885,2024-09-14,Basic,Bouaké,Startup,15000,22,5,1,1
+CUST-0886,2023-12-29,Basic,Yamoussoukro,Grande Entreprise,15000,46,6,0,12
+CUST-0887,2024-05-22,Basic,Abidjan,Startup,15000,12,2,0,7
+CUST-0888,2023-10-01,Basic,Abidjan,Grande Entreprise,15000,24,2,1,3
+CUST-0889,2024-05-20,Enterprise,Bouaké,PME,120000,1,0,0,7
+CUST-0890,2023-01-15,Pro,Yamoussoukro,PME,45000,1,3,0,23
+CUST-0891,2023-07-11,Pro,Korhogo,Startup,45000,15,1,0,17
+CUST-0892,2024-09-22,Basic,Yamoussoukro,PME,15000,8,9,0,3
+CUST-0893,2024-04-29,Pro,San-Pédro,Startup,45000,27,7,0,8
+CUST-0894,2023-01-28,Enterprise,Abidjan,Grande Entreprise,120000,12,2,0,23
+CUST-0895,2024-12-14,Pro,San-Pédro,PME,45000,34,6,1,12
+CUST-0896,2023-02-08,Basic,Korhogo,Startup,15000,40,6,1,9
+CUST-0897,2023-09-30,Pro,San-Pédro,PME,45000,12,8,0,15
+CUST-0898,2023-08-19,Basic,Yamoussoukro,PME,15000,30,5,0,16
+CUST-0899,2023-03-27,Basic,San-Pédro,Startup,15000,20,0,0,21
+CUST-0900,2024-04-18,Basic,Korhogo,PME,15000,31,7,1,21
+CUST-0901,2023-05-06,Pro,Korhogo,PME,45000,53,0,1,22
+CUST-0902,2024-06-20,Pro,Korhogo,PME,45000,33,2,1,5
+CUST-0903,2023-05-25,Basic,Yamoussoukro,PME,15000,7,4,1,1
+CUST-0904,2024-06-08,Basic,Korhogo,Grande Entreprise,15000,58,7,1,10
+CUST-0905,2023-07-31,Basic,Abidjan,PME,15000,40,8,1,17
+CUST-0906,2023-01-25,Basic,Korhogo,PME,15000,47,6,1,4
+CUST-0907,2024-08-02,Basic,San-Pédro,Startup,15000,1,8,0,5
+CUST-0908,2024-01-29,Basic,San-Pédro,Grande Entreprise,15000,37,2,0,11
+CUST-0909,2023-03-08,Pro,San-Pédro,Startup,45000,31,4,1,15
+CUST-0910,2023-08-21,Basic,Yamoussoukro,Startup,15000,53,9,0,16
+CUST-0911,2023-04-19,Basic,San-Pédro,Startup,15000,39,7,0,20
+CUST-0912,2023-05-26,Basic,Yamoussoukro,Grande Entreprise,15000,57,0,0,19
+CUST-0913,2023-04-21,Enterprise,Yamoussoukro,Startup,120000,27,7,0,20
+CUST-0914,2023-08-16,Pro,Korhogo,Startup,45000,36,6,1,19
+CUST-0915,2023-04-21,Pro,Abidjan,Startup,45000,40,0,1,8
+CUST-0916,2024-04-14,Basic,Korhogo,PME,15000,0,9,1,23
+CUST-0917,2023-02-03,Pro,Korhogo,Startup,45000,40,9,1,15
+CUST-0918,2024-09-14,Basic,Yamoussoukro,Grande Entreprise,15000,9,5,0,3
+CUST-0919,2024-01-04,Pro,Yamoussoukro,Grande Entreprise,45000,54,0,1,7
+CUST-0920,2024-08-17,Enterprise,San-Pédro,PME,120000,3,1,0,4
+CUST-0921,2024-07-07,Pro,San-Pédro,Grande Entreprise,45000,34,4,1,15
+CUST-0922,2024-02-29,Enterprise,Korhogo,Grande Entreprise,120000,9,1,0,10
+CUST-0923,2024-09-04,Pro,Bouaké,PME,45000,46,9,0,3
+CUST-0924,2024-06-01,Basic,Bouaké,Startup,15000,10,0,0,7
+CUST-0925,2024-11-22,Enterprise,San-Pédro,PME,120000,13,5,0,1
+CUST-0926,2023-10-09,Basic,Bouaké,Startup,15000,37,7,1,8
+CUST-0927,2023-11-16,Pro,San-Pédro,Startup,45000,11,7,0,13
+CUST-0928,2024-03-18,Basic,Yamoussoukro,Grande Entreprise,15000,44,7,1,23
+CUST-0929,2023-11-11,Basic,Korhogo,PME,15000,16,5,0,13
+CUST-0930,2024-01-12,Basic,Abidjan,Grande Entreprise,15000,15,2,1,10
+CUST-0931,2023-10-16,Basic,Korhogo,Grande Entreprise,15000,34,0,1,18
+CUST-0932,2024-03-12,Basic,San-Pédro,Startup,15000,1,1,1,4
+CUST-0933,2024-10-23,Pro,San-Pédro,Grande Entreprise,45000,10,4,0,2
+CUST-0934,2023-10-04,Basic,Korhogo,PME,15000,40,9,1,15
+CUST-0935,2024-12-10,Basic,San-Pédro,Grande Entreprise,15000,2,4,1,11
+CUST-0936,2024-08-04,Pro,Bouaké,Grande Entreprise,45000,28,9,1,22
+CUST-0937,2024-05-17,Basic,Bouaké,Startup,15000,17,0,0,7
+CUST-0938,2024-09-15,Pro,San-Pédro,PME,45000,19,0,1,3
+CUST-0939,2024-05-30,Pro,San-Pédro,Grande Entreprise,45000,46,8,0,7
+CUST-0940,2023-12-16,Pro,Bouaké,Startup,45000,13,1,0,12
+CUST-0941,2024-03-21,Pro,San-Pédro,Grande Entreprise,45000,33,6,0,9
+CUST-0942,2023-12-16,Basic,San-Pédro,PME,15000,48,9,0,12
+CUST-0943,2024-08-29,Pro,Korhogo,Grande Entreprise,45000,53,3,0,4
+CUST-0944,2024-10-25,Basic,Abidjan,Grande Entreprise,15000,30,6,0,2
+CUST-0945,2023-05-17,Basic,Bouaké,Startup,15000,57,7,1,15
+CUST-0946,2023-08-31,Pro,Korhogo,Grande Entreprise,45000,39,4,0,16
+CUST-0947,2024-06-26,Basic,Abidjan,Startup,15000,41,0,0,6
+CUST-0948,2023-02-09,Pro,San-Pédro,PME,45000,57,3,0,23
+CUST-0949,2023-08-17,Pro,San-Pédro,Grande Entreprise,45000,17,9,0,16
+CUST-0950,2024-07-01,Enterprise,Korhogo,PME,120000,29,2,0,6
+CUST-0951,2023-08-11,Enterprise,San-Pédro,PME,120000,24,9,0,16
+CUST-0952,2023-01-06,Basic,Yamoussoukro,Grande Entreprise,15000,18,4,0,24
+CUST-0953,2023-11-18,Basic,Korhogo,Startup,15000,7,9,0,13
+CUST-0954,2024-04-12,Pro,Abidjan,PME,45000,27,9,1,3
+CUST-0955,2023-03-16,Basic,Korhogo,PME,15000,7,5,0,21
+CUST-0956,2023-01-04,Pro,Bouaké,Grande Entreprise,45000,30,1,0,24
+CUST-0957,2024-10-07,Pro,Korhogo,Grande Entreprise,45000,2,6,1,15
+CUST-0958,2023-04-28,Pro,San-Pédro,Grande Entreprise,45000,2,2,0,20
+CUST-0959,2024-08-28,Basic,San-Pédro,Grande Entreprise,15000,43,0,0,4
+CUST-0960,2024-05-18,Basic,Yamoussoukro,Grande Entreprise,15000,21,9,0,7
+CUST-0961,2024-07-27,Basic,Yamoussoukro,Grande Entreprise,15000,16,2,1,6
+CUST-0962,2024-03-16,Basic,Yamoussoukro,Startup,15000,35,8,1,1
+CUST-0963,2023-07-13,Enterprise,Abidjan,PME,120000,16,9,0,17
+CUST-0964,2024-12-15,Basic,Yamoussoukro,Startup,15000,13,5,0,0
+CUST-0965,2024-01-27,Basic,Abidjan,Startup,15000,50,5,0,11
+CUST-0966,2023-01-26,Basic,Yamoussoukro,Grande Entreprise,15000,8,3,0,23
+CUST-0967,2024-03-10,Pro,Abidjan,PME,45000,29,7,0,9
+CUST-0968,2023-06-22,Pro,Korhogo,Startup,45000,20,4,0,18
+CUST-0969,2023-10-27,Basic,Korhogo,Grande Entreprise,15000,11,6,0,14
+CUST-0970,2024-10-06,Basic,San-Pédro,Grande Entreprise,15000,36,8,1,14
+CUST-0971,2023-11-22,Basic,Abidjan,PME,15000,31,4,1,16
+CUST-0972,2024-02-14,Basic,Bouaké,Startup,15000,10,4,0,10
+CUST-0973,2023-04-28,Pro,San-Pédro,Startup,45000,19,3,0,20
+CUST-0974,2024-12-24,Pro,Korhogo,Startup,45000,34,5,1,1
+CUST-0975,2023-08-13,Basic,Abidjan,Grande Entreprise,15000,52,1,1,21
+CUST-0976,2024-06-15,Basic,Yamoussoukro,PME,15000,46,2,1,17
+CUST-0977,2023-04-23,Enterprise,Bouaké,PME,120000,45,0,0,20
+CUST-0978,2023-05-20,Basic,Korhogo,Startup,15000,10,1,1,8
+CUST-0979,2024-07-12,Pro,San-Pédro,Grande Entreprise,45000,51,1,1,18
+CUST-0980,2023-01-01,Basic,Abidjan,Startup,15000,7,7,0,24
+CUST-0981,2023-03-31,Basic,Bouaké,PME,15000,3,7,0,21
+CUST-0982,2024-10-15,Basic,Abidjan,Grande Entreprise,15000,26,1,0,2
+CUST-0983,2023-11-16,Pro,Yamoussoukro,Startup,45000,43,5,0,13
+CUST-0984,2024-07-03,Enterprise,San-Pédro,Startup,120000,39,4,0,6
+CUST-0985,2023-05-19,Basic,Abidjan,Grande Entreprise,15000,37,2,0,19
+CUST-0986,2024-05-25,Basic,Korhogo,PME,15000,46,4,0,7
+CUST-0987,2023-09-16,Basic,San-Pédro,Grande Entreprise,15000,29,4,0,15
+CUST-0988,2024-11-03,Basic,Korhogo,Startup,15000,43,4,1,16
+CUST-0989,2024-11-20,Basic,Abidjan,Startup,15000,47,2,0,1
+CUST-0990,2023-01-10,Basic,San-Pédro,Startup,15000,47,2,1,6
+CUST-0991,2023-09-18,Pro,Korhogo,Startup,45000,26,3,0,15
+CUST-0992,2024-10-11,Basic,Yamoussoukro,PME,15000,20,6,1,10
+CUST-0993,2023-06-21,Basic,Yamoussoukro,PME,15000,51,1,1,10
+CUST-0994,2023-01-13,Enterprise,Abidjan,Startup,120000,19,9,0,23
+CUST-0995,2023-06-17,Basic,San-Pédro,PME,15000,59,3,1,5
+CUST-0996,2024-10-03,Enterprise,Bouaké,PME,120000,3,3,0,2
+CUST-0997,2024-08-18,Basic,San-Pédro,PME,15000,10,0,0,4
+CUST-0998,2023-11-17,Enterprise,Yamoussoukro,Startup,120000,12,9,0,13
+CUST-0999,2023-11-15,Pro,Korhogo,Grande Entreprise,45000,8,7,1,12
+CUST-1000,2024-09-04,Pro,Bouaké,Grande Entreprise,45000,3,0,0,3
+CUST-1001,2023-11-25,Enterprise,Abidjan,Grande Entreprise,120000,11,7,0,13
+CUST-1002,2024-07-03,Basic,Bouaké,Startup,15000,8,6,1,20
+CUST-1003,2024-02-23,Enterprise,Abidjan,PME,120000,12,8,0,10
+CUST-1004,2024-08-28,Basic,Bouaké,PME,15000,47,7,1,17
+CUST-1005,2023-04-05,Basic,Abidjan,Startup,15000,25,4,1,14
+CUST-1006,2024-08-03,Basic,Abidjan,Startup,15000,37,7,1,14
+CUST-1007,2023-11-14,Pro,Bouaké,Grande Entreprise,45000,41,9,1,3
+CUST-1008,2023-08-24,Basic,Bouaké,Grande Entreprise,15000,12,2,0,16
+CUST-1009,2023-11-30,Pro,Abidjan,Startup,45000,38,9,0,13
+CUST-1010,2024-01-11,Pro,Yamoussoukro,Grande Entreprise,45000,27,6,0,11
+CUST-1011,2024-04-03,Pro,Bouaké,PME,45000,57,3,0,9
+CUST-1012,2023-05-17,Pro,San-Pédro,Startup,45000,18,4,0,19
+CUST-1013,2024-08-10,Basic,Korhogo,Startup,15000,23,8,1,12
+CUST-1014,2024-06-30,Basic,Abidjan,PME,15000,18,6,1,20
+CUST-1015,2024-05-27,Basic,Abidjan,PME,15000,48,3,0,7
+CUST-1016,2023-10-23,Basic,Korhogo,PME,15000,12,5,0,14
+CUST-1017,2023-11-16,Basic,Yamoussoukro,Grande Entreprise,15000,12,9,0,13
+CUST-1018,2024-07-25,Basic,Korhogo,Startup,15000,57,6,1,18
+CUST-1019,2023-12-15,Basic,Bouaké,Grande Entreprise,15000,27,9,0,12
+CUST-1020,2023-08-17,Enterprise,Korhogo,PME,120000,52,8,1,12
+CUST-1021,2023-09-27,Pro,Abidjan,Grande Entreprise,45000,1,3,0,15
+CUST-1022,2023-10-18,Basic,Korhogo,PME,15000,9,9,0,14
+CUST-1023,2024-12-25,Pro,San-Pédro,Grande Entreprise,45000,21,2,0,0
+CUST-1024,2023-06-14,Basic,Bouaké,Grande Entreprise,15000,12,7,1,2
+CUST-1025,2023-01-05,Basic,Korhogo,PME,15000,57,0,1,2
+CUST-1026,2024-01-14,Pro,Abidjan,Grande Entreprise,45000,8,8,1,17
+CUST-1027,2023-03-19,Basic,Bouaké,Startup,15000,32,0,0,21
+CUST-1028,2024-02-14,Basic,Abidjan,Grande Entreprise,15000,13,1,0,10
+CUST-1029,2024-07-27,Enterprise,Yamoussoukro,Grande Entreprise,120000,47,7,1,10
+CUST-1030,2023-05-12,Enterprise,San-Pédro,Startup,120000,19,8,1,18
+CUST-1031,2024-08-23,Pro,Yamoussoukro,PME,45000,14,6,1,22
+CUST-1032,2023-02-11,Pro,San-Pédro,Startup,45000,31,2,0,22
+CUST-1033,2023-03-30,Pro,Korhogo,Grande Entreprise,45000,32,6,1,19
+CUST-1034,2024-02-06,Basic,Bouaké,PME,15000,16,5,0,10
+CUST-1035,2023-10-23,Basic,Korhogo,Grande Entreprise,15000,23,1,1,21
+CUST-1036,2023-10-22,Basic,San-Pédro,Grande Entreprise,15000,29,2,1,1
+CUST-1037,2024-09-07,Basic,San-Pédro,Startup,15000,12,9,0,3
+CUST-1038,2024-06-09,Pro,San-Pédro,Startup,45000,58,9,0,6
+CUST-1039,2024-11-21,Basic,Abidjan,PME,15000,46,4,1,4
+CUST-1040,2024-09-28,Enterprise,Bouaké,PME,120000,47,9,0,3
+CUST-1041,2024-02-26,Enterprise,Korhogo,PME,120000,15,3,0,10
+CUST-1042,2023-01-23,Pro,Korhogo,Grande Entreprise,45000,1,1,0,23
+CUST-1043,2024-07-28,Pro,Yamoussoukro,Startup,45000,16,3,0,5
+CUST-1044,2023-05-23,Enterprise,San-Pédro,Startup,120000,31,7,1,4
+CUST-1045,2024-10-26,Basic,San-Pédro,Startup,15000,42,4,0,2
+CUST-1046,2023-05-25,Pro,San-Pédro,PME,45000,7,4,0,19
+CUST-1047,2023-08-13,Basic,Korhogo,Startup,15000,51,9,1,2
+CUST-1048,2024-05-17,Pro,Yamoussoukro,Startup,45000,2,2,0,7
+CUST-1049,2024-09-07,Basic,Abidjan,Startup,15000,11,7,1,19
+CUST-1050,2023-04-14,Enterprise,Bouaké,PME,120000,19,5,1,21
+CUST-1051,2023-02-08,Enterprise,Abidjan,Startup,120000,15,1,0,23
+CUST-1052,2023-07-17,Basic,Korhogo,PME,15000,13,1,0,17
+CUST-1053,2024-10-07,Basic,San-Pédro,Startup,15000,15,8,0,2
+CUST-1054,2024-08-01,Enterprise,Bouaké,Startup,120000,58,6,1,12
+CUST-1055,2024-01-26,Basic,Korhogo,Startup,15000,52,9,1,10
+CUST-1056,2023-06-28,Enterprise,Korhogo,PME,120000,48,8,1,13
+CUST-1057,2024-07-07,Pro,Korhogo,PME,45000,42,5,0,5
+CUST-1058,2024-03-23,Basic,Bouaké,Startup,15000,48,4,1,22
+CUST-1059,2024-05-14,Basic,Bouaké,Grande Entreprise,15000,50,0,1,23
+CUST-1060,2023-01-15,Basic,Yamoussoukro,PME,15000,53,5,0,23
+CUST-1061,2024-09-14,Pro,Yamoussoukro,PME,45000,32,5,0,3
+CUST-1062,2024-10-30,Basic,Abidjan,Startup,15000,29,2,0,2
+CUST-1063,2023-10-16,Pro,Bouaké,Grande Entreprise,45000,58,2,0,14
+CUST-1064,2024-04-22,Basic,Bouaké,Startup,15000,11,2,0,8
+CUST-1065,2023-08-19,Pro,Bouaké,PME,45000,14,2,0,16
+CUST-1066,2024-02-24,Enterprise,Yamoussoukro,PME,120000,17,6,1,20
+CUST-1067,2023-06-06,Enterprise,Korhogo,Startup,120000,27,9,1,23
+CUST-1068,2024-07-03,Basic,San-Pédro,Startup,15000,22,1,1,15
+CUST-1069,2024-03-16,Pro,Yamoussoukro,Grande Entreprise,45000,13,9,0,9
+CUST-1070,2023-04-07,Pro,Bouaké,Grande Entreprise,45000,29,9,0,21
+CUST-1071,2024-02-15,Pro,Yamoussoukro,PME,45000,32,1,1,3
+CUST-1072,2023-10-16,Enterprise,Abidjan,Grande Entreprise,120000,44,2,1,23
+CUST-1073,2023-09-11,Basic,Bouaké,Grande Entreprise,15000,14,9,0,15
+CUST-1074,2023-07-15,Basic,Abidjan,PME,15000,6,6,0,17
+CUST-1075,2024-08-20,Enterprise,Bouaké,PME,120000,14,2,0,4
+CUST-1076,2024-06-05,Basic,Yamoussoukro,PME,15000,51,6,1,20
+CUST-1077,2024-05-31,Pro,Korhogo,PME,45000,41,8,1,13
+CUST-1078,2024-09-26,Enterprise,San-Pédro,Startup,120000,45,9,1,8
+CUST-1079,2023-04-28,Basic,Abidjan,PME,15000,37,3,0,20
+CUST-1080,2023-06-08,Enterprise,Yamoussoukro,PME,120000,45,6,1,7
+CUST-1081,2023-08-16,Basic,Korhogo,PME,15000,55,8,1,8
+CUST-1082,2023-08-04,Pro,Yamoussoukro,Grande Entreprise,45000,56,7,1,18
+CUST-1083,2024-11-26,Pro,Abidjan,PME,45000,53,7,1,9
+CUST-1084,2023-01-15,Enterprise,San-Pédro,Startup,120000,43,8,1,6
+CUST-1085,2023-06-06,Basic,Yamoussoukro,Startup,15000,10,4,0,19
+CUST-1086,2024-10-09,Basic,Bouaké,PME,15000,28,4,1,4
+CUST-1087,2023-09-18,Pro,Korhogo,Startup,45000,30,2,0,15
+CUST-1088,2023-06-06,Pro,Yamoussoukro,Grande Entreprise,45000,24,4,0,19
+CUST-1089,2023-02-16,Pro,Korhogo,PME,45000,51,7,1,15
+CUST-1090,2023-11-20,Basic,Bouaké,Startup,15000,53,4,1,5
+CUST-1091,2024-11-15,Basic,San-Pédro,Startup,15000,23,3,0,1
+CUST-1092,2023-05-10,Basic,San-Pédro,PME,15000,56,7,1,5
+CUST-1093,2024-02-15,Pro,Bouaké,Startup,45000,18,6,0,10
+CUST-1094,2023-04-05,Basic,Korhogo,PME,15000,1,5,0,21
+CUST-1095,2024-09-18,Basic,Yamoussoukro,Startup,15000,21,4,0,3
+CUST-1096,2023-10-19,Enterprise,Bouaké,Grande Entreprise,120000,19,4,0,14
+CUST-1097,2023-10-10,Basic,Abidjan,Startup,15000,32,9,1,7
+CUST-1098,2023-03-10,Enterprise,Korhogo,Startup,120000,7,1,0,22
+CUST-1099,2024-10-21,Pro,San-Pédro,PME,45000,24,3,0,2
+CUST-1100,2023-01-11,Pro,Bouaké,Startup,45000,45,7,1,9
+CUST-1101,2023-09-11,Basic,San-Pédro,PME,15000,8,7,0,15
+CUST-1102,2024-07-03,Basic,Korhogo,Grande Entreprise,15000,33,0,0,6
+CUST-1103,2023-05-14,Pro,San-Pédro,PME,45000,56,1,1,7
+CUST-1104,2024-12-12,Pro,Bouaké,PME,45000,22,4,0,0
+CUST-1105,2023-01-23,Pro,Korhogo,Startup,45000,4,8,0,23
+CUST-1106,2023-12-12,Basic,Abidjan,Grande Entreprise,15000,54,9,1,9
+CUST-1107,2023-10-29,Pro,Bouaké,PME,45000,24,6,1,20
+CUST-1108,2023-12-29,Pro,Yamoussoukro,Startup,45000,7,9,0,12
+CUST-1109,2024-01-31,Pro,Bouaké,Startup,45000,15,4,0,11
+CUST-1110,2023-08-06,Pro,Korhogo,PME,45000,53,0,0,17
+CUST-1111,2023-05-21,Pro,Bouaké,Startup,45000,47,5,0,19
+CUST-1112,2024-09-07,Pro,Abidjan,PME,45000,44,7,0,3
+CUST-1113,2023-07-29,Basic,Abidjan,PME,15000,51,6,1,10
+CUST-1114,2024-09-14,Basic,Yamoussoukro,PME,15000,14,1,1,4
+CUST-1115,2024-09-07,Basic,San-Pédro,Grande Entreprise,15000,0,4,0,3
+CUST-1116,2024-11-13,Basic,Korhogo,PME,15000,21,3,1,6
+CUST-1117,2024-04-04,Basic,Korhogo,Startup,15000,2,8,1,14
+CUST-1118,2023-12-22,Basic,San-Pédro,Grande Entreprise,15000,37,9,1,9
+CUST-1119,2023-11-20,Basic,Abidjan,Startup,15000,53,0,1,1
+CUST-1120,2023-05-13,Basic,Abidjan,Grande Entreprise,15000,13,5,1,17
+CUST-1121,2023-05-07,Pro,Bouaké,Grande Entreprise,45000,35,2,0,20
+CUST-1122,2023-04-16,Enterprise,Yamoussoukro,Grande Entreprise,120000,17,8,1,13
+CUST-1123,2024-08-26,Basic,Yamoussoukro,Grande Entreprise,15000,46,4,1,7
+CUST-1124,2024-01-13,Enterprise,Yamoussoukro,Startup,120000,40,5,0,11
+CUST-1125,2023-02-20,Pro,Bouaké,PME,45000,17,8,0,22
+CUST-1126,2023-01-29,Basic,Yamoussoukro,Startup,15000,2,8,1,9
+CUST-1127,2024-04-06,Basic,San-Pédro,PME,15000,9,7,1,11
+CUST-1128,2023-10-23,Pro,Bouaké,Startup,45000,48,8,1,3
+CUST-1129,2023-10-24,Pro,San-Pédro,Grande Entreprise,45000,38,3,0,14
+CUST-1130,2024-12-26,Pro,Bouaké,Grande Entreprise,45000,46,5,0,0
+CUST-1131,2024-02-11,Basic,Yamoussoukro,PME,15000,0,4,0,10
+CUST-1132,2024-09-04,Basic,San-Pédro,PME,15000,26,4,0,3
+CUST-1133,2024-02-09,Basic,San-Pédro,Startup,15000,56,3,1,12
+CUST-1134,2023-12-12,Basic,San-Pédro,PME,15000,26,1,1,21
+CUST-1135,2024-09-13,Basic,Bouaké,Startup,15000,10,5,0,3
+CUST-1136,2024-02-24,Basic,Korhogo,PME,15000,48,8,1,3
+CUST-1137,2023-07-01,Pro,Yamoussoukro,PME,45000,4,0,0,18
+CUST-1138,2023-01-01,Enterprise,San-Pédro,PME,120000,6,6,1,15
+CUST-1139,2024-07-20,Basic,Korhogo,Grande Entreprise,15000,18,5,1,21
+CUST-1140,2024-01-06,Enterprise,Yamoussoukro,Grande Entreprise,120000,56,2,0,12
+CUST-1141,2024-10-22,Basic,Yamoussoukro,Startup,15000,55,0,0,2
+CUST-1142,2024-03-06,Basic,San-Pédro,PME,15000,28,3,0,10
+CUST-1143,2023-11-05,Basic,San-Pédro,Startup,15000,14,8,1,10
+CUST-1144,2023-05-17,Pro,Bouaké,PME,45000,34,1,1,1
+CUST-1145,2023-07-21,Enterprise,Korhogo,Grande Entreprise,120000,46,2,0,17
+CUST-1146,2024-03-11,Pro,Korhogo,Grande Entreprise,45000,36,1,1,14
+CUST-1147,2023-11-09,Basic,San-Pédro,PME,15000,54,1,0,13
+CUST-1148,2023-04-27,Pro,Yamoussoukro,PME,45000,11,9,0,20
+CUST-1149,2024-10-27,Basic,San-Pédro,Grande Entreprise,15000,29,7,0,2
+CUST-1150,2024-07-28,Enterprise,Yamoussoukro,Grande Entreprise,120000,19,2,0,5
+CUST-1151,2023-09-01,Pro,Yamoussoukro,Startup,45000,36,6,0,16
+CUST-1152,2024-06-20,Basic,San-Pédro,Grande Entreprise,15000,2,7,1,20
+CUST-1153,2024-08-24,Pro,Abidjan,PME,45000,8,2,0,4
+CUST-1154,2023-03-16,Pro,Korhogo,Startup,45000,57,1,1,6
+CUST-1155,2024-01-21,Basic,Yamoussoukro,PME,15000,40,7,1,2
+CUST-1156,2023-07-29,Pro,Yamoussoukro,Startup,45000,38,2,1,23
+CUST-1157,2024-04-19,Basic,Abidjan,PME,15000,25,6,0,8
+CUST-1158,2024-02-22,Pro,Bouaké,Grande Entreprise,45000,1,0,0,10
+CUST-1159,2023-12-13,Pro,Abidjan,PME,45000,22,5,0,12
+CUST-1160,2024-06-12,Pro,Abidjan,Startup,45000,22,8,0,6
+CUST-1161,2024-10-01,Pro,Yamoussoukro,PME,45000,58,2,1,8
+CUST-1162,2023-06-28,Pro,Korhogo,Startup,45000,20,6,0,18
+CUST-1163,2023-07-01,Basic,Abidjan,PME,15000,15,5,0,18
+CUST-1164,2024-10-25,Pro,Bouaké,Grande Entreprise,45000,8,7,1,1
+CUST-1165,2023-01-25,Basic,San-Pédro,Grande Entreprise,15000,12,2,0,23
+CUST-1166,2023-06-29,Basic,Abidjan,PME,15000,27,2,0,18
+CUST-1167,2024-12-10,Basic,Abidjan,PME,15000,26,3,1,4
+CUST-1168,2024-05-15,Basic,Bouaké,PME,15000,50,2,1,4
+CUST-1169,2023-06-10,Pro,Korhogo,Startup,45000,51,8,0,19
+CUST-1170,2023-06-26,Basic,Abidjan,PME,15000,16,3,1,5
+CUST-1171,2023-10-12,Pro,Abidjan,PME,45000,37,5,0,14
+CUST-1172,2023-03-04,Basic,Korhogo,Startup,15000,35,7,1,20
+CUST-1173,2024-10-23,Basic,Bouaké,Grande Entreprise,15000,0,7,0,2
+CUST-1174,2024-10-27,Pro,Abidjan,PME,45000,17,4,1,9
+CUST-1175,2023-06-05,Basic,Korhogo,PME,15000,50,4,0,19
+CUST-1176,2024-04-13,Basic,Abidjan,Grande Entreprise,15000,8,5,0,8
+CUST-1177,2023-02-18,Pro,San-Pédro,Grande Entreprise,45000,12,9,0,22
+CUST-1178,2023-03-25,Basic,Yamoussoukro,Startup,15000,39,6,0,21
+CUST-1179,2023-12-27,Pro,San-Pédro,PME,45000,54,9,0,12
+CUST-1180,2024-11-19,Basic,Abidjan,PME,15000,44,6,1,23
+CUST-1181,2023-05-28,Basic,Bouaké,Startup,15000,14,3,0,19
+CUST-1182,2024-09-21,Pro,Yamoussoukro,Grande Entreprise,45000,42,5,1,13
+CUST-1183,2023-12-08,Basic,San-Pédro,Startup,15000,43,6,1,18
+CUST-1184,2024-04-20,Basic,Korhogo,Grande Entreprise,15000,45,4,1,17
+CUST-1185,2023-03-04,Basic,Bouaké,Startup,15000,3,4,0,22
+CUST-1186,2024-12-01,Basic,San-Pédro,Grande Entreprise,15000,32,1,1,1
+CUST-1187,2023-12-26,Pro,Korhogo,Startup,45000,23,6,0,12
+CUST-1188,2024-07-14,Basic,Abidjan,Grande Entreprise,15000,35,5,1,22
+CUST-1189,2023-11-23,Pro,Korhogo,Grande Entreprise,45000,50,0,0,13
+CUST-1190,2023-05-21,Enterprise,San-Pédro,Grande Entreprise,120000,40,3,1,15
+CUST-1191,2023-08-03,Basic,San-Pédro,Grande Entreprise,15000,9,2,0,17
+CUST-1192,2024-03-10,Enterprise,Abidjan,Grande Entreprise,120000,35,2,0,9
+CUST-1193,2024-12-23,Basic,Korhogo,PME,15000,19,6,1,2
+CUST-1194,2023-11-14,Enterprise,Korhogo,Grande Entreprise,120000,40,9,1,16
+CUST-1195,2023-02-01,Basic,Abidjan,PME,15000,44,3,1,20
+CUST-1196,2024-10-31,Pro,Korhogo,Grande Entreprise,45000,43,7,1,22
+CUST-1197,2023-10-12,Basic,Abidjan,PME,15000,10,8,0,14
+CUST-1198,2023-11-01,Basic,Bouaké,PME,15000,11,2,0,14
+CUST-1199,2024-03-04,Pro,San-Pédro,Startup,45000,17,4,0,10
+CUST-1200,2024-04-21,Pro,Bouaké,Grande Entreprise,45000,29,3,0,8
+CUST-1201,2023-10-13,Basic,Yamoussoukro,Startup,15000,43,9,1,5
+CUST-1202,2023-05-24,Basic,Yamoussoukro,Startup,15000,47,5,1,22
+CUST-1203,2024-02-28,Pro,Yamoussoukro,Grande Entreprise,45000,36,9,1,19
+CUST-1204,2023-01-19,Pro,Abidjan,Startup,45000,19,3,0,23
+CUST-1205,2023-01-18,Enterprise,Korhogo,Grande Entreprise,120000,24,7,0,23
+CUST-1206,2024-08-12,Pro,Bouaké,Startup,45000,11,2,1,5
+CUST-1207,2024-01-06,Enterprise,Bouaké,Grande Entreprise,120000,20,4,0,12
+CUST-1208,2023-06-24,Pro,Bouaké,Grande Entreprise,45000,24,0,0,18
+CUST-1209,2023-07-13,Basic,Bouaké,Grande Entreprise,15000,10,5,0,17
+CUST-1210,2024-05-16,Basic,Yamoussoukro,PME,15000,8,4,0,7
+CUST-1211,2023-04-23,Pro,Bouaké,Startup,45000,49,7,0,20
+CUST-1212,2023-04-24,Pro,Korhogo,PME,45000,24,8,0,20
+CUST-1213,2023-08-10,Basic,Yamoussoukro,Startup,15000,34,7,1,2
+CUST-1214,2024-11-08,Basic,Bouaké,Startup,15000,51,7,1,7
+CUST-1215,2024-10-05,Enterprise,Abidjan,Startup,120000,31,2,0,2
+CUST-1216,2023-09-21,Pro,San-Pédro,PME,45000,48,3,0,15
+CUST-1217,2023-02-24,Basic,San-Pédro,Startup,15000,13,3,1,3
+CUST-1218,2024-10-04,Basic,San-Pédro,PME,15000,0,4,0,2
+CUST-1219,2024-04-02,Basic,Yamoussoukro,Grande Entreprise,15000,16,8,1,17
+CUST-1220,2023-06-11,Basic,Bouaké,Startup,15000,24,8,0,18
+CUST-1221,2024-01-15,Basic,Yamoussoukro,Startup,15000,58,9,0,11
+CUST-1222,2023-03-28,Basic,Korhogo,Grande Entreprise,15000,7,0,1,3
+CUST-1223,2023-02-24,Pro,Abidjan,Grande Entreprise,45000,4,7,0,22
+CUST-1224,2024-04-20,Basic,Abidjan,Startup,15000,4,0,0,8
+CUST-1225,2023-06-27,Pro,San-Pédro,Grande Entreprise,45000,40,1,0,18
+CUST-1226,2024-01-26,Enterprise,San-Pédro,PME,120000,34,6,1,13
+CUST-1227,2023-12-15,Basic,San-Pédro,PME,15000,18,7,0,12
+CUST-1228,2023-01-08,Pro,Bouaké,Startup,45000,22,0,1,7
+CUST-1229,2023-11-09,Basic,Korhogo,PME,15000,8,2,0,13
+CUST-1230,2024-03-18,Enterprise,Korhogo,PME,120000,53,6,1,3
+CUST-1231,2023-11-24,Basic,Korhogo,Startup,15000,29,8,0,13
+CUST-1232,2023-02-23,Pro,Korhogo,Grande Entreprise,45000,49,7,1,15
+CUST-1233,2023-08-27,Pro,San-Pédro,Startup,45000,15,7,0,16
+CUST-1234,2023-08-17,Basic,Abidjan,PME,15000,32,8,1,18
+CUST-1235,2024-08-01,Basic,San-Pédro,Startup,15000,1,9,0,5
+CUST-1236,2023-02-20,Pro,Korhogo,Startup,45000,13,2,0,22
+CUST-1237,2024-08-31,Pro,San-Pédro,PME,45000,45,7,0,4
+CUST-1238,2024-08-26,Basic,Korhogo,PME,15000,0,0,1,10
+CUST-1239,2023-09-21,Pro,Yamoussoukro,Startup,45000,25,7,1,23
+CUST-1240,2024-02-22,Basic,Abidjan,PME,15000,57,6,1,7
+CUST-1241,2023-04-06,Pro,Yamoussoukro,PME,45000,24,7,0,21
+CUST-1242,2023-03-29,Basic,Bouaké,PME,15000,15,0,1,9
+CUST-1243,2023-03-19,Enterprise,San-Pédro,PME,120000,14,5,0,21
+CUST-1244,2023-10-15,Basic,Bouaké,PME,15000,25,6,0,14
+CUST-1245,2023-04-30,Basic,San-Pédro,PME,15000,46,4,0,20
+CUST-1246,2024-05-05,Basic,Yamoussoukro,Grande Entreprise,15000,43,4,1,5
+CUST-1247,2024-03-27,Basic,Korhogo,Startup,15000,15,6,1,20
+CUST-1248,2024-05-14,Pro,Korhogo,PME,45000,13,2,0,7
+CUST-1249,2023-06-14,Basic,San-Pédro,Startup,15000,28,5,1,8
+CUST-1250,2023-07-01,Pro,Korhogo,Grande Entreprise,45000,23,6,0,18
+CUST-1251,2024-04-13,Basic,Yamoussoukro,PME,15000,46,0,1,14
+CUST-1252,2023-01-07,Basic,Korhogo,Startup,15000,54,1,1,4
+CUST-1253,2023-11-26,Basic,Yamoussoukro,PME,15000,14,3,0,13
+CUST-1254,2024-11-03,Basic,Bouaké,PME,15000,18,7,0,1
+CUST-1255,2023-05-31,Basic,Yamoussoukro,PME,15000,7,9,1,20
+CUST-1256,2023-03-26,Basic,Abidjan,PME,15000,33,5,1,14
+CUST-1257,2023-05-27,Basic,Abidjan,PME,15000,1,0,1,12
+CUST-1258,2024-09-15,Basic,Abidjan,PME,15000,26,9,0,3
+CUST-1259,2024-01-16,Pro,San-Pédro,PME,45000,9,4,0,11
+CUST-1260,2024-07-01,Pro,San-Pédro,Grande Entreprise,45000,34,6,1,2
+CUST-1261,2023-10-12,Basic,San-Pédro,Grande Entreprise,15000,22,5,0,14
+CUST-1262,2024-11-30,Basic,Yamoussoukro,PME,15000,48,8,0,1
+CUST-1263,2023-03-23,Enterprise,San-Pédro,PME,120000,7,7,0,21
+CUST-1264,2024-05-28,Pro,Bouaké,Grande Entreprise,45000,27,3,0,7
+CUST-1265,2024-12-09,Pro,Abidjan,Grande Entreprise,45000,22,4,0,0
+CUST-1266,2024-06-06,Basic,Yamoussoukro,Grande Entreprise,15000,3,6,0,6
+CUST-1267,2024-01-21,Pro,Abidjan,PME,45000,13,7,1,13
+CUST-1268,2024-12-07,Pro,San-Pédro,Startup,45000,52,4,0,0
+CUST-1269,2024-04-15,Pro,Yamoussoukro,Startup,45000,41,8,1,1
+CUST-1270,2023-04-29,Enterprise,Korhogo,Startup,120000,28,9,1,20
+CUST-1271,2024-01-31,Basic,Bouaké,Startup,15000,0,3,0,11
+CUST-1272,2024-06-15,Basic,San-Pédro,PME,15000,3,3,0,6
+CUST-1273,2023-09-18,Pro,San-Pédro,Startup,45000,31,7,1,7
+CUST-1274,2023-09-13,Pro,Bouaké,Grande Entreprise,45000,32,0,0,15
+CUST-1275,2023-08-14,Basic,Bouaké,Grande Entreprise,15000,48,7,0,16
+CUST-1276,2023-02-22,Basic,Korhogo,Startup,15000,25,4,0,22
+CUST-1277,2024-05-14,Basic,San-Pédro,Grande Entreprise,15000,16,0,0,7
+CUST-1278,2024-05-20,Basic,San-Pédro,PME,15000,38,3,0,7
+CUST-1279,2023-12-30,Pro,Abidjan,Startup,45000,22,1,1,9
+CUST-1280,2023-10-07,Pro,Yamoussoukro,Startup,45000,31,3,1,17
+CUST-1281,2024-08-15,Basic,Yamoussoukro,PME,15000,51,7,1,21
+CUST-1282,2024-12-14,Basic,Abidjan,Grande Entreprise,15000,14,4,0,0
+CUST-1283,2023-06-07,Basic,Yamoussoukro,PME,15000,12,0,0,19
+CUST-1284,2024-09-23,Basic,Bouaké,PME,15000,59,6,1,23
+CUST-1285,2023-02-28,Pro,Yamoussoukro,Grande Entreprise,45000,1,0,0,22
+CUST-1286,2024-12-27,Enterprise,Yamoussoukro,PME,120000,59,8,0,0
+CUST-1287,2023-05-08,Pro,Abidjan,Grande Entreprise,45000,18,2,0,20
+CUST-1288,2024-12-21,Basic,Korhogo,Grande Entreprise,15000,23,2,0,0
+CUST-1289,2023-04-25,Enterprise,Yamoussoukro,PME,120000,44,5,0,20
+CUST-1290,2023-07-28,Pro,Yamoussoukro,Grande Entreprise,45000,23,9,0,17
+CUST-1291,2024-06-09,Pro,Korhogo,PME,45000,10,5,0,6
+CUST-1292,2024-06-04,Basic,Abidjan,Grande Entreprise,15000,58,5,1,13
+CUST-1293,2024-07-05,Basic,Korhogo,Startup,15000,21,0,0,5
+CUST-1294,2023-08-25,Basic,Abidjan,Grande Entreprise,15000,14,4,0,16
+CUST-1295,2023-10-08,Basic,Bouaké,Grande Entreprise,15000,9,5,0,15
+CUST-1296,2023-12-25,Basic,Abidjan,PME,15000,40,7,1,23
+CUST-1297,2023-07-20,Basic,Bouaké,Grande Entreprise,15000,26,0,0,17
+CUST-1298,2023-10-05,Basic,Bouaké,Startup,15000,59,4,0,15
+CUST-1299,2023-08-23,Pro,Abidjan,Startup,45000,8,2,0,16
+CUST-1300,2024-05-08,Basic,San-Pédro,Grande Entreprise,15000,51,1,1,10
+CUST-1301,2023-01-04,Basic,Abidjan,Grande Entreprise,15000,27,7,1,16
+CUST-1302,2024-10-27,Enterprise,Yamoussoukro,Startup,120000,0,6,0,2
+CUST-1303,2024-03-17,Enterprise,Yamoussoukro,PME,120000,16,9,0,9
+CUST-1304,2023-01-29,Pro,San-Pédro,Startup,45000,30,6,0,23
+CUST-1305,2023-04-19,Enterprise,Bouaké,Startup,120000,43,4,0,20
+CUST-1306,2024-09-01,Pro,San-Pédro,Grande Entreprise,45000,9,8,0,4
+CUST-1307,2024-12-27,Enterprise,Yamoussoukro,Grande Entreprise,120000,36,4,0,0
+CUST-1308,2023-03-16,Basic,San-Pédro,Startup,15000,28,1,0,21
+CUST-1309,2023-05-26,Basic,Abidjan,PME,15000,17,2,1,6
+CUST-1310,2023-05-08,Basic,San-Pédro,Startup,15000,46,3,0,20
+CUST-1311,2023-02-11,Basic,Bouaké,Startup,15000,37,4,1,16
+CUST-1312,2023-12-22,Basic,Abidjan,PME,15000,38,2,1,11
+CUST-1313,2023-02-10,Pro,Korhogo,Startup,45000,48,6,1,20
+CUST-1314,2023-02-03,Pro,Yamoussoukro,Startup,45000,5,4,0,23
+CUST-1315,2023-01-17,Pro,Yamoussoukro,Grande Entreprise,45000,39,4,1,3
+CUST-1316,2024-11-07,Basic,San-Pédro,PME,15000,11,5,0,1
+CUST-1317,2023-06-02,Pro,Abidjan,Grande Entreprise,45000,52,6,1,9
+CUST-1318,2024-01-13,Pro,Korhogo,Grande Entreprise,45000,13,9,1,15
+CUST-1319,2024-08-10,Basic,Abidjan,PME,15000,43,9,0,4
+CUST-1320,2024-08-21,Pro,Yamoussoukro,PME,45000,54,7,1,13
+CUST-1321,2024-09-20,Basic,Abidjan,Startup,15000,9,8,1,10
+CUST-1322,2023-12-08,Basic,Korhogo,Grande Entreprise,15000,53,3,1,20
+CUST-1323,2023-01-27,Enterprise,San-Pédro,PME,120000,19,4,0,23
+CUST-1324,2023-10-14,Basic,Bouaké,Grande Entreprise,15000,14,4,1,13
+CUST-1325,2024-10-07,Basic,Abidjan,Grande Entreprise,15000,30,7,0,2
+CUST-1326,2023-06-17,Enterprise,Bouaké,PME,120000,6,8,0,18
+CUST-1327,2024-09-01,Pro,Yamoussoukro,Startup,45000,57,6,1,17
+CUST-1328,2023-09-25,Basic,San-Pédro,Grande Entreprise,15000,40,4,1,7
+CUST-1329,2024-03-30,Basic,San-Pédro,PME,15000,9,2,0,9
+CUST-1330,2024-11-15,Basic,Abidjan,Startup,15000,9,0,0,1
+CUST-1331,2024-02-05,Pro,San-Pédro,Grande Entreprise,45000,47,8,1,6
+CUST-1332,2024-04-20,Basic,Abidjan,PME,15000,38,4,1,13
+CUST-1333,2024-12-02,Basic,Abidjan,Grande Entreprise,15000,27,8,1,17
+CUST-1334,2024-09-25,Enterprise,Bouaké,PME,120000,29,9,0,3
+CUST-1335,2024-07-11,Pro,San-Pédro,PME,45000,36,3,1,15
+CUST-1336,2024-07-29,Basic,Abidjan,Grande Entreprise,15000,54,4,1,4
+CUST-1337,2023-05-10,Pro,Bouaké,Grande Entreprise,45000,2,3,0,20
+CUST-1338,2023-12-29,Pro,Korhogo,PME,45000,49,1,1,15
+CUST-1339,2024-12-05,Basic,Bouaké,Startup,15000,42,0,0,0
+CUST-1340,2024-11-23,Basic,Bouaké,Grande Entreprise,15000,14,7,0,1
+CUST-1341,2023-10-19,Pro,Abidjan,PME,45000,20,3,0,14
+CUST-1342,2024-01-06,Basic,Yamoussoukro,PME,15000,51,4,0,12
+CUST-1343,2023-01-29,Pro,Yamoussoukro,Startup,45000,36,5,1,14
+CUST-1344,2023-05-29,Basic,Yamoussoukro,Startup,15000,55,7,1,21
+CUST-1345,2023-10-23,Basic,Bouaké,Startup,15000,11,7,1,11
+CUST-1346,2023-01-11,Basic,Abidjan,Grande Entreprise,15000,3,6,1,4
+CUST-1347,2024-05-26,Basic,San-Pédro,PME,15000,46,3,1,3
+CUST-1348,2024-11-06,Basic,Bouaké,PME,15000,8,5,0,1
+CUST-1349,2023-04-23,Basic,Bouaké,PME,15000,38,3,0,20
+CUST-1350,2023-07-06,Pro,Abidjan,Startup,45000,41,6,1,2
+CUST-1351,2023-08-15,Enterprise,Korhogo,PME,120000,27,0,0,16
+CUST-1352,2023-11-06,Pro,Bouaké,Grande Entreprise,45000,22,4,0,14
+CUST-1353,2023-04-08,Enterprise,Korhogo,Startup,120000,44,9,1,20
+CUST-1354,2023-02-24,Basic,Korhogo,Startup,15000,39,9,1,10
+CUST-1355,2024-09-14,Enterprise,Yamoussoukro,Startup,120000,43,3,0,3
+CUST-1356,2024-10-25,Basic,Abidjan,Startup,15000,21,6,0,2
+CUST-1357,2024-02-10,Enterprise,Korhogo,Grande Entreprise,120000,23,8,0,10
+CUST-1358,2023-03-10,Enterprise,Abidjan,PME,120000,50,4,0,22
+CUST-1359,2023-11-08,Pro,Yamoussoukro,Grande Entreprise,45000,57,3,1,13
+CUST-1360,2023-10-16,Enterprise,Abidjan,PME,120000,25,8,0,14
+CUST-1361,2024-07-01,Pro,Bouaké,Grande Entreprise,45000,29,4,0,6
+CUST-1362,2023-05-28,Basic,Korhogo,Startup,15000,32,8,1,20
+CUST-1363,2024-04-11,Basic,Abidjan,Startup,15000,15,7,0,8
+CUST-1364,2023-09-01,Pro,San-Pédro,Grande Entreprise,45000,21,3,0,16
+CUST-1365,2024-05-05,Basic,Abidjan,Grande Entreprise,15000,48,6,1,21
+CUST-1366,2024-05-21,Pro,Korhogo,PME,45000,56,4,0,7
+CUST-1367,2023-12-31,Enterprise,Yamoussoukro,Grande Entreprise,120000,49,9,0,12
+CUST-1368,2024-04-26,Basic,Yamoussoukro,Grande Entreprise,15000,42,3,0,8
+CUST-1369,2023-07-20,Pro,Korhogo,PME,45000,17,4,0,17
+CUST-1370,2023-06-03,Enterprise,Bouaké,PME,120000,6,4,0,19
+CUST-1371,2024-03-25,Enterprise,Bouaké,PME,120000,49,8,1,23
+CUST-1372,2024-05-15,Enterprise,Yamoussoukro,Grande Entreprise,120000,25,8,0,7
+CUST-1373,2023-03-14,Pro,Yamoussoukro,PME,45000,7,5,1,18
+CUST-1374,2024-12-13,Enterprise,Korhogo,Startup,120000,5,3,0,0
+CUST-1375,2023-10-23,Pro,Bouaké,Startup,45000,29,1,0,14
+CUST-1376,2023-01-17,Basic,Yamoussoukro,Startup,15000,38,2,1,21
+CUST-1377,2024-10-02,Basic,Bouaké,Grande Entreprise,15000,22,1,0,3
+CUST-1378,2023-08-05,Pro,Yamoussoukro,Startup,45000,31,4,0,17
+CUST-1379,2023-03-02,Basic,Abidjan,Grande Entreprise,15000,21,5,1,16
+CUST-1380,2024-09-07,Pro,San-Pédro,Grande Entreprise,45000,41,4,1,11
+CUST-1381,2023-02-11,Pro,Abidjan,Startup,45000,42,1,1,10
+CUST-1382,2023-01-25,Basic,Yamoussoukro,PME,15000,56,4,1,9
+CUST-1383,2023-02-08,Pro,San-Pédro,Grande Entreprise,45000,44,8,0,23
+CUST-1384,2023-05-11,Pro,San-Pédro,Startup,45000,8,3,0,20
+CUST-1385,2024-05-12,Basic,Yamoussoukro,Grande Entreprise,15000,30,9,0,7
+CUST-1386,2023-08-17,Basic,Yamoussoukro,PME,15000,6,1,0,16
+CUST-1387,2023-04-18,Basic,Bouaké,PME,15000,8,2,0,20
+CUST-1388,2023-06-21,Basic,Yamoussoukro,Startup,15000,12,2,1,12
+CUST-1389,2024-03-10,Enterprise,Korhogo,Grande Entreprise,120000,57,8,0,9
+CUST-1390,2024-04-22,Basic,Yamoussoukro,Grande Entreprise,15000,2,3,0,8
+CUST-1391,2023-04-12,Pro,Korhogo,Grande Entreprise,45000,34,0,1,19
+CUST-1392,2024-06-07,Basic,Yamoussoukro,Grande Entreprise,15000,32,0,1,1
+CUST-1393,2023-10-02,Basic,Bouaké,Startup,15000,20,6,0,15
+CUST-1394,2024-09-04,Pro,Korhogo,PME,45000,30,6,0,3
+CUST-1395,2023-02-13,Pro,Abidjan,Startup,45000,51,1,1,18
+CUST-1396,2023-01-17,Basic,Korhogo,Grande Entreprise,15000,33,8,1,14
+CUST-1397,2023-11-26,Basic,Bouaké,Grande Entreprise,15000,31,8,1,22
+CUST-1398,2024-07-22,Basic,Korhogo,PME,15000,56,4,1,21
+CUST-1399,2024-05-11,Basic,Yamoussoukro,Grande Entreprise,15000,34,2,1,1
+CUST-1400,2023-01-12,Pro,Yamoussoukro,Startup,45000,14,2,0,23
+CUST-1401,2023-11-14,Basic,Bouaké,Startup,15000,55,2,1,17
+CUST-1402,2024-08-14,Basic,San-Pédro,PME,15000,31,5,0,4
+CUST-1403,2023-08-04,Basic,Yamoussoukro,Startup,15000,5,3,0,17
+CUST-1404,2023-12-05,Enterprise,Abidjan,Startup,120000,44,7,1,11
+CUST-1405,2024-10-22,Enterprise,Bouaké,Startup,120000,20,4,0,2
+CUST-1406,2023-03-22,Basic,Korhogo,Startup,15000,32,0,1,20
+CUST-1407,2024-12-27,Pro,Korhogo,Grande Entreprise,45000,31,8,1,15
+CUST-1408,2024-04-29,Basic,Abidjan,Startup,15000,51,0,1,4
+CUST-1409,2024-01-09,Basic,Yamoussoukro,PME,15000,18,5,0,11
+CUST-1410,2024-12-10,Pro,Bouaké,PME,45000,32,0,1,15
+CUST-1411,2023-07-19,Enterprise,Abidjan,Startup,120000,27,2,0,17
+CUST-1412,2024-06-20,Enterprise,Yamoussoukro,PME,120000,30,9,0,6
+CUST-1413,2024-04-10,Pro,Bouaké,Startup,45000,20,4,0,8
+CUST-1414,2023-03-30,Basic,Korhogo,PME,15000,53,9,1,22
+CUST-1415,2023-09-25,Pro,Bouaké,PME,45000,33,6,1,22
+CUST-1416,2024-10-16,Basic,San-Pédro,Startup,15000,14,9,1,14
+CUST-1417,2024-07-24,Pro,Bouaké,Startup,45000,13,7,0,5
+CUST-1418,2024-05-03,Basic,San-Pédro,Grande Entreprise,15000,18,8,1,22
+CUST-1419,2024-06-21,Pro,Bouaké,Startup,45000,42,5,0,6
+CUST-1420,2023-02-16,Basic,San-Pédro,Startup,15000,14,8,1,1
+CUST-1421,2023-10-15,Basic,Korhogo,Grande Entreprise,15000,5,7,0,14
+CUST-1422,2023-01-16,Enterprise,Yamoussoukro,Startup,120000,51,8,1,9
+CUST-1423,2024-12-11,Basic,San-Pédro,Startup,15000,8,9,0,0
+CUST-1424,2024-02-05,Pro,San-Pédro,Grande Entreprise,45000,36,3,1,7
+CUST-1425,2023-03-27,Basic,Korhogo,Startup,15000,19,8,1,23
+CUST-1426,2023-09-07,Basic,San-Pédro,Startup,15000,33,6,1,11
+CUST-1427,2024-01-26,Basic,Abidjan,Grande Entreprise,15000,37,4,1,23
+CUST-1428,2023-12-01,Basic,Korhogo,Grande Entreprise,15000,25,4,0,13
+CUST-1429,2024-09-20,Enterprise,Abidjan,PME,120000,17,0,0,3
+CUST-1430,2024-06-02,Basic,Korhogo,Startup,15000,27,1,0,7
+CUST-1431,2023-05-17,Enterprise,San-Pédro,PME,120000,54,9,1,2
+CUST-1432,2024-11-18,Pro,Abidjan,PME,45000,50,2,0,1
+CUST-1433,2024-05-12,Basic,San-Pédro,Grande Entreprise,15000,8,7,0,7
+CUST-1434,2024-12-27,Pro,Korhogo,Startup,45000,31,5,0,0
+CUST-1435,2024-04-21,Pro,San-Pédro,Startup,45000,58,9,1,2
+CUST-1436,2024-08-16,Pro,Abidjan,Grande Entreprise,45000,52,4,0,4
+CUST-1437,2023-08-11,Basic,Abidjan,PME,15000,55,0,0,16
+CUST-1438,2024-01-07,Basic,San-Pédro,Grande Entreprise,15000,58,8,1,6
+CUST-1439,2024-02-06,Enterprise,Bouaké,Startup,120000,5,2,0,10
+CUST-1440,2024-03-18,Enterprise,Korhogo,Grande Entreprise,120000,13,2,0,9
+CUST-1441,2024-05-04,Enterprise,Korhogo,Startup,120000,27,1,0,8
+CUST-1442,2024-09-06,Basic,San-Pédro,PME,15000,57,3,1,23
+CUST-1443,2023-09-30,Pro,Bouaké,Startup,45000,23,1,0,15
+CUST-1444,2024-06-09,Basic,Abidjan,PME,15000,12,8,1,19
+CUST-1445,2023-06-08,Basic,Yamoussoukro,PME,15000,42,9,1,20
+CUST-1446,2023-06-01,Basic,Yamoussoukro,Startup,15000,11,6,0,19
+CUST-1447,2024-09-11,Pro,San-Pédro,Startup,45000,50,7,0,3
+CUST-1448,2023-07-07,Basic,Bouaké,PME,15000,18,2,1,14
+CUST-1449,2023-04-08,Basic,Bouaké,Grande Entreprise,15000,20,5,0,21
+CUST-1450,2023-05-11,Enterprise,Korhogo,Startup,120000,26,9,0,20
+CUST-1451,2023-06-20,Basic,Abidjan,PME,15000,57,5,1,3
+CUST-1452,2023-07-02,Basic,Bouaké,PME,15000,18,0,1,7
+CUST-1453,2023-12-30,Basic,Yamoussoukro,Grande Entreprise,15000,23,5,0,12
+CUST-1454,2023-02-08,Enterprise,Abidjan,Startup,120000,25,2,0,23
+CUST-1455,2024-06-10,Pro,Abidjan,PME,45000,44,2,1,7
+CUST-1456,2024-05-11,Basic,San-Pédro,Grande Entreprise,15000,27,2,0,7
+CUST-1457,2024-05-30,Pro,Bouaké,PME,45000,45,9,0,7
+CUST-1458,2023-12-15,Pro,San-Pédro,Startup,45000,55,9,0,12
+CUST-1459,2024-02-01,Basic,Bouaké,Grande Entreprise,15000,17,7,0,11
+CUST-1460,2024-12-22,Pro,Korhogo,PME,45000,43,4,1,4
+CUST-1461,2023-06-10,Pro,San-Pédro,Grande Entreprise,45000,35,3,0,19
+CUST-1462,2023-01-16,Pro,San-Pédro,Startup,45000,41,8,0,23
+CUST-1463,2024-05-07,Basic,Yamoussoukro,Grande Entreprise,15000,28,8,1,23
+CUST-1464,2024-03-01,Enterprise,San-Pédro,Startup,120000,16,0,0,10
+CUST-1465,2023-04-18,Pro,Bouaké,PME,45000,3,1,0,20
+CUST-1466,2024-03-25,Basic,Yamoussoukro,Startup,15000,43,7,1,5
+CUST-1467,2023-11-07,Basic,San-Pédro,PME,15000,44,4,1,17
+CUST-1468,2023-06-19,Basic,San-Pédro,PME,15000,58,6,1,4
+CUST-1469,2024-06-29,Basic,Korhogo,Startup,15000,28,0,0,6
+CUST-1470,2024-02-18,Pro,San-Pédro,PME,45000,3,9,0,10
+CUST-1471,2023-09-08,Basic,Abidjan,Grande Entreprise,15000,9,4,1,23
+CUST-1472,2023-05-21,Basic,Yamoussoukro,PME,15000,24,2,0,19
+CUST-1473,2023-10-01,Pro,Abidjan,Startup,45000,30,9,0,15
+CUST-1474,2024-02-20,Basic,Yamoussoukro,Grande Entreprise,15000,2,1,0,10
+CUST-1475,2024-08-30,Enterprise,Korhogo,Grande Entreprise,120000,46,1,1,13
+CUST-1476,2023-02-08,Basic,San-Pédro,PME,15000,1,8,0,23
+CUST-1477,2023-01-29,Basic,San-Pédro,PME,15000,56,3,1,16
+CUST-1478,2024-04-21,Basic,San-Pédro,Startup,15000,24,3,1,16
+CUST-1479,2023-11-14,Basic,Yamoussoukro,Grande Entreprise,15000,48,6,1,2
+CUST-1480,2023-09-02,Basic,San-Pédro,Startup,15000,5,9,0,16
+CUST-1481,2024-11-27,Pro,Abidjan,PME,45000,25,9,0,1
+CUST-1482,2023-09-29,Enterprise,San-Pédro,Grande Entreprise,120000,7,1,0,15
+CUST-1483,2024-03-15,Basic,Korhogo,Startup,15000,34,2,0,9
+CUST-1484,2023-08-27,Pro,Abidjan,Startup,45000,26,2,0,16
+CUST-1485,2024-01-12,Pro,San-Pédro,Startup,45000,24,5,0,11
+CUST-1486,2023-09-23,Pro,San-Pédro,Startup,45000,17,2,0,15
+CUST-1487,2023-12-25,Basic,Bouaké,Startup,15000,53,4,1,18
+CUST-1488,2023-12-06,Basic,Yamoussoukro,Grande Entreprise,15000,0,3,0,13
+CUST-1489,2024-01-24,Basic,Abidjan,Startup,15000,47,2,0,11
+CUST-1490,2024-07-30,Pro,Bouaké,Grande Entreprise,45000,38,7,0,5
+CUST-1491,2024-11-19,Pro,Korhogo,Startup,45000,2,9,0,1
+CUST-1492,2023-01-03,Basic,Yamoussoukro,PME,15000,54,2,0,24
+CUST-1493,2024-03-04,Basic,Abidjan,PME,15000,3,5,1,1
+CUST-1494,2023-05-22,Enterprise,San-Pédro,Startup,120000,40,6,0,19
+CUST-1495,2024-01-11,Pro,Abidjan,PME,45000,36,6,1,18
+CUST-1496,2024-10-31,Enterprise,San-Pédro,Grande Entreprise,120000,50,1,0,2
+CUST-1497,2023-11-20,Pro,Yamoussoukro,Startup,45000,14,2,0,13
+CUST-1498,2023-05-26,Basic,San-Pédro,Grande Entreprise,15000,7,9,0,19
+CUST-1499,2023-10-20,Pro,Korhogo,Startup,45000,37,9,1,8
+CUST-1500,2024-10-26,Pro,San-Pédro,PME,45000,49,3,1,11
+CUST-1501,2024-03-07,Basic,Korhogo,Grande Entreprise,15000,18,6,1,15
+CUST-1502,2024-12-05,Pro,Yamoussoukro,PME,45000,55,1,0,0
+CUST-1503,2024-08-07,Pro,Yamoussoukro,PME,45000,46,2,0,4
+CUST-1504,2024-02-03,Basic,Abidjan,Startup,15000,25,6,1,16
+CUST-1505,2023-12-10,Pro,Korhogo,Grande Entreprise,45000,38,6,0,12
+CUST-1506,2023-05-20,Pro,Korhogo,PME,45000,9,9,0,19
+CUST-1507,2023-07-06,Enterprise,Bouaké,Startup,120000,37,2,1,17
+CUST-1508,2023-03-02,Basic,Bouaké,Startup,15000,13,0,0,22
+CUST-1509,2024-01-15,Basic,Bouaké,Startup,15000,48,2,0,11
+CUST-1510,2024-12-10,Pro,San-Pédro,PME,45000,40,4,0,0
+CUST-1511,2024-03-15,Basic,Bouaké,Startup,15000,18,6,0,9
+CUST-1512,2023-11-15,Pro,Korhogo,Grande Entreprise,45000,29,3,0,13
+CUST-1513,2023-10-29,Pro,San-Pédro,Grande Entreprise,45000,4,0,1,17
+CUST-1514,2023-12-10,Basic,Yamoussoukro,PME,15000,54,5,1,12
+CUST-1515,2023-01-11,Pro,Abidjan,Grande Entreprise,45000,30,1,0,24
+CUST-1516,2023-03-03,Pro,Bouaké,Startup,45000,6,2,0,22
+CUST-1517,2023-08-14,Basic,Yamoussoukro,PME,15000,18,3,0,16
+CUST-1518,2023-06-02,Enterprise,Korhogo,Startup,120000,30,5,0,19
+CUST-1519,2024-12-11,Pro,Abidjan,PME,45000,51,5,1,10
+CUST-1520,2024-07-17,Pro,Yamoussoukro,PME,45000,57,6,1,20
+CUST-1521,2024-07-24,Pro,Abidjan,Startup,45000,38,4,0,5
+CUST-1522,2024-08-06,Basic,Bouaké,Grande Entreprise,15000,23,6,0,4
+CUST-1523,2024-10-21,Enterprise,Korhogo,Grande Entreprise,120000,33,1,0,2
+CUST-1524,2024-07-28,Pro,Abidjan,PME,45000,56,0,0,5
+CUST-1525,2023-11-06,Pro,Yamoussoukro,Startup,45000,22,9,0,14
+CUST-1526,2023-08-31,Enterprise,Bouaké,Startup,120000,47,7,0,16
+CUST-1527,2024-05-07,Basic,Bouaké,PME,15000,44,0,1,6
+CUST-1528,2024-01-01,Pro,Yamoussoukro,Grande Entreprise,45000,39,1,1,8
+CUST-1529,2023-11-26,Basic,Yamoussoukro,Startup,15000,5,9,1,13
+CUST-1530,2023-04-17,Basic,Abidjan,Grande Entreprise,15000,37,5,1,2
+CUST-1531,2023-08-14,Basic,San-Pédro,Grande Entreprise,15000,40,0,0,16
+CUST-1532,2023-08-06,Enterprise,Bouaké,PME,120000,35,9,0,17
+CUST-1533,2024-05-20,Enterprise,Abidjan,PME,120000,26,2,0,7
+CUST-1534,2023-09-16,Pro,Yamoussoukro,Grande Entreprise,45000,10,6,1,19
+CUST-1535,2024-05-31,Pro,Abidjan,Startup,45000,4,7,0,7
+CUST-1536,2023-02-23,Pro,Yamoussoukro,Startup,45000,56,3,1,22
+CUST-1537,2023-02-16,Enterprise,Korhogo,PME,120000,16,2,0,22
+CUST-1538,2024-12-27,Basic,Yamoussoukro,Grande Entreprise,15000,51,0,0,0
+CUST-1539,2024-11-19,Basic,Yamoussoukro,Startup,15000,6,8,0,1
+CUST-1540,2024-06-04,Basic,Yamoussoukro,Startup,15000,26,9,0,7
+CUST-1541,2023-04-09,Pro,San-Pédro,PME,45000,46,5,0,21
+CUST-1542,2023-01-20,Pro,Yamoussoukro,Grande Entreprise,45000,56,5,0,23
+CUST-1543,2024-07-26,Basic,Bouaké,Startup,15000,14,8,1,10
+CUST-1544,2024-05-04,Basic,Bouaké,PME,15000,45,0,1,4
+CUST-1545,2024-02-23,Pro,Abidjan,Startup,45000,12,5,0,10
+CUST-1546,2024-11-20,Basic,San-Pédro,Startup,15000,10,4,0,1
+CUST-1547,2023-03-03,Pro,Abidjan,Startup,45000,59,5,1,12
+CUST-1548,2023-05-25,Enterprise,Bouaké,PME,120000,44,7,1,18
+CUST-1549,2023-08-04,Basic,Bouaké,Grande Entreprise,15000,25,4,0,17
+CUST-1550,2023-01-03,Basic,Korhogo,PME,15000,21,1,0,24
+CUST-1551,2023-06-09,Pro,Yamoussoukro,Grande Entreprise,45000,27,1,0,19
+CUST-1552,2023-04-30,Pro,Bouaké,Startup,45000,23,9,0,20
+CUST-1553,2023-03-30,Pro,Abidjan,Grande Entreprise,45000,28,4,0,21
+CUST-1554,2023-11-25,Enterprise,Abidjan,Startup,120000,8,2,0,13
+CUST-1555,2024-08-02,Basic,Yamoussoukro,Startup,15000,41,9,1,7
+CUST-1556,2023-12-23,Pro,Yamoussoukro,PME,45000,3,2,0,12
+CUST-1557,2024-09-01,Pro,Korhogo,Startup,45000,48,7,1,20
+CUST-1558,2023-09-24,Enterprise,San-Pédro,PME,120000,45,6,0,15
+CUST-1559,2024-09-08,Basic,Abidjan,Grande Entreprise,15000,55,0,1,23
+CUST-1560,2023-11-19,Pro,Yamoussoukro,Grande Entreprise,45000,17,4,1,4
+CUST-1561,2024-09-26,Pro,Abidjan,Startup,45000,42,8,0,3
+CUST-1562,2024-06-24,Basic,Yamoussoukro,PME,15000,15,3,0,6
+CUST-1563,2024-10-10,Basic,Bouaké,Startup,15000,32,0,0,2
+CUST-1564,2023-07-14,Enterprise,Abidjan,PME,120000,28,7,0,17
+CUST-1565,2023-11-28,Basic,Bouaké,PME,15000,38,4,0,13
+CUST-1566,2023-06-19,Basic,Abidjan,PME,15000,59,1,0,18
+CUST-1567,2024-06-04,Basic,San-Pédro,Grande Entreprise,15000,9,0,0,7
+CUST-1568,2024-04-07,Enterprise,Korhogo,PME,120000,8,2,0,8
+CUST-1569,2023-02-09,Pro,Bouaké,Grande Entreprise,45000,58,8,1,7
+CUST-1570,2024-06-20,Pro,Yamoussoukro,PME,45000,30,0,0,6
+CUST-1571,2023-09-18,Basic,San-Pédro,Grande Entreprise,15000,27,3,0,15
+CUST-1572,2024-01-30,Pro,Abidjan,Grande Entreprise,45000,59,7,1,10
+CUST-1573,2023-08-14,Pro,Bouaké,Grande Entreprise,45000,56,7,1,15
+CUST-1574,2023-05-04,Pro,Abidjan,Startup,45000,2,9,0,20
+CUST-1575,2023-02-07,Enterprise,Abidjan,PME,120000,53,7,1,12
+CUST-1576,2023-11-24,Basic,Abidjan,Startup,15000,54,9,1,1
+CUST-1577,2023-09-08,Pro,Korhogo,PME,45000,13,7,0,16
+CUST-1578,2023-06-25,Basic,Korhogo,PME,15000,57,3,1,20
+CUST-1579,2024-08-24,Pro,Yamoussoukro,Startup,45000,24,7,0,4
+CUST-1580,2024-03-29,Basic,Bouaké,Grande Entreprise,15000,14,8,1,18
+CUST-1581,2023-02-06,Basic,San-Pédro,PME,15000,1,6,1,16
+CUST-1582,2023-11-12,Basic,San-Pédro,Grande Entreprise,15000,23,1,1,5
+CUST-1583,2024-11-18,Pro,San-Pédro,Startup,45000,13,8,0,1
+CUST-1584,2024-08-15,Basic,Abidjan,Grande Entreprise,15000,47,7,1,19
+CUST-1585,2023-04-24,Pro,Korhogo,PME,45000,6,4,0,20
+CUST-1586,2023-02-09,Basic,Bouaké,PME,15000,35,2,1,4
+CUST-1587,2023-10-28,Basic,Abidjan,PME,15000,49,6,1,6
+CUST-1588,2023-08-12,Pro,Korhogo,Startup,45000,23,1,0,16
+CUST-1589,2023-11-14,Basic,Korhogo,PME,15000,26,2,1,17
+CUST-1590,2023-12-15,Basic,Bouaké,Startup,15000,36,8,1,7
+CUST-1591,2023-04-25,Pro,Bouaké,Grande Entreprise,45000,37,3,0,20
+CUST-1592,2024-11-28,Basic,Bouaké,PME,15000,29,3,0,1
+CUST-1593,2023-11-19,Basic,Abidjan,PME,15000,26,2,1,23
+CUST-1594,2024-07-21,Basic,Yamoussoukro,PME,15000,38,4,1,7
+CUST-1595,2023-02-09,Enterprise,Bouaké,Grande Entreprise,120000,14,2,0,23
+CUST-1596,2023-02-09,Pro,Yamoussoukro,PME,45000,25,8,0,23
+CUST-1597,2023-10-16,Pro,Abidjan,Startup,45000,0,2,0,14
+CUST-1598,2023-09-19,Pro,Yamoussoukro,Grande Entreprise,45000,55,1,0,15
+CUST-1599,2023-08-04,Basic,San-Pédro,Grande Entreprise,15000,3,4,0,17
+CUST-1600,2023-05-27,Basic,Yamoussoukro,Grande Entreprise,15000,28,5,0,19
+CUST-1601,2023-12-02,Pro,Bouaké,Grande Entreprise,45000,56,0,1,9
+CUST-1602,2023-06-17,Basic,Abidjan,Grande Entreprise,15000,0,5,1,13
+CUST-1603,2023-04-02,Basic,Bouaké,Startup,15000,42,9,1,20
+CUST-1604,2023-12-19,Basic,San-Pédro,Grande Entreprise,15000,49,2,1,14
+CUST-1605,2024-07-24,Basic,Bouaké,PME,15000,45,3,0,5
+CUST-1606,2024-07-24,Enterprise,Bouaké,Grande Entreprise,120000,21,5,1,16
+CUST-1607,2024-11-11,Basic,Bouaké,Grande Entreprise,15000,10,7,0,1
+CUST-1608,2023-12-29,Pro,Korhogo,Grande Entreprise,45000,9,8,1,23
+CUST-1609,2024-07-10,Basic,San-Pédro,Grande Entreprise,15000,58,5,0,5
+CUST-1610,2023-12-11,Enterprise,Bouaké,Grande Entreprise,120000,16,6,0,12
+CUST-1611,2024-11-23,Basic,Bouaké,Startup,15000,35,4,0,1
+CUST-1612,2023-06-19,Basic,Bouaké,Startup,15000,55,8,1,9
+CUST-1613,2023-12-22,Pro,Abidjan,Grande Entreprise,45000,46,3,0,12
+CUST-1614,2023-07-10,Pro,Korhogo,Startup,45000,25,9,0,18
+CUST-1615,2024-10-28,Basic,Abidjan,PME,15000,47,5,1,15
+CUST-1616,2024-02-26,Basic,Korhogo,Grande Entreprise,15000,20,4,0,10
+CUST-1617,2024-11-30,Basic,Bouaké,PME,15000,12,0,1,5
+CUST-1618,2023-01-07,Basic,San-Pédro,PME,15000,8,4,0,24
+CUST-1619,2023-05-13,Basic,Yamoussoukro,Grande Entreprise,15000,10,4,1,18
+CUST-1620,2024-07-10,Basic,Yamoussoukro,PME,15000,10,8,0,5
+CUST-1621,2023-01-31,Basic,Bouaké,PME,15000,5,0,0,23
+CUST-1622,2024-06-18,Basic,Abidjan,PME,15000,0,4,0,6
+CUST-1623,2024-03-01,Pro,San-Pédro,Grande Entreprise,45000,53,6,1,21
+CUST-1624,2024-01-29,Enterprise,Korhogo,Grande Entreprise,120000,5,5,0,11
+CUST-1625,2024-11-02,Pro,Bouaké,PME,45000,12,5,0,1
+CUST-1626,2023-12-29,Basic,San-Pédro,Grande Entreprise,15000,21,6,1,20
+CUST-1627,2024-03-12,Basic,San-Pédro,Grande Entreprise,15000,55,5,0,9
+CUST-1628,2024-10-31,Enterprise,Korhogo,PME,120000,30,4,0,2
+CUST-1629,2024-07-04,Basic,San-Pédro,Grande Entreprise,15000,21,9,0,6
+CUST-1630,2023-03-23,Basic,Abidjan,Startup,15000,36,4,1,8
+CUST-1631,2023-12-22,Pro,Abidjan,Grande Entreprise,45000,46,8,1,15
+CUST-1632,2023-09-15,Pro,Abidjan,Startup,45000,26,7,1,21
+CUST-1633,2024-12-18,Pro,San-Pédro,PME,45000,49,9,1,9
+CUST-1634,2024-08-11,Basic,Abidjan,Grande Entreprise,15000,51,3,1,19
+CUST-1635,2024-06-07,Basic,Korhogo,PME,15000,13,3,0,6
+CUST-1636,2023-10-22,Enterprise,San-Pédro,PME,120000,46,9,1,22
+CUST-1637,2023-08-12,Basic,Yamoussoukro,PME,15000,57,4,1,6
+CUST-1638,2024-06-08,Pro,San-Pédro,PME,45000,4,2,0,6
+CUST-1639,2023-02-15,Pro,Korhogo,PME,45000,57,7,1,4
+CUST-1640,2024-10-28,Pro,Yamoussoukro,Grande Entreprise,45000,35,6,1,11
+CUST-1641,2023-04-23,Basic,San-Pédro,Startup,15000,31,4,1,10
+CUST-1642,2023-08-21,Basic,Abidjan,Grande Entreprise,15000,33,9,1,3
+CUST-1643,2023-01-17,Pro,Bouaké,Grande Entreprise,45000,6,2,0,23
+CUST-1644,2023-12-26,Enterprise,Bouaké,Grande Entreprise,120000,41,4,0,12
+CUST-1645,2023-08-11,Enterprise,Abidjan,Grande Entreprise,120000,47,2,1,1
+CUST-1646,2024-11-30,Basic,Bouaké,Startup,15000,9,9,0,1
+CUST-1647,2024-03-23,Basic,Bouaké,Grande Entreprise,15000,49,4,0,9
+CUST-1648,2023-12-31,Enterprise,Abidjan,PME,120000,16,0,0,12
+CUST-1649,2024-11-05,Pro,Abidjan,Grande Entreprise,45000,29,5,0,1
+CUST-1650,2023-11-22,Enterprise,San-Pédro,Grande Entreprise,120000,20,9,1,12
+CUST-1651,2024-04-11,Basic,San-Pédro,Startup,15000,59,3,0,8
+CUST-1652,2024-02-18,Pro,Abidjan,Startup,45000,12,3,0,10
+CUST-1653,2024-03-30,Pro,Korhogo,PME,45000,0,7,1,23
+CUST-1654,2024-08-08,Pro,Bouaké,Grande Entreprise,45000,0,1,0,4
+CUST-1655,2023-08-21,Basic,San-Pédro,Grande Entreprise,15000,46,3,1,15
+CUST-1656,2023-08-12,Basic,Bouaké,Grande Entreprise,15000,32,1,0,16
+CUST-1657,2024-02-16,Pro,Yamoussoukro,PME,45000,37,0,1,15
+CUST-1658,2024-07-25,Basic,Abidjan,Startup,15000,24,9,0,5
+CUST-1659,2023-12-01,Basic,Korhogo,PME,15000,25,2,0,13
+CUST-1660,2023-08-10,Enterprise,Yamoussoukro,Grande Entreprise,120000,12,7,0,16
+CUST-1661,2023-02-06,Basic,Yamoussoukro,Startup,15000,58,5,0,23
+CUST-1662,2023-10-05,Pro,Yamoussoukro,Startup,45000,27,6,0,15
+CUST-1663,2023-07-15,Basic,Abidjan,PME,15000,32,1,1,21
+CUST-1664,2024-04-28,Pro,San-Pédro,Startup,45000,36,5,1,14
+CUST-1665,2023-08-30,Enterprise,Abidjan,Startup,120000,40,7,1,7
+CUST-1666,2023-11-20,Basic,San-Pédro,Grande Entreprise,15000,29,7,0,13
+CUST-1667,2023-07-11,Basic,Yamoussoukro,Grande Entreprise,15000,56,3,1,17
+CUST-1668,2023-01-17,Basic,Yamoussoukro,Startup,15000,48,5,0,23
+CUST-1669,2024-06-07,Basic,Korhogo,Startup,15000,47,4,1,19
+CUST-1670,2024-02-05,Pro,San-Pédro,PME,45000,7,8,0,11
+CUST-1671,2024-12-05,Enterprise,Yamoussoukro,PME,120000,48,7,1,7
+CUST-1672,2023-01-22,Basic,Bouaké,Startup,15000,46,1,0,23
+CUST-1673,2024-04-18,Basic,Korhogo,Grande Entreprise,15000,55,6,1,3
+CUST-1674,2023-04-30,Basic,Abidjan,Startup,15000,0,6,0,20
+CUST-1675,2023-07-29,Pro,Korhogo,Startup,45000,11,0,1,3
+CUST-1676,2023-11-02,Basic,Bouaké,Grande Entreprise,15000,4,0,0,14
+CUST-1677,2023-09-27,Pro,San-Pédro,Grande Entreprise,45000,23,3,0,15
+CUST-1678,2024-12-04,Pro,Abidjan,PME,45000,5,4,0,0
+CUST-1679,2024-11-17,Pro,Abidjan,PME,45000,24,3,0,1
+CUST-1680,2023-10-12,Basic,San-Pédro,PME,15000,0,6,0,14
+CUST-1681,2024-12-16,Pro,Korhogo,PME,45000,24,2,0,0
+CUST-1682,2024-11-06,Basic,Yamoussoukro,Grande Entreprise,15000,0,6,1,18
+CUST-1683,2023-08-15,Basic,Korhogo,Startup,15000,31,7,1,20
+CUST-1684,2024-01-16,Enterprise,Bouaké,PME,120000,41,5,0,11
+CUST-1685,2024-04-04,Pro,Yamoussoukro,PME,45000,41,5,1,22
+CUST-1686,2023-01-07,Basic,Korhogo,Grande Entreprise,15000,2,7,0,24
+CUST-1687,2023-01-29,Basic,San-Pédro,Grande Entreprise,15000,48,7,1,14
+CUST-1688,2023-02-02,Basic,Bouaké,Startup,15000,18,6,1,3
+CUST-1689,2024-10-07,Basic,Bouaké,Startup,15000,59,5,1,7
+CUST-1690,2023-03-20,Basic,Bouaké,Grande Entreprise,15000,42,5,1,7
+CUST-1691,2024-04-03,Basic,Yamoussoukro,PME,15000,28,9,1,5
+CUST-1692,2024-07-23,Basic,Abidjan,PME,15000,49,5,0,5
+CUST-1693,2024-06-21,Pro,Yamoussoukro,PME,45000,1,7,0,6
+CUST-1694,2024-04-26,Pro,Korhogo,Startup,45000,8,0,0,8
+CUST-1695,2024-03-05,Pro,Abidjan,PME,45000,55,4,0,10
+CUST-1696,2023-10-12,Basic,Korhogo,PME,15000,16,2,0,14
+CUST-1697,2024-05-30,Enterprise,Abidjan,Grande Entreprise,120000,59,7,0,7
+CUST-1698,2023-04-09,Pro,Yamoussoukro,PME,45000,45,5,0,21
+CUST-1699,2024-02-01,Pro,Bouaké,Grande Entreprise,45000,35,1,0,11
+CUST-1700,2024-05-03,Pro,San-Pédro,PME,45000,16,6,1,3
+CUST-1701,2023-02-08,Enterprise,Bouaké,Startup,120000,48,6,1,18
+CUST-1702,2023-09-28,Pro,Yamoussoukro,PME,45000,11,4,1,15
+CUST-1703,2023-06-06,Basic,Abidjan,PME,15000,59,7,1,20
+CUST-1704,2023-03-16,Pro,Bouaké,Grande Entreprise,45000,19,4,0,21
+CUST-1705,2023-05-10,Pro,Yamoussoukro,Grande Entreprise,45000,49,0,0,20
+CUST-1706,2024-11-17,Pro,Korhogo,Grande Entreprise,45000,2,8,0,1
+CUST-1707,2023-03-25,Pro,San-Pédro,PME,45000,42,3,0,21
+CUST-1708,2023-01-22,Basic,Bouaké,PME,15000,56,1,1,14
+CUST-1709,2024-04-03,Basic,Abidjan,Startup,15000,49,3,1,4
+CUST-1710,2024-06-22,Enterprise,Korhogo,PME,120000,3,8,0,6
+CUST-1711,2024-12-07,Pro,Yamoussoukro,Startup,45000,16,1,0,0
+CUST-1712,2024-01-17,Pro,San-Pédro,Grande Entreprise,45000,49,3,1,8
+CUST-1713,2024-03-15,Basic,Abidjan,Grande Entreprise,15000,36,1,0,9
+CUST-1714,2024-08-26,Basic,Yamoussoukro,Grande Entreprise,15000,45,4,1,21
+CUST-1715,2023-01-21,Enterprise,Yamoussoukro,Startup,120000,41,2,1,13
+CUST-1716,2023-10-30,Pro,Bouaké,PME,45000,14,9,0,14
+CUST-1717,2023-03-25,Pro,Bouaké,Grande Entreprise,45000,32,1,1,22
+CUST-1718,2024-10-20,Basic,Abidjan,PME,15000,15,8,0,2
+CUST-1719,2024-03-28,Pro,Yamoussoukro,PME,45000,10,4,0,9
+CUST-1720,2024-01-22,Basic,Bouaké,Grande Entreprise,15000,54,9,1,8
+CUST-1721,2024-05-21,Pro,San-Pédro,Startup,45000,19,4,0,7
+CUST-1722,2023-09-14,Basic,San-Pédro,PME,15000,37,0,1,15
+CUST-1723,2024-07-23,Basic,Yamoussoukro,Grande Entreprise,15000,23,5,0,5
+CUST-1724,2024-06-10,Pro,Bouaké,PME,45000,53,6,1,17
+CUST-1725,2023-06-11,Enterprise,Abidjan,PME,120000,15,0,0,18
+CUST-1726,2023-06-12,Basic,Abidjan,PME,15000,29,8,0,18
+CUST-1727,2024-06-07,Pro,Abidjan,PME,45000,33,7,1,5
+CUST-1728,2023-09-28,Basic,San-Pédro,PME,15000,0,7,0,15
+CUST-1729,2024-05-06,Basic,Bouaké,Startup,15000,23,6,0,7
+CUST-1730,2023-07-27,Basic,Bouaké,Startup,15000,23,4,0,17
+CUST-1731,2024-06-22,Basic,San-Pédro,Grande Entreprise,15000,8,2,0,6
+CUST-1732,2024-08-06,Pro,Abidjan,Startup,45000,21,8,0,4
+CUST-1733,2023-03-01,Basic,Abidjan,Startup,15000,11,6,1,20
+CUST-1734,2024-03-05,Basic,Yamoussoukro,Startup,15000,16,9,1,4
+CUST-1735,2024-10-18,Enterprise,Korhogo,PME,120000,24,9,0,2
+CUST-1736,2024-08-27,Basic,Bouaké,PME,15000,27,7,1,11
+CUST-1737,2023-11-05,Pro,Bouaké,Grande Entreprise,45000,14,5,0,14
+CUST-1738,2024-06-03,Basic,Bouaké,Grande Entreprise,15000,29,4,1,18
+CUST-1739,2024-08-13,Pro,Korhogo,Grande Entreprise,45000,50,7,1,10
+CUST-1740,2023-01-27,Basic,Yamoussoukro,PME,15000,26,2,0,23
+CUST-1741,2024-11-16,Basic,Korhogo,Startup,15000,21,6,1,17
+CUST-1742,2024-07-15,Basic,Abidjan,Startup,15000,9,1,0,5
+CUST-1743,2023-07-18,Basic,Abidjan,PME,15000,57,2,0,17
+CUST-1744,2024-01-22,Basic,Bouaké,Grande Entreprise,15000,30,1,0,11
+CUST-1745,2023-12-15,Pro,San-Pédro,Grande Entreprise,45000,26,4,0,12
+CUST-1746,2024-11-23,Enterprise,Bouaké,Grande Entreprise,120000,11,6,1,15
+CUST-1747,2024-06-19,Pro,San-Pédro,PME,45000,45,9,1,6
+CUST-1748,2024-01-13,Pro,Korhogo,Grande Entreprise,45000,30,9,1,23
+CUST-1749,2024-07-11,Basic,Abidjan,Grande Entreprise,15000,31,0,1,21
+CUST-1750,2024-06-10,Basic,San-Pédro,PME,15000,31,9,0,6
+CUST-1751,2023-06-02,Basic,Korhogo,Startup,15000,40,8,1,16
+CUST-1752,2023-07-25,Basic,Abidjan,PME,15000,58,0,0,17
+CUST-1753,2024-03-30,Pro,San-Pédro,PME,45000,44,0,0,9
+CUST-1754,2023-09-30,Pro,Bouaké,PME,45000,34,9,1,15
+CUST-1755,2023-08-24,Basic,Bouaké,PME,15000,52,7,0,16
+CUST-1756,2024-06-04,Basic,Bouaké,Startup,15000,45,5,1,8
+CUST-1757,2024-11-08,Pro,Korhogo,Grande Entreprise,45000,20,5,0,1
+CUST-1758,2024-12-26,Pro,Bouaké,PME,45000,9,8,1,9
+CUST-1759,2024-05-15,Basic,Yamoussoukro,Startup,15000,15,3,1,11
+CUST-1760,2023-04-27,Enterprise,Abidjan,Grande Entreprise,120000,6,7,0,20
+CUST-1761,2024-01-21,Enterprise,Korhogo,Grande Entreprise,120000,3,3,0,11
+CUST-1762,2023-12-10,Basic,Bouaké,Grande Entreprise,15000,26,1,0,12
+CUST-1763,2024-08-06,Basic,Abidjan,PME,15000,51,7,0,4
+CUST-1764,2024-01-30,Pro,San-Pédro,PME,45000,54,6,1,2
+CUST-1765,2023-03-05,Enterprise,Bouaké,Grande Entreprise,120000,24,3,0,22
+CUST-1766,2024-12-17,Enterprise,Abidjan,Grande Entreprise,120000,30,8,0,0
+CUST-1767,2024-12-21,Basic,Yamoussoukro,Grande Entreprise,15000,10,8,0,0
+CUST-1768,2023-03-13,Basic,San-Pédro,Grande Entreprise,15000,47,7,1,13
+CUST-1769,2023-10-01,Pro,Yamoussoukro,Grande Entreprise,45000,19,0,0,15
+CUST-1770,2023-11-16,Pro,Abidjan,Grande Entreprise,45000,35,6,1,4
+CUST-1771,2023-12-04,Basic,Yamoussoukro,Startup,15000,53,4,0,13
+CUST-1772,2024-01-01,Enterprise,Abidjan,Grande Entreprise,120000,53,6,1,9
+CUST-1773,2024-05-09,Pro,Abidjan,PME,45000,54,8,0,7
+CUST-1774,2024-08-29,Pro,Yamoussoukro,PME,45000,16,1,0,4
+CUST-1775,2023-06-15,Enterprise,Abidjan,PME,120000,44,3,0,18
+CUST-1776,2024-06-27,Pro,Bouaké,Grande Entreprise,45000,10,3,0,6
+CUST-1777,2023-01-11,Basic,Abidjan,PME,15000,29,1,1,5
+CUST-1778,2023-10-28,Pro,Korhogo,Startup,45000,34,2,0,14
+CUST-1779,2024-12-29,Basic,Abidjan,Grande Entreprise,15000,40,7,1,19
+CUST-1780,2023-04-12,Pro,Korhogo,PME,45000,37,8,0,20
+CUST-1781,2024-02-29,Basic,Abidjan,Startup,15000,21,5,1,22
+CUST-1782,2024-01-27,Pro,Abidjan,Startup,45000,52,9,0,11
+CUST-1783,2023-08-02,Basic,Yamoussoukro,PME,15000,42,1,1,3
+CUST-1784,2024-11-21,Basic,Bouaké,Startup,15000,47,1,1,21
+CUST-1785,2023-03-29,Basic,Bouaké,PME,15000,50,6,1,3
+CUST-1786,2024-07-06,Basic,San-Pédro,Startup,15000,26,7,0,5
+CUST-1787,2024-02-05,Pro,Yamoussoukro,Grande Entreprise,45000,36,7,1,6
+CUST-1788,2024-08-10,Pro,Yamoussoukro,Grande Entreprise,45000,45,5,1,10
+CUST-1789,2023-02-15,Pro,Bouaké,Grande Entreprise,45000,48,9,0,22
+CUST-1790,2024-11-02,Basic,Yamoussoukro,Grande Entreprise,15000,34,7,1,5
+CUST-1791,2024-04-07,Basic,Bouaké,Grande Entreprise,15000,3,0,0,8
+CUST-1792,2024-08-14,Basic,Yamoussoukro,PME,15000,15,8,0,4
+CUST-1793,2023-11-06,Basic,Abidjan,Grande Entreprise,15000,15,0,1,3
+CUST-1794,2023-03-27,Enterprise,Bouaké,Grande Entreprise,120000,20,2,0,21
+CUST-1795,2023-04-02,Basic,Bouaké,Grande Entreprise,15000,25,8,1,22
+CUST-1796,2024-10-21,Basic,Korhogo,Grande Entreprise,15000,56,4,1,7
+CUST-1797,2024-11-03,Basic,Yamoussoukro,Startup,15000,35,8,1,22
+CUST-1798,2024-12-14,Basic,Yamoussoukro,Grande Entreprise,15000,18,8,0,0
+CUST-1799,2023-08-30,Pro,Bouaké,Grande Entreprise,45000,57,5,0,16
+CUST-1800,2023-01-02,Pro,Abidjan,PME,45000,16,0,0,24
+CUST-1801,2023-08-13,Basic,Abidjan,Startup,15000,44,9,1,18
+CUST-1802,2024-08-11,Basic,Abidjan,PME,15000,25,6,1,23
+CUST-1803,2023-04-26,Basic,Yamoussoukro,Grande Entreprise,15000,21,5,0,20
+CUST-1804,2024-10-27,Basic,Korhogo,PME,15000,54,8,1,8
+CUST-1805,2023-04-13,Basic,Bouaké,PME,15000,57,6,0,20
+CUST-1806,2023-07-13,Enterprise,San-Pédro,Grande Entreprise,120000,55,3,1,1
+CUST-1807,2023-06-15,Pro,Korhogo,Startup,45000,27,6,0,18
+CUST-1808,2023-03-31,Pro,San-Pédro,Startup,45000,0,1,0,21
+CUST-1809,2024-11-16,Basic,Korhogo,PME,15000,43,5,1,4
+CUST-1810,2023-05-02,Basic,Abidjan,Grande Entreprise,15000,35,5,1,7
+CUST-1811,2023-05-23,Pro,Yamoussoukro,PME,45000,42,1,1,14
+CUST-1812,2023-04-16,Pro,San-Pédro,PME,45000,36,3,1,13
+CUST-1813,2024-03-03,Pro,Korhogo,PME,45000,1,7,1,10
+CUST-1814,2023-11-01,Basic,Yamoussoukro,Grande Entreprise,15000,16,7,1,23
+CUST-1815,2023-11-13,Pro,San-Pédro,Grande Entreprise,45000,39,7,1,18
+CUST-1816,2024-09-26,Basic,Bouaké,Startup,15000,37,7,1,1
+CUST-1817,2023-01-09,Enterprise,Korhogo,Grande Entreprise,120000,20,0,0,24
+CUST-1818,2023-03-14,Pro,Bouaké,PME,45000,8,1,0,21
+CUST-1819,2023-12-25,Pro,Abidjan,PME,45000,12,3,0,12
+CUST-1820,2023-08-11,Basic,Bouaké,Startup,15000,10,8,1,4
+CUST-1821,2024-02-20,Pro,Bouaké,Grande Entreprise,45000,15,2,0,10
+CUST-1822,2024-07-06,Basic,Korhogo,PME,15000,15,5,0,5
+CUST-1823,2024-01-05,Basic,Abidjan,Startup,15000,58,6,1,16
+CUST-1824,2024-12-16,Basic,Bouaké,Startup,15000,1,7,1,16
+CUST-1825,2023-09-21,Pro,Yamoussoukro,PME,45000,41,6,1,18
+CUST-1826,2024-11-20,Basic,San-Pédro,PME,15000,43,2,0,1
+CUST-1827,2023-11-14,Basic,Bouaké,Grande Entreprise,15000,7,5,1,8
+CUST-1828,2023-03-25,Enterprise,Abidjan,Startup,120000,42,4,0,21
+CUST-1829,2023-11-14,Basic,Bouaké,PME,15000,41,9,0,13
+CUST-1830,2023-04-21,Pro,San-Pédro,Startup,45000,12,3,1,10
+CUST-1831,2023-09-08,Basic,Abidjan,Grande Entreprise,15000,56,0,1,16
+CUST-1832,2024-01-18,Basic,Korhogo,PME,15000,16,6,0,11
+CUST-1833,2023-01-07,Pro,Abidjan,Grande Entreprise,45000,38,7,1,23
+CUST-1834,2024-04-03,Basic,Korhogo,Startup,15000,23,1,0,9
+CUST-1835,2023-03-25,Basic,Abidjan,Grande Entreprise,15000,2,6,0,21
+CUST-1836,2023-07-27,Pro,San-Pédro,Grande Entreprise,45000,29,5,0,17
+CUST-1837,2024-01-25,Pro,San-Pédro,Startup,45000,51,4,1,11
+CUST-1838,2023-11-10,Pro,Abidjan,Grande Entreprise,45000,12,3,1,6
+CUST-1839,2023-01-22,Basic,Bouaké,Startup,15000,18,1,0,23
+CUST-1840,2024-02-14,Basic,San-Pédro,PME,15000,6,9,1,1
+CUST-1841,2024-05-29,Pro,Korhogo,Startup,45000,8,5,0,7
+CUST-1842,2023-05-07,Pro,Korhogo,Startup,45000,18,4,0,20
+CUST-1843,2024-11-30,Pro,Yamoussoukro,PME,45000,44,1,0,1
+CUST-1844,2023-01-14,Pro,Korhogo,Startup,45000,53,9,0,23
+CUST-1845,2023-01-12,Pro,Yamoussoukro,PME,45000,39,6,0,23
+CUST-1846,2023-03-28,Basic,Abidjan,PME,15000,21,5,0,21
+CUST-1847,2024-06-07,Basic,Abidjan,Startup,15000,17,8,1,12
+CUST-1848,2024-06-20,Pro,Abidjan,Grande Entreprise,45000,22,9,0,6
+CUST-1849,2023-10-28,Basic,Bouaké,Grande Entreprise,15000,1,4,0,14
+CUST-1850,2023-08-31,Basic,Bouaké,PME,15000,49,8,1,6
+CUST-1851,2023-05-02,Enterprise,Yamoussoukro,Grande Entreprise,120000,49,8,0,20
+CUST-1852,2023-05-27,Enterprise,Korhogo,Grande Entreprise,120000,10,0,0,19
+CUST-1853,2024-07-20,Basic,Korhogo,Startup,15000,30,4,1,13
+CUST-1854,2023-12-22,Basic,Abidjan,PME,15000,32,8,1,17
+CUST-1855,2024-11-15,Basic,San-Pédro,PME,15000,13,6,0,1
+CUST-1856,2024-09-22,Pro,Bouaké,Startup,45000,15,5,0,3
+CUST-1857,2023-11-05,Enterprise,Bouaké,Grande Entreprise,120000,10,5,0,14
+CUST-1858,2024-11-25,Basic,Abidjan,PME,15000,32,6,1,1
+CUST-1859,2023-10-15,Basic,Bouaké,Grande Entreprise,15000,6,0,0,14
+CUST-1860,2023-11-03,Enterprise,Abidjan,PME,120000,30,3,0,14
+CUST-1861,2024-08-16,Basic,Yamoussoukro,PME,15000,47,0,1,8
+CUST-1862,2024-12-23,Pro,Korhogo,PME,45000,45,5,0,0
+CUST-1863,2024-10-23,Enterprise,San-Pédro,PME,120000,46,3,1,22
+CUST-1864,2024-07-02,Basic,Korhogo,Grande Entreprise,15000,13,0,0,6
+CUST-1865,2023-12-18,Pro,Korhogo,Grande Entreprise,45000,27,8,1,8
+CUST-1866,2023-11-08,Basic,Yamoussoukro,Grande Entreprise,15000,52,3,0,13
+CUST-1867,2023-02-28,Basic,Bouaké,Grande Entreprise,15000,42,5,1,11
+CUST-1868,2024-10-04,Pro,San-Pédro,Startup,45000,15,6,1,14
+CUST-1869,2024-12-14,Basic,Bouaké,PME,15000,18,7,0,0
+CUST-1870,2023-02-04,Enterprise,Korhogo,PME,120000,16,8,0,23
+CUST-1871,2024-03-20,Pro,Abidjan,PME,45000,58,8,1,10
+CUST-1872,2023-04-03,Basic,Korhogo,Startup,15000,25,7,0,21
+CUST-1873,2023-07-26,Basic,Bouaké,Grande Entreprise,15000,5,9,0,17
+CUST-1874,2023-12-19,Basic,Korhogo,PME,15000,42,2,0,12
+CUST-1875,2023-11-28,Basic,Abidjan,Grande Entreprise,15000,48,1,1,15
+CUST-1876,2024-12-25,Basic,Yamoussoukro,Grande Entreprise,15000,8,4,0,0
+CUST-1877,2023-06-08,Basic,Bouaké,Startup,15000,49,0,1,7
+CUST-1878,2023-01-24,Basic,Korhogo,Startup,15000,16,2,0,23
+CUST-1879,2024-02-08,Pro,Bouaké,Grande Entreprise,45000,30,0,0,10
+CUST-1880,2024-05-30,Pro,Yamoussoukro,PME,45000,11,2,0,7
+CUST-1881,2023-12-30,Pro,Korhogo,PME,45000,22,3,0,12
+CUST-1882,2024-01-17,Basic,Korhogo,Startup,15000,53,6,1,7
+CUST-1883,2024-06-15,Basic,Bouaké,Startup,15000,53,4,0,6
+CUST-1884,2023-06-01,Pro,Bouaké,Startup,45000,4,4,0,19
+CUST-1885,2024-07-15,Basic,Abidjan,Startup,15000,42,0,1,10
+CUST-1886,2024-11-19,Basic,Yamoussoukro,Startup,15000,35,7,0,1
+CUST-1887,2024-08-30,Pro,Abidjan,Startup,45000,58,3,1,4
+CUST-1888,2024-09-08,Pro,Korhogo,Startup,45000,35,9,1,18
+CUST-1889,2024-02-24,Pro,Bouaké,PME,45000,2,4,0,10
+CUST-1890,2023-09-07,Basic,Korhogo,Startup,15000,57,1,1,10
+CUST-1891,2023-04-27,Pro,Korhogo,Startup,45000,23,0,0,20
+CUST-1892,2024-05-26,Pro,San-Pédro,PME,45000,54,8,0,7
+CUST-1893,2024-07-31,Pro,San-Pédro,PME,45000,56,1,1,19
+CUST-1894,2023-12-01,Pro,Korhogo,Grande Entreprise,45000,16,5,0,13
+CUST-1895,2024-02-22,Pro,Bouaké,Startup,45000,38,0,0,10
+CUST-1896,2023-10-22,Pro,Korhogo,Startup,45000,25,0,0,14
+CUST-1897,2024-01-06,Basic,San-Pédro,Startup,15000,3,8,0,12
+CUST-1898,2023-07-05,Pro,Bouaké,Startup,45000,54,3,1,14
+CUST-1899,2023-09-03,Pro,Korhogo,Grande Entreprise,45000,44,8,1,13
+CUST-1900,2024-09-28,Pro,Yamoussoukro,PME,45000,11,4,0,3
+CUST-1901,2023-09-25,Basic,Yamoussoukro,PME,15000,0,6,1,15
+CUST-1902,2024-10-04,Basic,Korhogo,Startup,15000,20,0,1,16
+CUST-1903,2023-08-25,Enterprise,Bouaké,Startup,120000,18,5,0,16
+CUST-1904,2024-06-13,Pro,Korhogo,Startup,45000,20,7,0,6
+CUST-1905,2024-07-05,Enterprise,Korhogo,Grande Entreprise,120000,51,0,0,5
+CUST-1906,2023-01-21,Pro,San-Pédro,Grande Entreprise,45000,17,8,0,23
+CUST-1907,2024-06-03,Pro,Yamoussoukro,PME,45000,42,2,0,7
+CUST-1908,2023-04-10,Pro,San-Pédro,Startup,45000,51,0,1,2
+CUST-1909,2024-04-22,Enterprise,San-Pédro,Startup,120000,2,0,0,8
+CUST-1910,2024-08-21,Pro,Korhogo,Startup,45000,48,5,1,4
+CUST-1911,2023-10-25,Pro,San-Pédro,Startup,45000,43,5,0,14
+CUST-1912,2024-06-09,Basic,Yamoussoukro,Grande Entreprise,15000,31,0,0,6
+CUST-1913,2023-11-30,Basic,San-Pédro,PME,15000,9,2,0,13
+CUST-1914,2023-01-02,Pro,Yamoussoukro,PME,45000,39,6,1,21
+CUST-1915,2024-01-10,Basic,San-Pédro,Grande Entreprise,15000,14,9,0,11
+CUST-1916,2023-10-20,Basic,Yamoussoukro,Startup,15000,4,2,1,18
+CUST-1917,2024-07-06,Basic,San-Pédro,PME,15000,3,2,0,5
+CUST-1918,2023-11-14,Basic,San-Pédro,PME,15000,57,2,1,17
+CUST-1919,2024-05-16,Basic,Bouaké,Grande Entreprise,15000,27,6,1,10
+CUST-1920,2024-01-16,Basic,Yamoussoukro,Startup,15000,52,3,0,11
+CUST-1921,2024-09-14,Enterprise,Yamoussoukro,PME,120000,51,3,0,3
+CUST-1922,2023-01-14,Pro,Yamoussoukro,Startup,45000,50,2,0,23
+CUST-1923,2024-05-18,Basic,Abidjan,PME,15000,52,9,1,21
+CUST-1924,2023-08-19,Basic,San-Pédro,Grande Entreprise,15000,3,8,1,9
+CUST-1925,2023-03-25,Pro,Yamoussoukro,Startup,45000,14,1,0,21
+CUST-1926,2023-05-10,Basic,Abidjan,Grande Entreprise,15000,16,3,0,20
+CUST-1927,2023-05-25,Pro,Bouaké,PME,45000,43,7,0,19
+CUST-1928,2023-01-28,Pro,Yamoussoukro,Grande Entreprise,45000,2,5,0,23
+CUST-1929,2023-03-07,Pro,Yamoussoukro,Grande Entreprise,45000,9,6,0,22
+CUST-1930,2023-06-12,Basic,Abidjan,Grande Entreprise,15000,46,6,0,18
+CUST-1931,2023-08-17,Pro,San-Pédro,PME,45000,41,1,0,16
+CUST-1932,2023-09-18,Basic,Bouaké,Startup,15000,55,3,0,15
+CUST-1933,2024-03-24,Enterprise,Yamoussoukro,Grande Entreprise,120000,22,9,0,9
+CUST-1934,2024-02-28,Pro,San-Pédro,Startup,45000,17,9,0,10
+CUST-1935,2024-04-04,Basic,Bouaké,PME,15000,0,5,0,9
+CUST-1936,2024-11-06,Basic,Korhogo,Startup,15000,34,2,1,15
+CUST-1937,2023-10-28,Basic,Korhogo,Grande Entreprise,15000,52,8,0,14
+CUST-1938,2023-10-30,Pro,Bouaké,Grande Entreprise,45000,57,3,1,12
+CUST-1939,2023-10-14,Basic,Abidjan,Grande Entreprise,15000,30,9,0,14
+CUST-1940,2024-01-30,Pro,Bouaké,Grande Entreprise,45000,58,1,0,11
+CUST-1941,2023-01-10,Basic,Bouaké,Grande Entreprise,15000,43,5,1,21
+CUST-1942,2024-12-07,Pro,Abidjan,Grande Entreprise,45000,0,0,0,0
+CUST-1943,2024-09-21,Pro,Abidjan,PME,45000,2,5,0,3
+CUST-1944,2023-09-27,Pro,San-Pédro,PME,45000,2,9,1,9
+CUST-1945,2024-08-14,Pro,San-Pédro,PME,45000,36,0,1,14
+CUST-1946,2024-08-27,Basic,Abidjan,Startup,15000,18,7,1,13
+CUST-1947,2023-12-27,Basic,Korhogo,Startup,15000,28,4,0,12
+CUST-1948,2023-09-14,Pro,Korhogo,PME,45000,24,5,0,15
+CUST-1949,2023-05-13,Basic,Bouaké,Startup,15000,32,1,0,19
+CUST-1950,2023-10-03,Basic,Yamoussoukro,Startup,15000,35,1,0,15
+CUST-1951,2024-11-13,Basic,Bouaké,Grande Entreprise,15000,28,8,0,1
+CUST-1952,2024-05-27,Basic,Bouaké,Grande Entreprise,15000,57,2,1,6
+CUST-1953,2023-11-09,Basic,Yamoussoukro,Startup,15000,25,5,0,13
+CUST-1954,2024-07-29,Enterprise,Abidjan,Startup,120000,3,9,0,5
+CUST-1955,2023-10-11,Basic,Korhogo,PME,15000,48,4,1,19
+CUST-1956,2023-05-01,Pro,Bouaké,Startup,45000,13,3,0,20
+CUST-1957,2023-04-17,Basic,Yamoussoukro,Grande Entreprise,15000,49,9,0,20
+CUST-1958,2024-11-17,Pro,San-Pédro,Startup,45000,26,1,0,1
+CUST-1959,2023-07-23,Basic,Bouaké,PME,15000,32,7,1,4
+CUST-1960,2023-06-14,Enterprise,Korhogo,Grande Entreprise,120000,21,9,0,18
+CUST-1961,2023-11-01,Enterprise,Abidjan,Grande Entreprise,120000,47,6,1,20
+CUST-1962,2024-05-11,Basic,Bouaké,Grande Entreprise,15000,2,1,0,7
+CUST-1963,2024-09-23,Enterprise,Bouaké,Grande Entreprise,120000,22,5,0,3
+CUST-1964,2024-07-09,Enterprise,Yamoussoukro,Startup,120000,20,7,1,17
+CUST-1965,2023-06-05,Pro,San-Pédro,PME,45000,40,6,1,19
+CUST-1966,2024-01-02,Pro,San-Pédro,Startup,45000,22,0,0,12
+CUST-1967,2024-12-19,Basic,Abidjan,Startup,15000,3,4,0,0
+CUST-1968,2024-09-11,Pro,Korhogo,Grande Entreprise,45000,20,1,0,3
+CUST-1969,2023-09-08,Basic,Abidjan,PME,15000,36,5,0,16
+CUST-1970,2023-11-30,Basic,Bouaké,Grande Entreprise,15000,42,6,1,3
+CUST-1971,2024-10-03,Enterprise,Bouaké,Startup,120000,30,6,0,2
+CUST-1972,2024-05-25,Basic,San-Pédro,Startup,15000,20,2,0,7
+CUST-1973,2023-10-20,Pro,Korhogo,Grande Entreprise,45000,25,6,1,14
+CUST-1974,2023-01-20,Pro,Yamoussoukro,Startup,45000,40,4,0,23
+CUST-1975,2023-10-09,Enterprise,Korhogo,Startup,120000,57,7,0,14
+CUST-1976,2023-01-01,Enterprise,Bouaké,Grande Entreprise,120000,34,7,1,17
+CUST-1977,2023-04-29,Basic,Yamoussoukro,Startup,15000,37,6,0,20
+CUST-1978,2023-02-04,Basic,Korhogo,PME,15000,23,5,0,23
+CUST-1979,2023-07-17,Basic,Korhogo,Grande Entreprise,15000,10,1,1,13
+CUST-1980,2024-04-29,Basic,Yamoussoukro,PME,15000,40,5,1,9
+CUST-1981,2023-02-28,Basic,Bouaké,Startup,15000,28,8,1,1
+CUST-1982,2023-06-10,Basic,Korhogo,Startup,15000,46,1,1,17
+CUST-1983,2024-11-21,Pro,Yamoussoukro,Grande Entreprise,45000,54,0,0,1
+CUST-1984,2023-07-25,Pro,Bouaké,Startup,45000,59,4,0,17
+CUST-1985,2023-01-12,Basic,Yamoussoukro,Grande Entreprise,15000,2,5,0,23
+CUST-1986,2024-05-04,Pro,Yamoussoukro,Grande Entreprise,45000,0,2,0,8
+CUST-1987,2023-10-03,Basic,Korhogo,Grande Entreprise,15000,51,7,1,16
+CUST-1988,2024-11-23,Basic,Bouaké,Grande Entreprise,15000,53,6,1,18
+CUST-1989,2023-08-30,Pro,Korhogo,Grande Entreprise,45000,18,1,0,16
+CUST-1990,2023-08-04,Pro,Abidjan,PME,45000,45,6,1,2
+CUST-1991,2023-09-08,Pro,Abidjan,Grande Entreprise,45000,48,0,1,14
+CUST-1992,2023-05-06,Basic,Bouaké,PME,15000,21,8,1,22
+CUST-1993,2023-08-05,Pro,Yamoussoukro,Startup,45000,13,6,1,23
+CUST-1994,2023-11-02,Pro,Korhogo,Grande Entreprise,45000,48,5,0,14
+CUST-1995,2023-07-04,Pro,Korhogo,Startup,45000,56,1,0,18
+CUST-1996,2023-02-08,Pro,Bouaké,Grande Entreprise,45000,58,2,1,17
+CUST-1997,2023-08-11,Enterprise,Bouaké,PME,120000,13,0,0,16
+CUST-1998,2023-07-03,Pro,Abidjan,PME,45000,43,9,1,3
+CUST-1999,2024-05-09,Pro,San-Pédro,PME,45000,15,4,0,7
+CUST-2000,2024-03-02,Enterprise,Bouaké,Startup,120000,32,8,1,2
